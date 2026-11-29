@@ -84,7 +84,8 @@ def build(data):
                 '(expected total %.1f goals)' % p['expTotal']) for pr, f, o, p in ou[:5]]
     tpou = note + '<ul class="static-picks">' + ''.join(items) + '</ul>'
 
-    trend = sorted(one_x_two, key=lambda t: -(t[0] + abs(t[1]['prediction']['expTotal'] - 2.6) * 0.05))[:3]
+    sane = [t for t in one_x_two if t[1]['prediction']['expTotal'] <= 4.5] or one_x_two
+    trend = sorted(sane, key=lambda t: -(t[0] + abs(t[1]['prediction']['expTotal'] - 2.6) * 0.05))[:3]
     items = [li(f, '<b>%s %s</b>' % (LABEL[k], pct(pr)),
                 '(expected goals %.1f&ndash;%.1f)' % (f['prediction']['expH'], f['prediction']['expA']))
              for pr, f, k, pb in trend]

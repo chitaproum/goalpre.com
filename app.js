@@ -2167,9 +2167,9 @@ function leagueCode(l) {
     var when = tpWhen(f);
     var logo1 = f.homeLogo ? '<img src="' + esc(f.homeLogo) + '" alt="" loading="lazy" width="34" height="34">' : '';
     var logo2 = f.awayLogo ? '<img src="' + esc(f.awayLogo) + '" alt="" loading="lazy" width="34" height="34">' : '';
-    var verdict = 'Lean: ' + esc(s.lean.txt) + ' &middot; ' + esc(s.gline.txt) + ' &middot; <em>Confidence: ' + esc(trendConfidence(s.score01)) + '</em>';
+    var verdict = 'Model favours: ' + esc(s.lean.txt) + ' &middot; ' + esc(s.gline.txt) + ' &middot; <em>Model strength: ' + esc(trendConfidence(s.score01)) + '</em>';
     var sub = esc(f.home) + ' vs ' + esc(f.away) + ' | ' + esc(f.league || '') + ' | ' + esc(dateStr) + (when ? ' &middot; ' + esc(when) : '');
-    return '<a class="ha-card" href="match-analysis.html">'
+    return '<a class="ha-card" href="index.html#view=predictions" data-home="' + esc(f.home) + '" data-day="' + esc(dayOf(f)) + '">'
       + '<span class="ha-logos" aria-hidden="true">' + logo1 + '<span class="ha-vs">v</span>' + logo2 + '</span>'
       + '<span class="ha-league">' + esc(f.league || '') + '</span>'
       + '<h3>' + esc(f.home) + ' vs ' + esc(f.away) + '</h3>'
@@ -2205,8 +2205,12 @@ function leagueCode(l) {
       return { f: f, lean: lean, gline: gline, prob: prob, goals: goals, score01: prob, rank: score, w: w };
     });
     // Prefer top-division fixtures: take a big-league pool first, fall back if thin.
-    var big = scored.filter(function (s) { return s.w >= 2 && !/\bW\b|Women|U19|U20|U21|U23|II\b|Reserve/.test(s.f.home + ' ' + s.f.away + ' ' + (s.f.league || '')); });
-    var src = big.length >= 4 ? big : scored;
+    // Sanity guard: raw Poisson can output extreme goal totals for lopsided or small-sample
+    // fixtures. Don't showcase those outliers (projected total above 4.5) as trending picks.
+    var sane = scored.filter(function (s) { var p = s.f.prediction; return !(p && p.expTotal != null && p.expTotal > 4.5); });
+    var basePool = sane.length >= 8 ? sane : scored;
+    var big = basePool.filter(function (s) { return s.w >= 2 && !/\bW\b|Women|U19|U20|U21|U23|II\b|Reserve/.test(s.f.home + ' ' + s.f.away + ' ' + (s.f.league || '')); });
+    var src = big.length >= 4 ? big : basePool;
     var best = src.slice().sort(function (a, b) {
       if (Math.abs(b.rank - a.rank) > 0.001) return b.rank - a.rank;
       return String(a.f.date) < String(b.f.date) ? -1 : 1;
@@ -2223,10 +2227,24 @@ function leagueCode(l) {
       var f = s.f, parts = [];
       if (s.lean) parts.push(s.lean.txt + ' (' + pct(s.lean.prob) + '%)');
       if (s.gline) parts.push(s.gline.txt.toLowerCase() + ' (' + pct(s.gline.prob) + '%)');
-      return 'Model read: ' + parts.join(', ') + '. Projected goals ' + (f.prediction && f.prediction.expTotal != null ? f.prediction.expTotal.toFixed(2) : '\u2014') + '.';
+      return 'Model read: ' + parts.join(', ') + '. Expected goals ' + (f.prediction && f.prediction.expTotal != null ? f.prediction.expTotal.toFixed(2) : '\u2014') + '.';
     }
     picked.forEach(function (s) { s.blurb = blurbFor(s); });
     grid.innerHTML = picked.map(trendCard).join('');
+    if (!grid._trendBound) {
+      grid._trendBound = true;
+      // Open the clicked fixture in the live predictions table (not the static archive page).
+      grid.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a.ha-card') : null;
+        if (!a || !a.getAttribute('data-home')) return;
+        e.preventDefault();
+        state.league = 'all'; state.country = 'all'; state.tip = 'all'; state.minProb = 0;
+        state.search = a.getAttribute('data-home');
+        var sb = $('#searchBox'); if (sb) sb.value = state.search;
+        showView('predictions');
+        setDay(a.getAttribute('data-day'));
+      });
+    }
   }
 
   /* ---------- Home: Yesterday's Best Choice results ---------- */
