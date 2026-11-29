@@ -315740,5 +315740,119 @@
       "expA": 0.9939166439249789,
       "expTotal": 2.7882739521555084
     }
+  },
+  "1653364": {
+    "savedAt": "2026-11-29T16:56:23.259185+00:00",
+    "kickoffUtc": "2026-12-05T04:00:00+00:00",
+    "home": "Broadmeadow Magic",
+    "away": "South Melbourne",
+    "league": "Australian Championship · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4551786838203862,
+      "pDraw": 0.24155046666918592,
+      "pAway": 0.30327084951042793,
+      "pOver": 0.5647481628748867,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6465252270347026,
+      "expA": 1.301774029484796,
+      "expTotal": 2.9482992565194985
+    }
+  },
+  "1653365": {
+    "savedAt": "2026-11-29T16:56:23.259185+00:00",
+    "kickoffUtc": "2026-12-05T04:00:00+00:00",
+    "home": "Preston Lions",
+    "away": "Sydney United",
+    "league": "Australian Championship · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4660946529978093,
+      "pDraw": 0.2516046168331733,
+      "pAway": 0.28230073016901736,
+      "pOver": 0.5089414190572087,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.557019919902208,
+      "expA": 1.154474862210816,
+      "expTotal": 2.711494782113024
+    }
+  },
+  "1653366": {
+    "savedAt": "2026-11-29T16:56:23.259185+00:00",
+    "kickoffUtc": "2026-12-05T21:00:00+00:00",
+    "home": "Colon Santa Fe",
+    "away": "Tristan Suarez",
+    "league": "Primera Nacional · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34318523949503965,
+      "pDraw": 0.37019630305472734,
+      "pAway": 0.2866184574502329,
+      "pOver": 0.1854153089986851,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.7865072636312641,
+      "expA": 0.6905554169471999,
+      "expTotal": 1.477062680578464
+    }
+  },
+  "1653367": {
+    "savedAt": "2026-11-29T16:56:23.259185+00:00",
+    "kickoffUtc": "2026-12-05T21:00:00+00:00",
+    "home": "Deportivo Madryn",
+    "away": "Atlanta",
+    "league": "Primera Nacional · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4968701976183222,
+      "pDraw": 0.2556991341236462,
+      "pAway": 0.2474306682580317,
+      "pOver": 0.4684003678770999,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.541626882819296,
+      "expA": 1.00706403138768,
+      "expTotal": 2.548690914206976
+    }
+  },
+  "1653368": {
+    "savedAt": "2026-11-29T16:56:23.259185+00:00",
+    "kickoffUtc": "2026-12-12T21:00:00+00:00",
+    "home": "Atlanta",
+    "away": "Deportivo Madryn",
+    "league": "Primera Nacional · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.32220632886319883,
+      "pDraw": 0.2687865304275515,
+      "pAway": 0.4090071407092497,
+      "pOver": 0.45573717091428484,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1581236360958318,
+      "expA": 1.34054511549504,
+      "expTotal": 2.4986687515908717
+    }
+  },
+  "1653369": {
+    "savedAt": "2026-11-29T16:56:23.259185+00:00",
+    "kickoffUtc": "2026-12-12T21:00:00+00:00",
+    "home": "Tristan Suarez",
+    "away": "Colon Santa Fe",
+    "league": "Primera Nacional · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34756148335911136,
+      "pDraw": 0.3698280210178515,
+      "pAway": 0.28261049562303703,
+      "pOver": 0.18566317543980826,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.7941387294892799,
+      "expA": 0.6839193596793601,
+      "expTotal": 1.47805808916864
+    }
   }
 }
