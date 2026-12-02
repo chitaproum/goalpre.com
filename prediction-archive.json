@@ -320015,5 +320015,43 @@
       "expA": 1.615022255218472,
       "expTotal": 2.9971147760137478
     }
+  },
+  "1653792": {
+    "savedAt": "2026-12-02T13:51:06.651937+00:00",
+    "kickoffUtc": "2026-12-06T00:00:00+00:00",
+    "home": "Deportivo Tachira FC",
+    "away": "Carabobo FC",
+    "league": "Primera División · Venezuela",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4136986402670948,
+      "pDraw": 0.26015340881230226,
+      "pAway": 0.3261479509206029,
+      "pOver": 0.49180938334972996,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4150863720734572,
+      "expA": 1.2265294994653682,
+      "expTotal": 2.6416158715388254
+    }
+  },
+  "1653793": {
+    "savedAt": "2026-12-02T13:51:06.651937+00:00",
+    "kickoffUtc": "2026-12-13T21:00:00+00:00",
+    "home": "Carabobo FC",
+    "away": "Deportivo Tachira FC",
+    "league": "Primera División · Venezuela",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4116441021537452,
+      "pDraw": 0.2603083894160185,
+      "pAway": 0.3280475084302363,
+      "pOver": 0.491662462250331,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4105089243851732,
+      "expA": 1.230509888759528,
+      "expTotal": 2.641018813144701
+    }
   }
 }
