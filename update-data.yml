@@ -44,6 +44,8 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
         run: python generate_insights.py
+      - name: Build weekly match previews (data-driven; analyst commentary optional)
+        run: python3 generate_previews.py
       - name: Preserve data and prediction snapshots
         run: |
           git config user.name 'github-actions[bot]'
@@ -76,6 +78,7 @@ jobs:
         run: |
           # Write crawlable (no-JS) prediction summaries into index.html
           python3 generate_static.py
+          python3 generate_pages.py
           mkdir -p _site
           cp *.html styles.css theme.js app.js ads.js consent.js data.js _site/
           # AI insights file is optional; copy it only when present.

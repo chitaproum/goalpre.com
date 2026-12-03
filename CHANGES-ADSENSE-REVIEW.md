@@ -28,3 +28,17 @@ Trend cards fix (27 Nov 2026): "Top trend matches"
 Trend card links (29 Nov 2026)
 - Cards on the home page used to open match-analysis.html (fixed October articles), which never matched the card. Clicking a card now opens that match in the live predictions table (search = home team, day = match day, filters reset).
 - match-analysis.html intro rewritten to say these are dated reference write-ups that are not updated after kick-off, and points to the predictions table for current numbers.
+
+Second rejection ("Low value content") - 3 Dec 2026
+- New generated, data-driven pages (rebuilt by generate_pages.py on every data update, linked from every footer and the sitemap):
+  * track-record.html: honest hit rates and calibration of every saved pre-match Poisson prediction vs real results, by confidence band and league, with baselines.
+  * league-stats.html: goals/game, home/draw/away split, Over 2.5 and BTTS rates per league from the last 12 months.
+- index.html: "Loading yesterday's results / Loading TOP 20" placeholders now contain real static content (filled by generate_static.py).
+- Workflow runs generate_static.py then generate_pages.py before deploy.
+- Finding worth knowing: Over/Under 2.5 predictions at 80%+ confidence landed only ~72% (about 12 points overconfident); 1X2 is well calibrated (within ~3 points). Consider recalibrating the O/U probabilities.
+
+Weekly previews + named analysts (3 Dec 2026)
+- authors.json: Adrian, Boiko, Daniel, Micini (Expert Analysis). Listed on about.html; how-we-write.html explains automated vs analyst previews.
+- generate_previews.py (runs in the data workflow, before the commit step): each ISO week picks up to 6 top trend matches (popular leagues, next 7 days, max 2 per league, outlier totals excluded) and writes preview-<date>-<home>-vs-<away>.html from real data (model view, standings, form, last-5 results, head-to-head, goal profile). After full time the page adds the real result and whether the model's call landed.
+- Byline honesty: "Analysis by <name>, Expert Analysis" appears ONLY if commentary/<slug>.txt has a valid author line and 40+ words; otherwise the page says "Automated statistical preview". See commentary/README.md.
+- previews-index.json, commentary stubs, match-analysis.html listing and sitemap.xml entries are committed by the workflow.

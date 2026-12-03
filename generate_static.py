@@ -90,7 +90,49 @@ def build(data):
                 '(expected goals %.1f&ndash;%.1f)' % (f['prediction']['expH'], f['prediction']['expA']))
              for pr, f, k, pb in trend]
     hagrid = '<ul class="static-picks">' + ''.join(items) + '</ul>'
-    return {'TP1X2': tp1x2, 'TPOU': tpou, 'HAGRID': hagrid}, day
+    blocks = {'TP1X2': tp1x2, 'TPOU': tpou, 'HAGRID': hagrid}
+
+    # Next-7-days lists for the TOP 20 view
+    horizon = (dt.date.fromisoformat(day) + dt.timedelta(days=7)).isoformat()
+    week = [f for f in data['fixtures'] if f.get('status') == 'NS' and f.get('prediction')
+            and day <= f['date'][:10] <= horizon and f.get('leagueId') in {l['id'] for l in data.get('popularLeagues', [])}]
+    w1 = []
+    for f in week:
+        p = f['prediction']; probs = {'H': p['pHome'], 'D': p['pDraw'], 'A': p['pAway']}; k = max(probs, key=probs.get)
+        w1.append((probs[k], f, k, probs))
+    w1.sort(key=lambda t: -t[0])
+    blocks['TOP201X2'] = '<ul class="static-picks">' + ''.join(
+        li(f, '<b>%s %s</b>' % (LABEL[k], pct(pr)), '(%s)' % esc(f['date'][:10])) for pr, f, k, pb in w1[:10]) + '</ul>' if w1 else ''
+    wo = []
+    for f in week:
+        p = f['prediction']
+        if p['expTotal'] > 4.5:
+            continue
+        over = p['pOver'] >= 0.5; wo.append((p['pOver'] if over else 1 - p['pOver'], f, over, p))
+    wo.sort(key=lambda t: -t[0])
+    blocks['TOP20OU'] = '<ul class="static-picks">' + ''.join(
+        li(f, '<b>%s 2.5 goals %s</b>' % ('Over' if o else 'Under', pct(pr)), '(%s)' % esc(f['date'][:10])) for pr, f, o, p in wo[:10]) + '</ul>' if wo else ''
+
+    # Yesterday's high-confidence 1X2 picks with real results
+    yday = (dt.date.fromisoformat(data.get('today') or day) - dt.timedelta(days=1)).isoformat()
+    rows = []
+    seen = set()
+    for f in data['fixtures'] + data.get('recentResults', []):
+        if f['id'] in seen:
+            continue
+        seen.add(f['id'])
+        if f['date'][:10] != yday or f.get('status') != 'FT' or f.get('fh') is None or not f.get('prediction'):
+            continue
+        p = f['prediction']; probs = {'H': p['pHome'], 'D': p['pDraw'], 'A': p['pAway']}; k = max(probs, key=probs.get)
+        if probs[k] < 0.6:
+            continue
+        act = 'H' if f['fh'] > f['fa'] else 'A' if f['fa'] > f['fh'] else 'D'
+        ht = '%s-%s' % tuple(f['ht']) if f.get('ht') and None not in f['ht'] else '&ndash;'
+        rows.append((probs[k], '<tr><td>%s</td><td>%s v %s</td><td>%s %s</td><td>%s</td><td>%s-%s</td><td>%s</td></tr>' % (
+            esc(f['league']), esc(f['home']), esc(f['away']), LABEL[k], pct(probs[k]), ht, f['fh'], f['fa'], 'HIT' if k == act else 'miss')))
+    rows.sort(key=lambda t: -t[0])
+    blocks['HYBODY'] = ''.join(r for _, r in rows[:15]) or '<tr><td colspan="6" class="empty">Results appear here once yesterday&rsquo;s matches are final.</td></tr>'
+    return blocks, day
 
 
 def main():
