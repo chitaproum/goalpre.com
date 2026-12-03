@@ -44,11 +44,15 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
         run: python generate_insights.py
+      - name: Build weekly match previews (data-driven; analyst commentary optional)
+        run: python3 generate_previews.py
       - name: Preserve data and prediction snapshots
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data.js prediction-archive.json h2h-cache.json odds-cache.json league-discovery-cache.json ai-insights.js ai-insights-cache.json
+          git add previews-index.json commentary match-analysis.html sitemap.xml
+          for f in preview-*.html; do [ -e "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo 'No data changes to commit.'
           else
@@ -76,6 +80,7 @@ jobs:
         run: |
           # Write crawlable (no-JS) prediction summaries into index.html
           python3 generate_static.py
+          python3 generate_pages.py
           mkdir -p _site
           cp *.html styles.css theme.js app.js ads.js consent.js data.js _site/
           # AI insights file is optional; copy it only when present.
