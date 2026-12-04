@@ -321250,5 +321250,195 @@
       "expA": 1.0195921298411414,
       "expTotal": 2.506333874209777
     }
+  },
+  "1654240": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-06T09:30:00+00:00",
+    "home": "Surkhon",
+    "away": "Kokand-1912",
+    "league": "Super League · Uzbekistan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3889432666767466,
+      "pDraw": 0.32666144719796675,
+      "pAway": 0.2843952861252866,
+      "pOver": 0.26936124336510675,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.995811671836159,
+      "expA": 0.8041674380203799,
+      "expTotal": 1.799979109856539
+    }
+  },
+  "1654241": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-06T12:00:00+00:00",
+    "home": "Xorazm",
+    "away": "Bunyodkor",
+    "league": "Super League · Uzbekistan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42624752804437355,
+      "pDraw": 0.2751074618970993,
+      "pAway": 0.29864501005852717,
+      "pOver": 0.4245406145830098,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3206435215269083,
+      "expA": 1.057716908282304,
+      "expTotal": 2.378360429809212
+    }
+  },
+  "1654200": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-11T22:30:00+00:00",
+    "home": "Aurora",
+    "away": "Blooming",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4656789814897141,
+      "pDraw": 0.25822711188263525,
+      "pAway": 0.27609390662765065,
+      "pOver": 0.47815162475317985,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.496988467357081,
+      "expA": 1.0901538801153,
+      "expTotal": 2.5871423474723807
+    }
+  },
+  "1654201": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-11T22:30:00+00:00",
+    "home": "The Strongest",
+    "away": "Guabirá",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6471497233563449,
+      "pDraw": 0.1795124035015587,
+      "pAway": 0.17333787314209648,
+      "pOver": 0.7148275887146086,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.4927599262637337,
+      "expA": 1.233878647060176,
+      "expTotal": 3.7266385733239096
+    }
+  },
+  "1654202": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-12T00:30:00+00:00",
+    "home": "Oriente Petrolero",
+    "away": "Real Oruro",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6575975533440187,
+      "pDraw": 0.16566272088400014,
+      "pAway": 0.17673972577198122,
+      "pOver": 0.7894373123667767,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.816908110118065,
+      "expA": 1.4462526182426396,
+      "expTotal": 4.263160728360704
+    }
+  },
+  "1654205": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-12T19:00:00+00:00",
+    "home": "Real Tomayapo",
+    "away": "Universitario de Vinto",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.26914505166849567,
+      "pDraw": 0.25622161759097867,
+      "pAway": 0.4746333307405257,
+      "pOver": 0.4818589093718649,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0796657503855078,
+      "expA": 1.5222995463742557,
+      "expTotal": 2.6019652967597633
+    }
+  },
+  "1654203": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-12T19:00:00+00:00",
+    "home": "ABB",
+    "away": "Nacional Potosí",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.25800090009698895,
+      "pDraw": 0.1992535696811627,
+      "pAway": 0.5427455302218483,
+      "pOver": 0.7362874346330989,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.5537001245472197,
+      "expA": 2.2961761611016795,
+      "expTotal": 3.8498762856488993
+    }
+  },
+  "1654204": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-12T19:00:00+00:00",
+    "home": "Gualberto Villarroel SJ",
+    "away": "Independiente Petrolero",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3323996129812614,
+      "pDraw": 0.23039703496101643,
+      "pAway": 0.4372033520577221,
+      "pOver": 0.6306558549055584,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5029722446139748,
+      "expA": 1.7512532216164438,
+      "expTotal": 3.2542254662304186
+    }
+  },
+  "1654206": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-13T20:00:00+00:00",
+    "home": "Real Potosí",
+    "away": "Always Ready",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.23646315737289153,
+      "pDraw": 0.27705741806715317,
+      "pAway": 0.4864794245599553,
+      "pOver": 0.38513074107368206,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.8620524814444218,
+      "expA": 1.3675961184303602,
+      "expTotal": 2.229648599874782
+    }
+  },
+  "1654207": {
+    "savedAt": "2026-12-04T13:26:43.851204+00:00",
+    "kickoffUtc": "2026-12-13T20:00:00+00:00",
+    "home": "San Antonio Bulo Bulo",
+    "away": "Bolívar",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.09694987538233094,
+      "pDraw": 0.1412814476695337,
+      "pAway": 0.7617686769481354,
+      "pOver": 0.7119591705247543,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.9251785043552375,
+      "expA": 2.808584209664376,
+      "expTotal": 3.7337627140196132
+    }
   }
 }
