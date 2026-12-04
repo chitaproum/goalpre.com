@@ -53,6 +53,60 @@
    "home": "Deportivo La Coruna",
    "away": "Barcelona",
    "kickoffUtc": "2026-11-29T15:15:00+00:00"
+  },
+  {
+   "id": 1575562,
+   "slug": "preview-2026-12-04-sporting-cp-vs-maritimo",
+   "week": "2026-W49",
+   "league": "Primeira Liga",
+   "home": "Sporting CP",
+   "away": "Maritimo",
+   "kickoffUtc": "2026-12-04T20:15:00+00:00"
+  },
+  {
+   "id": 1570476,
+   "slug": "preview-2026-12-05-barcelona-vs-celta-vigo",
+   "week": "2026-W49",
+   "league": "La Liga",
+   "home": "Barcelona",
+   "away": "Celta Vigo",
+   "kickoffUtc": "2026-12-05T20:00:00+00:00"
+  },
+  {
+   "id": 1636263,
+   "slug": "preview-2026-12-10-hapoel-beer-sheva-vs-juventus",
+   "week": "2026-W49",
+   "league": "UEFA Europa League",
+   "home": "Hapoel Beer Sheva",
+   "away": "Juventus",
+   "kickoffUtc": "2026-12-10T17:45:00+00:00"
+  },
+  {
+   "id": 1575559,
+   "slug": "preview-2026-12-05-nacional-vs-benfica",
+   "week": "2026-W49",
+   "league": "Primeira Liga",
+   "home": "Nacional",
+   "away": "Benfica",
+   "kickoffUtc": "2026-12-05T15:30:00+00:00"
+  },
+  {
+   "id": 1550223,
+   "slug": "preview-2026-12-06-lazio-vs-atalanta",
+   "week": "2026-W49",
+   "league": "Serie A",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "kickoffUtc": "2026-12-06T14:00:00+00:00"
+  },
+  {
+   "id": 1575239,
+   "slug": "preview-2026-12-04-bayern-munchen-vs-sc-paderborn-07",
+   "week": "2026-W49",
+   "league": "Bundesliga",
+   "home": "Bayern München",
+   "away": "SC Paderborn 07",
+   "kickoffUtc": "2026-12-04T19:30:00+00:00"
   }
  ]
 }

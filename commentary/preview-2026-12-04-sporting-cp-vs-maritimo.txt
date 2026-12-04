@@ -1,0 +1,3 @@
+author: 
+# Write 2-4 paragraphs of your own analysis below. Separate paragraphs with a blank line.
+# Author must be one of: Adrian, Boiko, Daniel, Micini. Leave this file unchanged to publish without a byline.
