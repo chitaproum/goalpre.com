@@ -45,6 +45,7 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL }}
         run: python generate_insights.py
       - name: Build weekly match previews (data-driven; analyst commentary optional)
+        continue-on-error: true
         run: python3 generate_previews.py
       - name: Preserve data and prediction snapshots
         run: |
