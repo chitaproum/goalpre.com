@@ -103,6 +103,7 @@ def h2h(res, a, b, before, n=5):
 
 
 def commentary(slug):
+    (ROOT / 'commentary').mkdir(exist_ok=True)
     p = ROOT / 'commentary' / (slug + '.txt')
     authors = {a['name']: a for a in json.loads((ROOT / 'authors.json').read_text(encoding='utf-8'))}
     if not p.exists():
@@ -194,6 +195,8 @@ def ordinal(n):
 def listing(index, fxmap, res):
     by = {}
     for p in sorted(index['previews'], key=lambda p: p['kickoffUtc'], reverse=True):
+        if not (ROOT / (p['slug'] + '.html')).exists():
+            continue
         by.setdefault(p['week'], []).append(p)
     out = ['<!--PREVIEWS:START-->']
     for i, (wk, items) in enumerate(sorted(by.items(), reverse=True)):
@@ -219,7 +222,10 @@ def main():
     for meta in index['previews']:
         fx = allfx.get(meta['id'])
         if fx and fx.get('prediction'):
-            build_page(data, res, today, meta, fx); built += 1
+            try:
+                build_page(data, res, today, meta, fx); built += 1
+            except Exception as e:  # keep going; one bad page must not block the rest
+                print('WARN: preview %s failed: %s' % (meta['slug'], e), file=sys.stderr)
         elif not (ROOT / (meta['slug'] + '.html')).exists() and fx:
             pass
     INDEX.write_text(json.dumps(index, indent=1, ensure_ascii=False), encoding='utf-8')
@@ -235,7 +241,7 @@ def main():
     sm = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
     for meta in index['previews']:
         loc = 'https://goalpre.com/%s.html' % meta['slug']
-        if loc not in sm:
+        if loc not in sm and (ROOT / (meta['slug'] + '.html')).exists():
             sm = sm.replace('</urlset>', '  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>\n</urlset>' % (loc, today.isoformat()))
     (ROOT / 'sitemap.xml').write_text(sm, encoding='utf-8')
     print('Previews in index: %d, pages built: %d' % (len(index['previews']), built))
