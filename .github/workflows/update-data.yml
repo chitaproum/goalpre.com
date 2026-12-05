@@ -52,7 +52,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data.js prediction-archive.json h2h-cache.json odds-cache.json league-discovery-cache.json ai-insights.js ai-insights-cache.json
-          git add previews-index.json commentary match-analysis.html sitemap.xml
+          git add previews-index.json previews-map.js commentary match-analysis.html sitemap.xml
           for f in preview-*.html; do [ -e "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo 'No data changes to commit.'
@@ -84,6 +84,7 @@ jobs:
           python3 generate_pages.py
           mkdir -p _site
           cp *.html styles.css theme.js app.js ads.js consent.js data.js _site/
+          if [ -f previews-map.js ]; then cp previews-map.js _site/; fi
           # AI insights file is optional; copy it only when present.
           if [ -f ai-insights.js ]; then cp ai-insights.js _site/; fi
           for folder in images assets; do
