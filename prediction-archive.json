@@ -328888,5 +328888,385 @@
       "expA": 0.9614316383516571,
       "expTotal": 2.674702863649785
     }
+  },
+  "1654347": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-08T14:00:00+00:00",
+    "home": "Samtredia",
+    "away": "Spaeri",
+    "league": "Erovnuli Liga · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5003081268285531,
+      "pDraw": 0.2256134025869012,
+      "pAway": 0.2740784705845457,
+      "pOver": 0.6207348632922202,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8718678845999996,
+      "expA": 1.335027659,
+      "expTotal": 3.2068955436
+    }
+  },
+  "1654348": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-08T15:00:00+00:00",
+    "home": "Gagra",
+    "away": "Shturmi",
+    "league": "Erovnuli Liga · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2938287263670753,
+      "pDraw": 0.2507318681226212,
+      "pAway": 0.4554394055103035,
+      "pOver": 0.5190709040020309,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1986957311,
+      "expA": 1.5545302136,
+      "expTotal": 2.7532259447
+    }
+  },
+  "1654349": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-13T08:00:00+00:00",
+    "home": "Spaeri",
+    "away": "Samtredia",
+    "league": "Erovnuli Liga · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.36236137717218053,
+      "pDraw": 0.23566616618618788,
+      "pAway": 0.40197245664163156,
+      "pOver": 0.6118296722414978,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.53528180785,
+      "expA": 1.627711204,
+      "expTotal": 3.16299301185
+    }
+  },
+  "1654361": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-15T18:00:00+00:00",
+    "home": "Europa Fc",
+    "away": "Malaga",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34736159552575524,
+      "pDraw": 0.21372944335089686,
+      "pAway": 0.4389089611233479,
+      "pOver": 0.7200596840595012,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.755129938066444,
+      "expA": 1.9867617400995212,
+      "expTotal": 3.741891678165965
+    }
+  },
+  "1654362": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-15T18:00:00+00:00",
+    "home": "Zamora",
+    "away": "Real Betis",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4416650843077862,
+      "pDraw": 0.2435628015344628,
+      "pAway": 0.3147721141577509,
+      "pOver": 0.5608425649111423,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6089243752930389,
+      "expA": 1.322120092172957,
+      "expTotal": 2.9310444674659957
+    }
+  },
+  "1654365": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-15T20:00:00+00:00",
+    "home": "Zaragoza",
+    "away": "Barcelona",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.7153478188884433,
+      "pDraw": 0.1546977244113535,
+      "pAway": 0.12995445670020314,
+      "pOver": 0.7423831327591062,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.7857520642524998,
+      "expA": 1.13668182005,
+      "expTotal": 3.9224338843024995
+    }
+  },
+  "1654364": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-15T20:00:00+00:00",
+    "home": "FC Cartagena",
+    "away": "Sevilla",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.18956751865380042,
+      "pDraw": 0.16479403594670103,
+      "pAway": 0.6456384453994986,
+      "pOver": 0.814616870431395,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.5794289521949925,
+      "expA": 2.9067967110142905,
+      "expTotal": 4.486225663209283
+    }
+  },
+  "1654363": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-15T20:00:00+00:00",
+    "home": "Antequera",
+    "away": "Villarreal",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.39236432738580485,
+      "pDraw": 0.2382809106927488,
+      "pAway": 0.36935476192144634,
+      "pOver": 0.5996246862871066,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5794289521949925,
+      "expA": 1.526199946144734,
+      "expTotal": 3.1056288983397264
+    }
+  },
+  "1654350": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T08:00:00+00:00",
+    "home": "Shturmi",
+    "away": "Gagra",
+    "league": "Erovnuli Liga · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.548204696086129,
+      "pDraw": 0.2322595529026659,
+      "pAway": 0.21953575101120504,
+      "pOver": 0.5371284396405424,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.78770974564,
+      "expA": 1.042344114,
+      "expTotal": 2.83005385964
+    }
+  },
+  "1654367": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T18:00:00+00:00",
+    "home": "Girona",
+    "away": "Alaves",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.32962497064089274,
+      "pDraw": 0.21225242702962538,
+      "pAway": 0.4581226023294818,
+      "pOver": 0.7211365755972869,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.7115225797777878,
+      "expA": 2.0375195030078213,
+      "expTotal": 3.749042082785609
+    }
+  },
+  "1654366": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T18:00:00+00:00",
+    "home": "Castellón",
+    "away": "Albacete",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5260599666540072,
+      "pDraw": 0.21842926262510665,
+      "pAway": 0.2555107707208861,
+      "pOver": 0.6390497252259629,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9757098349433773,
+      "expA": 1.322120092172957,
+      "expTotal": 3.297829927116334
+    }
+  },
+  "1654368": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T18:00:00+00:00",
+    "home": "Reddis",
+    "away": "Real Sociedad",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5018075176464722,
+      "pDraw": 0.21906003063027554,
+      "pAway": 0.27913245172325224,
+      "pOver": 0.6565913923079184,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9643172800474997,
+      "expA": 1.42239190135,
+      "expTotal": 3.3867091813974994
+    }
+  },
+  "1654371": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T20:00:00+00:00",
+    "home": "Mirandes",
+    "away": "Deportivo La Coruna",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3256365925277163,
+      "pDraw": 0.18368427003776253,
+      "pAway": 0.4906791374345212,
+      "pOver": 0.8560150290399193,
+      "scoreH": 2,
+      "scoreA": 2,
+      "expH": 2.1962897318203107,
+      "expA": 2.677051582024386,
+      "expTotal": 4.873341313844697
+    }
+  },
+  "1654372": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T20:00:00+00:00",
+    "home": "Rayo Majadahonda",
+    "away": "Osasuna",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2297414682612706,
+      "pDraw": 0.2375813743847476,
+      "pAway": 0.5326771573539818,
+      "pOver": 0.5256382082292901,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0510544418638132,
+      "expA": 1.7302911669347112,
+      "expTotal": 2.7813456087985244
+    }
+  },
+  "1654373": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T20:00:00+00:00",
+    "home": "Sant Andreu",
+    "away": "Valencia",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.30254524175465447,
+      "pDraw": 0.24318536228460602,
+      "pAway": 0.4542693959607395,
+      "pOver": 0.5569165223318047,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.285746273931357,
+      "expA": 1.628251239948823,
+      "expTotal": 2.91399751388018
+    }
+  },
+  "1654369": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T20:00:00+00:00",
+    "home": "FC Andorra",
+    "away": "Tenerife",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4368535103281853,
+      "pDraw": 0.22880997985080861,
+      "pAway": 0.33433650982100604,
+      "pOver": 0.6392180035301803,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.77051342597388,
+      "expA": 1.526199946144734,
+      "expTotal": 3.2967133721186137
+    }
+  },
+  "1654370": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-16T20:00:00+00:00",
+    "home": "Arosa",
+    "away": "Atletico Madrid",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5287700787738275,
+      "pDraw": 0.23158289154415332,
+      "pAway": 0.23964702968201912,
+      "pOver": 0.5618962556030854,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8000339833,
+      "expA": 1.13668182005,
+      "expTotal": 2.9367158033500003
+    }
+  },
+  "1654374": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-17T18:00:00+00:00",
+    "home": "Cadiz",
+    "away": "Sporting Gijon",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34438333244665953,
+      "pDraw": 0.22689044891873536,
+      "pAway": 0.42872621863460514,
+      "pOver": 0.6520205590489505,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5794289521949925,
+      "expA": 1.7821290371204286,
+      "expTotal": 3.361557989315421
+    }
+  },
+  "1654375": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-17T20:00:00+00:00",
+    "home": "Granada CF",
+    "away": "Athletic Club",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4030646935941175,
+      "pDraw": 0.2286683340584491,
+      "pAway": 0.3682669723474334,
+      "pOver": 0.6478012650330046,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7115225797777878,
+      "expA": 1.628251239948823,
+      "expTotal": 3.3397738197266107
+    }
+  },
+  "1654376": {
+    "savedAt": "2026-12-05T17:11:39.340837+00:00",
+    "kickoffUtc": "2026-12-17T20:00:00+00:00",
+    "home": "Real Ávila",
+    "away": "Real Madrid",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4483531982082747,
+      "pDraw": 0.2591082038245977,
+      "pAway": 0.29253859796712756,
+      "pOver": 0.48343989800784615,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.471467389805,
+      "expA": 1.13668182005,
+      "expTotal": 2.608149209855
+    }
   }
 }

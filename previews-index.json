@@ -107,6 +107,15 @@
    "home": "Estoril",
    "away": "Santa Clara",
    "kickoffUtc": "2026-12-12T15:30:00+00:00"
+  },
+  {
+   "id": 1552837,
+   "slug": "preview-2026-12-05-lens-vs-le-havre",
+   "week": "2026-W49",
+   "league": "Ligue 1",
+   "home": "Lens",
+   "away": "Le Havre",
+   "kickoffUtc": "2026-12-05T19:45:00+00:00"
   }
  ]
 }
