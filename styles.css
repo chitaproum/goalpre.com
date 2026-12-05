@@ -1431,3 +1431,5 @@ tr.stats-row .ai-insight p,td.col-match .ai-insight p{max-width:100%}
 .ai-badges .ai-insight{margin-top:0}
 .ai-insight>summary{flex-wrap:wrap}
 .ai-insight>summary .ai-conf{margin-left:2px}
+
+.ha-more{display:block;margin-top:8px;font-size:.88em;font-weight:600;color:var(--accent, #0c7a4d)}

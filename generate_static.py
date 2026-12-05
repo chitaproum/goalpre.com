@@ -49,10 +49,24 @@ def pct(x):
     return '%d%%' % round(x * 100)
 
 
+def _preview_slugs():
+    try:
+        idx = json.loads((ROOT / 'previews-index.json').read_text(encoding='utf-8'))
+        return {m['id']: m['slug'] + '.html' for m in idx['previews'] if (ROOT / (m['slug'] + '.html')).exists()}
+    except Exception:
+        return {}
+
+
+PREV = _preview_slugs()
+
+
 def li(f, lead, detail):
-    return ('<li><strong>%s vs %s</strong> <span class="sp-meta">%s &middot; %s UTC</span>'
+    title = '%s vs %s' % (esc(f['home']), esc(f['away']))
+    if f['id'] in PREV:
+        title = '<a href="%s">%s</a>' % (PREV[f['id']], title)
+    return ('<li><strong>%s</strong> <span class="sp-meta">%s &middot; %s UTC</span>'
             '<br>%s <span class="sp-meta">%s</span></li>') % (
-        esc(f['home']), esc(f['away']), esc(f['league']), esc(f['date'][11:16]), lead, detail)
+        title, esc(f['league']), esc(f['date'][11:16]), lead, detail)
 
 
 def build(data):

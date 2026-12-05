@@ -18,7 +18,8 @@ from pathlib import Path
 import generate_pages as gp
 
 ROOT = Path(__file__).resolve().parent
-WEEKLY_QUOTA = 6
+UPCOMING_TARGET = 6   # unplayed previews kept available
+WEEKLY_CAP = 12       # max new previews per ISO week
 INDEX = ROOT / 'previews-index.json'
 esc = gp.esc
 
@@ -35,9 +36,13 @@ def poisson_scores(lh, la, top=3, maxg=7):
 
 
 def pick_new(data, index, today):
+    """Keep UPCOMING_TARGET unplayed previews available at all times (so every home-page
+    card has an article), without publishing more than WEEKLY_CAP new ones per ISO week."""
     week = '%d-W%02d' % today.isocalendar()[:2]
-    have = [p for p in index['previews'] if p['week'] == week]
-    need = WEEKLY_QUOTA - len(have)
+    fx = {f['id']: f for f in data['fixtures']}
+    upcoming = [p for p in index['previews'] if fx.get(p['id'], {}).get('status') == 'NS']
+    this_week = [p for p in index['previews'] if p['week'] == week]
+    need = min(UPCOMING_TARGET - len(upcoming), WEEKLY_CAP - len(this_week))
     if need <= 0:
         return []
     known = {p['id'] for p in index['previews']}
@@ -49,12 +54,14 @@ def pick_new(data, index, today):
             continue
         if not (today.isoformat() <= f['date'][:10] <= end) or f['prediction']['expTotal'] > 4.5:
             continue
+        if re.search(r'\bW\b|Women|U19|U20|U21|U23|\bII\b|Reserve', f['home'] + ' ' + f['away'] + ' ' + f['league']):
+            continue
         p = f['prediction']
         cands.append((max(p['pHome'], p['pDraw'], p['pAway']), f))
     cands.sort(key=lambda t: -t[0])
     per, out = {}, []
-    for lg in have:
-        per[lg['league']] = per.get(lg['league'], 0) + 1
+    for u in upcoming:
+        per[u['league']] = per.get(u['league'], 0) + 1
     for _, f in cands:
         if per.get(f['league'], 0) >= 2:
             continue
@@ -237,6 +244,9 @@ def main():
     else:
         ma = ma.replace('<nav class="toc"', block + '\n<nav class="toc"', 1)
     (ROOT / 'match-analysis.html').write_text(ma, encoding='utf-8')
+    # id -> page map for the home-page cards (only pages that exist)
+    pm = {str(m['id']): m['slug'] + '.html' for m in index['previews'] if (ROOT / (m['slug'] + '.html')).exists()}
+    (ROOT / 'previews-map.js').write_text('window.PREVIEW_MAP = ' + json.dumps(pm) + ';\n', encoding='utf-8')
     # sitemap
     sm = (ROOT / 'sitemap.xml').read_text(encoding='utf-8')
     for meta in index['previews']:

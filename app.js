@@ -2200,12 +2200,16 @@ function leagueCode(l) {
     var logo2 = f.awayLogo ? '<img src="' + esc(f.awayLogo) + '" alt="" loading="lazy" width="34" height="34">' : '';
     var verdict = 'Model favours: ' + esc(s.lean.txt) + ' &middot; ' + esc(s.gline.txt) + ' &middot; <em>Model strength: ' + esc(trendConfidence(s.score01)) + '</em>';
     var sub = esc(f.home) + ' vs ' + esc(f.away) + ' | ' + esc(f.league || '') + ' | ' + esc(dateStr) + (when ? ' &middot; ' + esc(when) : '');
-    return '<a class="ha-card" href="index.html#view=predictions" data-home="' + esc(f.home) + '" data-day="' + esc(dayOf(f)) + '">'
+    var prev = (window.PREVIEW_MAP || {})[f.id];
+    var open = prev ? '<a class="ha-card" href="' + esc(prev) + '">'
+      : '<a class="ha-card" href="index.html#view=predictions" data-home="' + esc(f.home) + '" data-day="' + esc(dayOf(f)) + '">';
+    return open
       + '<span class="ha-logos" aria-hidden="true">' + logo1 + '<span class="ha-vs">v</span>' + logo2 + '</span>'
       + '<span class="ha-league">' + esc(f.league || '') + '</span>'
       + '<h3>' + esc(f.home) + ' vs ' + esc(f.away) + '</h3>'
       + '<p>' + esc(s.blurb) + '</p>'
       + '<span class="ha-verdict">' + verdict + '</span>'
+      + (prev ? '<span class="ha-more">Read the full preview &rarr;</span>' : '')
       + '</a>';
   }
   function renderHomeTrends() {
@@ -2247,6 +2251,13 @@ function leagueCode(l) {
       return String(a.f.date) < String(b.f.date) ? -1 : 1;
     });
     // de-duplicate to at most one card per fixture
+    // Fixtures that have a published preview article come first, so every card can open its article.
+    var pmap = window.PREVIEW_MAP || {};
+    var withPrev = scored.filter(function (s) { return pmap[s.f.id]; }).sort(function (a, b) {
+      if (Math.abs(b.rank - a.rank) > 0.001) return b.rank - a.rank;
+      return String(a.f.date) < String(b.f.date) ? -1 : 1;
+    });
+    best = withPrev.concat(best);
     var seen = {}, picked = [];
     for (var i = 0; i < best.length && picked.length < 4; i++) {
       var key = fxKey(best[i].f);

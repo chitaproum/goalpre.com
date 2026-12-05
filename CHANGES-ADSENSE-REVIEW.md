@@ -47,3 +47,9 @@ Today list fix (5 Dec 2026)
 - app.js: matches are now grouped into Today/Tomorrow/day pills by the visitor's chosen time zone (the same one used for the kick-off time shown), instead of the data's UTC date. Before, a visitor in UTC+7 saw "06/12 02:45" matches listed under Today 05.12 and lost the evening-UTC matches that are really on their today.
 - app.js: a leftover team search (e.g. "Lecce" after clicking a trend card) is cleared when you click Today/Tomorrow/Weekend/Yesterday/a day pill, so the list shows every match again. Trend cards still open their match with the search applied.
 - app.js: changing the time zone in Settings reloads the page so the day strip, counts and "today" rebuild.
+
+Cards open the preview article (5 Dec 2026)
+- Home "Top trend matches" cards now link to that match's preview article (preview-*.html) when one exists, with a "Read the full preview" line; cards for fixtures without an article still open the predictions table. Fixtures with a published preview are shown first.
+- generate_previews.py now keeps 6 UNPLAYED previews available at all times (max 12 new per ISO week) and writes previews-map.js (fixture id -> page) which index.html loads. The workflow ships and commits previews-map.js.
+- generate_static.py links the static (no-JS) trend list to the preview pages.
+- index.html: app.js cache-buster changed to ?v=20261205a so browsers fetch the new script.
