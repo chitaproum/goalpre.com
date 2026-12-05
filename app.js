@@ -467,9 +467,38 @@
   function isoDate(d) { return d.getFullYear() + '-' + p2(d.getMonth() + 1) + '-' + p2(d.getDate()); }
   function parseDay(s) { var a = s.split('-'); return new Date(+a[0], +a[1] - 1, +a[2]); }
   function addDays(s, n) { var d = parseDay(s); d.setDate(d.getDate() + n); return isoDate(d); }
-  function dayOf(f) { return String(f.date).slice(0, 10); }
+  // Visitor's chosen display time zone (Settings). Read straight from storage because
+  // dayOf() is first used before userSettings is initialised further down.
+  function tzSetting() {
+    try { return localStorage.getItem('pb_tz') || 'default'; } catch (e) { return 'default'; }
+  }
+  var _dayFmt = {};
+  function dayInTz(date, tz) {
+    var fmt = _dayFmt[tz] || (_dayFmt[tz] = new Intl.DateTimeFormat('en-CA', {
+      year: 'numeric', month: '2-digit', day: '2-digit', timeZone: tz === 'local' ? undefined : tz }));
+    return fmt.format(date);
+  }
+  // The calendar day a fixture is shown under. Follows the same time zone as the kick-off
+  // time displayed in the table, so "Today" never lists a match that is dated tomorrow
+  // (and never drops one that kicks off later today for the visitor).
+  function dayOf(f) {
+    var tz = tzSetting();
+    if (tz !== 'default' && f.kickoffUtc) {
+      var c = f._dk;
+      if (c && c.tz === tz) return c.d;
+      try {
+        var t = new Date(f.kickoffUtc);
+        if (!isNaN(t.getTime())) { var d = dayInTz(t, tz); f._dk = { tz: tz, d: d }; return d; }
+      } catch (e) {}
+    }
+    return String(f.date).slice(0, 10);
+  }
   function showDay(s) { var a = s.split('-'); return a[2] + '.' + a[1] + '.' + a[0]; }
-  var REAL_TODAY = isoDate(new Date());
+  var REAL_TODAY = (function () {
+    var tz = tzSetting();
+    if (tz !== 'default' && tz !== 'local') { try { return dayInTz(new Date(), tz); } catch (e) {} }
+    return isoDate(new Date());
+  })();
   /* "Today" always follows the visitor's real clock, so the Today panel stops
      showing matches that have already been played once the data snapshot ages.
      The data is refreshed a few times a day by the workflow; between refreshes
@@ -558,7 +587,8 @@
       default: return null;
     }
   }
-  function setPeriod(period) { state.period = period; state.day = null; renderPredictions();
+  function clearSearch() { state.search = ''; var sb = $('#searchBox'); if (sb) sb.value = ''; }
+  function setPeriod(period, keepSearch) { if (!keepSearch) clearSearch(); state.period = period; state.day = null; renderPredictions();
 
     // Bind Settings UI (Timezone & Odds Format)
     var tzSel = $('#tzSelect');
@@ -566,7 +596,7 @@
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -584,10 +614,11 @@
       });
     }
  }
-  function setDay(d) {
-    if (d === REF) { setPeriod('today'); return; }
-    if (d === addDays(REF, 1)) { setPeriod('tomorrow'); return; }
-    if (d === addDays(REF, -1)) { setPeriod('yesterday'); return; }
+  function setDay(d, keepSearch) {
+    if (d === REF) { setPeriod('today', keepSearch); return; }
+    if (d === addDays(REF, 1)) { setPeriod('tomorrow', keepSearch); return; }
+    if (d === addDays(REF, -1)) { setPeriod('yesterday', keepSearch); return; }
+    if (!keepSearch) clearSearch();
     state.period = 'day'; state.day = d; renderPredictions();
 
     // Bind Settings UI (Timezone & Odds Format)
@@ -596,7 +627,7 @@
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -881,7 +912,7 @@
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -1499,7 +1530,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -1530,7 +1561,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -1598,7 +1629,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -1632,7 +1663,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -1792,7 +1823,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -1828,7 +1859,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -2239,10 +2270,11 @@ function leagueCode(l) {
         if (!a || !a.getAttribute('data-home')) return;
         e.preventDefault();
         state.league = 'all'; state.country = 'all'; state.tip = 'all'; state.minProb = 0;
+        showView('predictions');
+        setDay(a.getAttribute('data-day'), true);
         state.search = a.getAttribute('data-home');
         var sb = $('#searchBox'); if (sb) sb.value = state.search;
-        showView('predictions');
-        setDay(a.getAttribute('data-day'));
+        renderPredictions();
       });
     }
   }
@@ -2629,7 +2661,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -2784,7 +2816,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -2913,7 +2945,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -2941,7 +2973,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -2968,7 +3000,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();
@@ -2995,7 +3027,7 @@ function leagueCode(l) {
       tzSel.value = userSettings.timezone;
       tzSel.addEventListener('change', function () {
         userSettings.timezone = tzSel.value;
-        localStorage.setItem('pb_tz', tzSel.value);
+        localStorage.setItem('pb_tz', tzSel.value); location.reload(); return;
         renderPredictions();
         if (state.activeTab === 'results') renderResults();
         if (leaguePageState.name) renderLeaguePage();

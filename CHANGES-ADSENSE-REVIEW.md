@@ -42,3 +42,8 @@ Weekly previews + named analysts (3 Dec 2026)
 - generate_previews.py (runs in the data workflow, before the commit step): each ISO week picks up to 6 top trend matches (popular leagues, next 7 days, max 2 per league, outlier totals excluded) and writes preview-<date>-<home>-vs-<away>.html from real data (model view, standings, form, last-5 results, head-to-head, goal profile). After full time the page adds the real result and whether the model's call landed.
 - Byline honesty: "Analysis by <name>, Expert Analysis" appears ONLY if commentary/<slug>.txt has a valid author line and 40+ words; otherwise the page says "Automated statistical preview". See commentary/README.md.
 - previews-index.json, commentary stubs, match-analysis.html listing and sitemap.xml entries are committed by the workflow.
+
+Today list fix (5 Dec 2026)
+- app.js: matches are now grouped into Today/Tomorrow/day pills by the visitor's chosen time zone (the same one used for the kick-off time shown), instead of the data's UTC date. Before, a visitor in UTC+7 saw "06/12 02:45" matches listed under Today 05.12 and lost the evening-UTC matches that are really on their today.
+- app.js: a leftover team search (e.g. "Lecce" after clicking a trend card) is cleared when you click Today/Tomorrow/Weekend/Yesterday/a day pill, so the list shows every match again. Trend cards still open their match with the search applied.
+- app.js: changing the time zone in Settings reloads the page so the day strip, counts and "today" rebuild.
