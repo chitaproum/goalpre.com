@@ -328850,5 +328850,43 @@
       "expA": 1.5595216416,
       "expTotal": 3.6815412503025
     }
+  },
+  "1654321": {
+    "savedAt": "2026-12-05T07:41:56.167489+00:00",
+    "kickoffUtc": "2026-12-08T23:00:00+00:00",
+    "home": "Universitario",
+    "away": "Alianza Lima",
+    "league": "Primera División · Peru",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2813216315851514,
+      "pDraw": 0.2584536173352231,
+      "pAway": 0.46022475107962557,
+      "pOver": 0.4802440788014548,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1056463841044055,
+      "expA": 1.489801065476633,
+      "expTotal": 2.5954474495810382
+    }
+  },
+  "1654322": {
+    "savedAt": "2026-12-05T07:41:56.167489+00:00",
+    "kickoffUtc": "2026-12-13T22:00:00+00:00",
+    "home": "Alianza Lima",
+    "away": "Universitario",
+    "league": "Primera División · Peru",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5503805925857105,
+      "pDraw": 0.23881606981490036,
+      "pAway": 0.2108033375993892,
+      "pOver": 0.49974281410916505,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.7132712252981277,
+      "expA": 0.9614316383516571,
+      "expTotal": 2.674702863649785
+    }
   }
 }
