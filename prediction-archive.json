@@ -335709,5 +335709,138 @@
       "expA": 2.1309472431,
       "expTotal": 3.5958274100775
     }
+  },
+  "1654420": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-08T12:00:00+00:00",
+    "home": "Kolkheti Poti",
+    "away": "FC Iberia 1999 II",
+    "league": "Erovnuli Liga 2 · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4659753084940204,
+      "pDraw": 0.2498214725199497,
+      "pAway": 0.2842032189860299,
+      "pOver": 0.5176206488783612,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.57383986069,
+      "expA": 1.1734411998,
+      "expTotal": 2.7472810604899998
+    }
+  },
+  "1654421": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-08T14:00:00+00:00",
+    "home": "Gonio",
+    "away": "Odishi 1919",
+    "league": "Erovnuli Liga 2 · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4943730727967866,
+      "pDraw": 0.25202241877073245,
+      "pAway": 0.25360450843248095,
+      "pOver": 0.48766196695726644,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.57383986069,
+      "expA": 1.0514880882000002,
+      "expTotal": 2.62532794889
+    }
+  },
+  "1654424": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-09T10:00:00+00:00",
+    "home": "Seoul E-Land FC",
+    "away": "Gwangju FC",
+    "league": "K League 1 · South Korea",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6280082401597866,
+      "pDraw": 0.19653278470048438,
+      "pAway": 0.17545897513972894,
+      "pOver": 0.634906262885036,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.2032285582299997,
+      "expA": 1.0786393328000001,
+      "expTotal": 3.28186789103
+    }
+  },
+  "1654377": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-11T08:30:00+00:00",
+    "home": "South Melbourne",
+    "away": "Preston Lions",
+    "league": "Australian Championship · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.365150772166387,
+      "pDraw": 0.24735597845607027,
+      "pAway": 0.38749324937754265,
+      "pOver": 0.5555679345026231,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.428832030151376,
+      "expA": 1.47899037033627,
+      "expTotal": 2.907822400487646
+    }
+  },
+  "1654425": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-12T05:00:00+00:00",
+    "home": "Gwangju FC",
+    "away": "Seoul E-Land FC",
+    "league": "K League 1 · South Korea",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2462664069164634,
+      "pDraw": 0.22257840861635964,
+      "pAway": 0.5311551844671769,
+      "pOver": 0.6100155634567971,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2404352327200001,
+      "expA": 1.9158509202,
+      "expTotal": 3.15628615292
+    }
+  },
+  "1654423": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-13T08:00:00+00:00",
+    "home": "Odishi 1919",
+    "away": "Gonio",
+    "league": "Erovnuli Liga 2 · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.330456361616578,
+      "pDraw": 0.2642671233446966,
+      "pAway": 0.4052765150387253,
+      "pOver": 0.47584460887709373,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.20921130143,
+      "expA": 1.3685564006,
+      "expTotal": 2.57776770203
+    }
+  },
+  "1654422": {
+    "savedAt": "2026-12-06T17:05:58.968091+00:00",
+    "kickoffUtc": "2026-12-13T08:00:00+00:00",
+    "home": "FC Iberia 1999 II",
+    "away": "Kolkheti Poti",
+    "league": "Erovnuli Liga 2 · Georgia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3670062930474037,
+      "pDraw": 0.2572177345926849,
+      "pAway": 0.3757759723599115,
+      "pOver": 0.5106035943483858,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.34945737977,
+      "expA": 1.3685564006,
+      "expTotal": 2.7180137803699997
+    }
   }
 }
