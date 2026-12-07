@@ -335842,5 +335842,613 @@
       "expA": 1.3685564006,
       "expTotal": 2.7180137803699997
     }
+  },
+  "1654431": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-12T21:00:00+00:00",
+    "home": "Deportivo Camioneros",
+    "away": "Arsenal Sarandi",
+    "league": "Primera B Metropolitana · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.33856314353003314,
+      "pDraw": 0.3011335196042304,
+      "pAway": 0.36030333686573646,
+      "pOver": 0.34517597885660983,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0193383015338013,
+      "expA": 1.061540420819058,
+      "expTotal": 2.0808787223528595
+    }
+  },
+  "1654432": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-19T21:00:00+00:00",
+    "home": "Arsenal Sarandi",
+    "away": "Deportivo Camioneros",
+    "league": "Primera B Metropolitana · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4385651907391333,
+      "pDraw": 0.29333005110151245,
+      "pAway": 0.26810475815935425,
+      "pOver": 0.3522536642574138,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.2207714839419166,
+      "expA": 0.886381131768523,
+      "expTotal": 2.1071526157104397
+    }
+  },
+  "1593725": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:00:00+00:00",
+    "home": "Macarthur",
+    "away": "Central Coast Mariners",
+    "league": "A-League · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6119983241103519,
+      "pDraw": 0.21541687946931315,
+      "pAway": 0.17258479642033497,
+      "pOver": 0.5435807460957095,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.9397564021110272,
+      "expA": 0.91924568093407,
+      "expTotal": 2.8590020830450973
+    }
+  },
+  "1622889": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Isenmulang Kalteng",
+    "away": "PSM Makassar",
+    "league": "Liga 1 · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34412189041877456,
+      "pDraw": 0.2644953123560258,
+      "pAway": 0.3913827972251996,
+      "pOver": 0.4774347871789258,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2416835032227098,
+      "expA": 1.342377443062293,
+      "expTotal": 2.584060946285003
+    }
+  },
+  "1650768": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Pasuruan United",
+    "away": "Perseden Denpasar",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2933933070545062,
+      "pDraw": 0.2656777759873177,
+      "pAway": 0.44092891695817604,
+      "pOver": 0.45780038753552804,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.097721,
+      "expA": 1.409085,
+      "expTotal": 2.506806
+    }
+  },
+  "1650769": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Pekanbaru",
+    "away": "Nusantara United",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6977091815432623,
+      "pDraw": 0.16708651146571749,
+      "pAway": 0.13520430699102012,
+      "pOver": 0.6929919862824166,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.5549024833525,
+      "expA": 1.04833666665,
+      "expTotal": 3.6032391500025
+    }
+  },
+  "1650770": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Persikota Tangerang",
+    "away": "Persekat",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.49181161203488855,
+      "pDraw": 0.2222115489900866,
+      "pAway": 0.2859768389750248,
+      "pOver": 0.6462241167501319,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.914744825,
+      "expA": 1.41833566665,
+      "expTotal": 3.33308049165
+    }
+  },
+  "1650772": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Persinab Nabire",
+    "away": "Ngada",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.30468579454651634,
+      "pDraw": 0.22480624589098946,
+      "pAway": 0.4705079595624942,
+      "pOver": 0.6454892944600796,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.465225818855,
+      "expA": 1.8636300000000001,
+      "expTotal": 3.328855818855
+    }
+  },
+  "1650773": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Persitara",
+    "away": "Pesik",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.034734691590311256,
+      "pDraw": 0.05820906308107289,
+      "pAway": 0.907056245328616,
+      "pOver": 0.8204441498996826,
+      "scoreH": 1,
+      "scoreA": 4,
+      "expH": 1.06113395907,
+      "expA": 4.7500035,
+      "expTotal": 5.81113745907
+    }
+  },
+  "1650823": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T08:30:00+00:00",
+    "home": "Persipani Paniai",
+    "away": "Persekabpas Pasuruan",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.45070170888534516,
+      "pDraw": 0.23408729365147052,
+      "pAway": 0.3152109974631842,
+      "pOver": 0.6056325416127156,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7249999999999999,
+      "expA": 1.409085,
+      "expTotal": 3.134085
+    }
+  },
+  "1601958": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T10:30:00+00:00",
+    "home": "Imisli FK",
+    "away": "Sabah FA",
+    "league": "Premyer Liqa · Azerbaijan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.09077429771291244,
+      "pDraw": 0.16950479408670613,
+      "pAway": 0.7397209082003814,
+      "pOver": 0.5525658955827473,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.646000429646,
+      "expA": 2.25764802744,
+      "expTotal": 2.903648457086
+    }
+  },
+  "1633971": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T11:00:00+00:00",
+    "home": "Bắc Ninh",
+    "away": "Thanh Hóa",
+    "league": "V.League 1 · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3865934360509538,
+      "pDraw": 0.3080127192549451,
+      "pAway": 0.30539384469410114,
+      "pOver": 0.32100363613125665,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.073234600786437,
+      "expA": 0.9182773064730241,
+      "expTotal": 1.9915119072594611
+    }
+  },
+  "1633972": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T11:00:00+00:00",
+    "home": "Da Nang",
+    "away": "Công An Nhân Dân",
+    "league": "V.League 1 · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.19769027074669346,
+      "pDraw": 0.27151328822205306,
+      "pAway": 0.5307964410312535,
+      "pOver": 0.3713068361107547,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.7524662319792359,
+      "expA": 1.425709718627184,
+      "expTotal": 2.1781759506064198
+    }
+  },
+  "1633973": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T11:00:00+00:00",
+    "home": "Hai Phong",
+    "away": "Ho Chi Minh",
+    "league": "V.League 1 · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.47488525990319086,
+      "pDraw": 0.22280493340288698,
+      "pAway": 0.3023098066939222,
+      "pOver": 0.6540037508664872,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8949723300836503,
+      "expA": 1.4775878316061621,
+      "expTotal": 3.3725601616898127
+    }
+  },
+  "1650771": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T12:00:00+00:00",
+    "home": "Persikutim",
+    "away": "Donggala United",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5521712982096996,
+      "pDraw": 0.18855832310631554,
+      "pAway": 0.25927037868398495,
+      "pOver": 0.7898495016187885,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.5201737093674996,
+      "expA": 1.7176346005499998,
+      "expTotal": 4.237808309917499
+    }
+  },
+  "1633974": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T12:15:00+00:00",
+    "home": "Ha Noi",
+    "away": "Nam Dinh",
+    "league": "V.League 1 · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2611949699661692,
+      "pDraw": 0.23108490573876553,
+      "pAway": 0.5077201242950653,
+      "pOver": 0.5843272701433051,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2324753187149238,
+      "expA": 1.8040424686130703,
+      "expTotal": 3.036517787327994
+    }
+  },
+  "1604100": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T12:25:00+00:00",
+    "home": "Al Orubah",
+    "away": "Al Wehda Club",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.24490027944139847,
+      "pDraw": 0.24768917079950598,
+      "pAway": 0.5074105497590955,
+      "pOver": 0.49806561979431674,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.046283215877544,
+      "expA": 1.6211472521985277,
+      "expTotal": 2.6674304680760716
+    }
+  },
+  "1604101": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T12:35:00+00:00",
+    "home": "Al Ula",
+    "away": "Al Taee",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.8956131319605849,
+      "pDraw": 0.0718906759281296,
+      "pAway": 0.03249619211128549,
+      "pOver": 0.7754857659028396,
+      "scoreH": 3,
+      "scoreA": 0,
+      "expH": 3.7009529236918435,
+      "expA": 0.664981179897704,
+      "expTotal": 4.365934103589548
+    }
+  },
+  "1637027": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T13:00:00+00:00",
+    "home": "Pyrgos 1968",
+    "away": "Panthrakikos",
+    "league": "Super League 2 · Greece",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.27401242392509556,
+      "pDraw": 0.27324369336535836,
+      "pAway": 0.4527438827095461,
+      "pOver": 0.42048755938111265,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.9973075170796111,
+      "expA": 1.3656634474658176,
+      "expTotal": 2.3629709645454287
+    }
+  },
+  "1601960": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T14:00:00+00:00",
+    "home": "Safa Baku",
+    "away": "Qarabag",
+    "league": "Premyer Liqa · Azerbaijan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.16819307214318302,
+      "pDraw": 0.22573674146532158,
+      "pAway": 0.6060701863914955,
+      "pOver": 0.4938504484369884,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.834747833127,
+      "expA": 1.8168668024,
+      "expTotal": 2.6516146355270003
+    }
+  },
+  "1604102": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T14:35:00+00:00",
+    "home": "Al Jeel",
+    "away": "Al Bukayriyah",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4603270495615784,
+      "pDraw": 0.2670002907774079,
+      "pAway": 0.27267265966101384,
+      "pOver": 0.44243432297543583,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4200423300515037,
+      "expA": 1.0271224789434,
+      "expTotal": 2.447164808994904
+    }
+  },
+  "1651294": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T16:00:00+00:00",
+    "home": "Muharraq",
+    "away": "Al Ahli",
+    "league": "King's Cup · Bahrain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4236672670056049,
+      "pDraw": 0.24370868957976793,
+      "pAway": 0.33262404341462715,
+      "pOver": 0.5666018120026265,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5812499999999998,
+      "expA": 1.375,
+      "expTotal": 2.95625
+    }
+  },
+  "1651293": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T16:00:00+00:00",
+    "home": "Al Ittifaq Maqaba",
+    "away": "Khalidiya",
+    "league": "King's Cup · Bahrain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4236672670056049,
+      "pDraw": 0.24370868957976793,
+      "pAway": 0.33262404341462715,
+      "pOver": 0.5666018120026265,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5812499999999998,
+      "expA": 1.375,
+      "expTotal": 2.95625
+    }
+  },
+  "1555237": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T17:00:00+00:00",
+    "home": "Hapoel Kfar Shalem",
+    "away": "Bnei Yehuda",
+    "league": "Liga Leumit · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3990186770000462,
+      "pDraw": 0.20907886647121116,
+      "pAway": 0.3919024565287427,
+      "pOver": 0.7512302628686023,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9800723113779481,
+      "expA": 1.9616345080147481,
+      "expTotal": 3.9417068193926963
+    }
+  },
+  "1555240": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T17:00:00+00:00",
+    "home": "Ironi Modi'in",
+    "away": "Hapoel Kfar Saba",
+    "league": "Liga Leumit · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3828082047592489,
+      "pDraw": 0.2082311610494707,
+      "pAway": 0.4089606341912803,
+      "pOver": 0.7551378128137683,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.9502137082360835,
+      "expA": 2.0182103674701484,
+      "expTotal": 3.968424075706232
+    }
+  },
+  "1555242": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T17:00:00+00:00",
+    "home": "Maccabi Kabilio Jaffa",
+    "away": "Ashdod",
+    "league": "Liga Leumit · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.117493542183248,
+      "pDraw": 0.1736347798581507,
+      "pAway": 0.7088716779586012,
+      "pOver": 0.6132602413428034,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.8386793478381662,
+      "expA": 2.342490514436364,
+      "expTotal": 3.18116986227453
+    }
+  },
+  "1584510": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T17:00:00+00:00",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "league": "Süper Lig · Turkey",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5985166193054308,
+      "pDraw": 0.24064231086224913,
+      "pAway": 0.1608410698323201,
+      "pOver": 0.42785306311739646,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.6645786663275,
+      "expA": 0.7273916632224,
+      "expTotal": 2.3919703295499
+    }
+  },
+  "1603646": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T17:00:00+00:00",
+    "home": "Olympiakos",
+    "away": "Pafos",
+    "league": "1. Division · Cyprus",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.22048201803161363,
+      "pDraw": 0.2760013253517534,
+      "pAway": 0.5035166566166329,
+      "pOver": 0.37682472449648224,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.8139047449099697,
+      "expA": 1.3847517227775001,
+      "expTotal": 2.19865646768747
+    }
+  },
+  "1603645": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T17:00:00+00:00",
+    "home": "Krasava Ypsonas",
+    "away": "Omonia Aradippou",
+    "league": "1. Division · Cyprus",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3413352964359585,
+      "pDraw": 0.2640175046966872,
+      "pAway": 0.3946471988673543,
+      "pOver": 0.4789878683234691,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2382612444208183,
+      "expA": 1.351980338142762,
+      "expTotal": 2.5902415825635803
+    }
+  },
+  "1565341": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T18:00:00+00:00",
+    "home": "Universitatea Craiova",
+    "away": "Oţelul",
+    "league": "Liga I · Romania",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.7954728938417601,
+      "pDraw": 0.1291790901291398,
+      "pAway": 0.07534801602910011,
+      "pOver": 0.6929384103946052,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.84462228711856,
+      "expA": 0.7813312348295999,
+      "expTotal": 3.62595352194816
+    }
+  },
+  "1551936": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T19:00:00+00:00",
+    "home": "Jong PSV U21",
+    "away": "FC Eindhoven",
+    "league": "Eerste Divisie · Netherlands",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.478706613559351,
+      "pDraw": 0.22394579688644473,
+      "pAway": 0.2973475895542043,
+      "pOver": 0.6453391500296118,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8822332545183103,
+      "expA": 1.446035451618084,
+      "expTotal": 3.3282687061363943
+    }
+  },
+  "1557521": {
+    "savedAt": "2026-12-07T08:02:33.032679+00:00",
+    "kickoffUtc": "2026-12-21T20:00:00+00:00",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "league": "Premier League",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5157909696657498,
+      "pDraw": 0.19748582485022753,
+      "pAway": 0.28672320548402264,
+      "pOver": 0.7698289870680795,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.3446318667062505,
+      "expA": 1.7338614174750002,
+      "expTotal": 4.078493284181251
+    }
   }
 }
