@@ -336450,5 +336450,119 @@
       "expA": 1.7338614174750002,
       "expTotal": 4.078493284181251
     }
+  },
+  "1654452": {
+    "savedAt": "2026-12-07T21:51:04.396319+00:00",
+    "kickoffUtc": "2026-12-09T10:00:00+00:00",
+    "home": "Surkhon",
+    "away": "Bunyodkor",
+    "league": "Super League · Uzbekistan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.395040185937064,
+      "pDraw": 0.30456410825170405,
+      "pAway": 0.300395705811232,
+      "pOver": 0.32974363280687685,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.1028562951080958,
+      "expA": 0.920960597634048,
+      "expTotal": 2.023816892742144
+    }
+  },
+  "1565523": {
+    "savedAt": "2026-12-07T21:51:04.396319+00:00",
+    "kickoffUtc": "2026-12-09T11:00:00+00:00",
+    "home": "FC Kharkiv",
+    "away": "Karpaty",
+    "league": "Premier League · Ukraine",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.32035586374239955,
+      "pDraw": 0.2584447972235963,
+      "pAway": 0.42119933903400425,
+      "pOver": 0.4972952734041359,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2228510924872158,
+      "expA": 1.4409500693875645,
+      "expTotal": 2.6638011618747806
+    }
+  },
+  "1654478": {
+    "savedAt": "2026-12-07T21:51:04.396319+00:00",
+    "kickoffUtc": "2026-12-12T21:00:00+00:00",
+    "home": "River Plate",
+    "away": "Rosario Central",
+    "league": "Liga Profesional Argentina · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.434748016309414,
+      "pDraw": 0.26388149273873,
+      "pAway": 0.30137049095185603,
+      "pOver": 0.4682171055455335,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4154707025996882,
+      "expA": 1.132203646558422,
+      "expTotal": 2.54767434915811
+    }
+  },
+  "1654479": {
+    "savedAt": "2026-12-07T21:51:04.396319+00:00",
+    "kickoffUtc": "2026-12-12T23:30:00+00:00",
+    "home": "New England Revolution",
+    "away": "Charlotte",
+    "league": "Major League Soccer · USA",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4009758230180617,
+      "pDraw": 0.2300893674061732,
+      "pAway": 0.3689348095757652,
+      "pOver": 0.6406409739462173,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6899240982923047,
+      "expA": 1.6136424883313758,
+      "expTotal": 3.3035665866236803
+    }
+  },
+  "1654480": {
+    "savedAt": "2026-12-07T21:51:04.396319+00:00",
+    "kickoffUtc": "2026-12-13T02:00:00+00:00",
+    "home": "Vancouver Whitecaps",
+    "away": "St. Louis City",
+    "league": "Major League Soccer · USA",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.61408276626479,
+      "pDraw": 0.19974550837827285,
+      "pAway": 0.18617172535693707,
+      "pOver": 0.6383076394595247,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.179193240602616,
+      "expA": 1.118929111902015,
+      "expTotal": 3.298122352504631
+    }
+  },
+  "1654481": {
+    "savedAt": "2026-12-07T21:51:04.396319+00:00",
+    "kickoffUtc": "2026-12-19T21:00:00+00:00",
+    "home": "Deportivo Madryn",
+    "away": "Colon Santa Fe",
+    "league": "Primera Nacional · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.38710810710071664,
+      "pDraw": 0.28622196423700424,
+      "pAway": 0.32666992866227906,
+      "pOver": 0.39248692362196524,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1892585220299674,
+      "expA": 1.06778062805541,
+      "expTotal": 2.2570391500853777
+    }
   }
 }
