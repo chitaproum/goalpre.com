@@ -337989,5 +337989,24 @@
       "expA": 1.54982903090148,
       "expTotal": 3.4111820068259027
     }
+  },
+  "1655338": {
+    "savedAt": "2026-12-09T23:26:35.642512+00:00",
+    "kickoffUtc": "2026-12-11T21:00:00+00:00",
+    "home": "Deportiva Agropecuaria",
+    "away": "Carlos A. Mannucci",
+    "league": "Segunda División · Peru",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.32684065201512136,
+      "pDraw": 0.30978626182892827,
+      "pAway": 0.3633730861559503,
+      "pOver": 0.3188803271360412,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.9570596634276466,
+      "expA": 1.0265975491285024,
+      "expTotal": 1.9836572125561491
+    }
   }
 }
