@@ -338426,5 +338426,708 @@
       "expA": 1.28297853020625,
       "expTotal": 2.6569659382035935
     }
+  },
+  "1621723": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T10:00:00+00:00",
+    "home": "Hapoel Marmorek",
+    "away": "FC Jerusalem",
+    "league": "Liga Alef · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3495727050911216,
+      "pDraw": 0.2432630122970073,
+      "pAway": 0.4071642826118711,
+      "pOver": 0.5728598854890478,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4265170392569344,
+      "expA": 1.5574071942613759,
+      "expTotal": 2.9839242335183105
+    }
+  },
+  "1630489": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T10:00:00+00:00",
+    "home": "Zaqatala",
+    "away": "Şahdağ",
+    "league": "Birinci Dasta · Azerbaijan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.06690294943383046,
+      "pDraw": 0.1327447456261591,
+      "pAway": 0.8003523049400105,
+      "pOver": 0.6372945690001303,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.6468154137125108,
+      "expA": 2.6676827948859656,
+      "expTotal": 3.3144982085984767
+    }
+  },
+  "1634515": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T11:55:00+00:00",
+    "home": "Al Sahel",
+    "away": "Al Qalah",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.37895819935254016,
+      "pDraw": 0.3136921247328531,
+      "pAway": 0.3073496759146069,
+      "pOver": 0.3058179215413043,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.0351973192762813,
+      "expA": 0.9001708983825,
+      "expTotal": 1.9353682176587812
+    }
+  },
+  "1634516": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T11:55:00+00:00",
+    "home": "Mudhar Club",
+    "away": "Afif",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6318645115266174,
+      "pDraw": 0.20107738034193845,
+      "pAway": 0.16705810813144412,
+      "pOver": 0.5978545009356414,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.1152057503703436,
+      "expA": 0.9874785180731249,
+      "expTotal": 3.1026842684434683
+    }
+  },
+  "1634517": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:00:00+00:00",
+    "home": "Al Nairyah",
+    "away": "Arar",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4439017688121902,
+      "pDraw": 0.23464049308646853,
+      "pAway": 0.32145773810134126,
+      "pOver": 0.6056939829129004,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7098025413073432,
+      "expA": 1.424497971898125,
+      "expTotal": 3.134300513205468
+    }
+  },
+  "1602790": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:00:00+00:00",
+    "home": "Chainat",
+    "away": "Police Tero",
+    "league": "Thai League 2 · Thailand",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5847952825546306,
+      "pDraw": 0.20845006405450553,
+      "pAway": 0.20675465339086382,
+      "pOver": 0.6287497589448596,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.085046456763935,
+      "expA": 1.1638207815167358,
+      "expTotal": 3.2488672382806705
+    }
+  },
+  "1634518": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:10:00+00:00",
+    "home": "Al Baten",
+    "away": "Al Gottah",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.32835666232097604,
+      "pDraw": 0.270900722355235,
+      "pAway": 0.4007426153237888,
+      "pOver": 0.4489193745543743,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1603861631925312,
+      "expA": 1.3117394575968748,
+      "expTotal": 2.472125620789406
+    }
+  },
+  "1633941": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:15:00+00:00",
+    "home": "Công An Nhân Dân",
+    "away": "Bắc Ninh",
+    "league": "V.League 1 · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.47108430562496617,
+      "pDraw": 0.31666077514022223,
+      "pAway": 0.21225491923481163,
+      "pOver": 0.2657110514173448,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.1320628945800348,
+      "expA": 0.654323160597672,
+      "expTotal": 1.7863860551777069
+    }
+  },
+  "1594954": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:30:00+00:00",
+    "home": "AL Nasr SC",
+    "away": "Itesalat",
+    "league": "Second League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4303095087594444,
+      "pDraw": 0.2839477500504189,
+      "pAway": 0.2857427411901367,
+      "pOver": 0.38898355232334225,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.2673721248944827,
+      "expA": 0.9765781333365121,
+      "expTotal": 2.2439502582309947
+    }
+  },
+  "1594956": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:30:00+00:00",
+    "home": "Dayrout",
+    "away": "Tersana",
+    "league": "Second League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.11260009830786079,
+      "pDraw": 0.2351185006034982,
+      "pAway": 0.6522814010886411,
+      "pOver": 0.36903921286135544,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.5191876849443641,
+      "expA": 1.6512900017293999,
+      "expTotal": 2.170477686673764
+    }
+  },
+  "1594955": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:30:00+00:00",
+    "home": "El Seka El Hadid",
+    "away": "Pharco",
+    "league": "Second League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3361923608356749,
+      "pDraw": 0.2435381796770265,
+      "pAway": 0.42026945948729866,
+      "pOver": 0.5684315039573301,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3868306587579986,
+      "expA": 1.577488385137572,
+      "expTotal": 2.9643190438955704
+    }
+  },
+  "1594957": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:30:00+00:00",
+    "home": "Proxy",
+    "away": "El Dakhleya",
+    "league": "Second League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3771050994580064,
+      "pDraw": 0.29351613301251506,
+      "pAway": 0.32937876752947853,
+      "pOver": 0.3684709102520691,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1307906208793042,
+      "expA": 1.03652055290414,
+      "expTotal": 2.1673111737834443
+    }
+  },
+  "1595155": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:30:00+00:00",
+    "home": "Mega Sport",
+    "away": "El Mansura",
+    "league": "Second League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.17850844318777184,
+      "pDraw": 0.20919313857951263,
+      "pAway": 0.6122984182327156,
+      "pOver": 0.5810690191372689,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.9957646545101722,
+      "expA": 2.028742555204498,
+      "expTotal": 3.0245072097146704
+    }
+  },
+  "1634521": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:35:00+00:00",
+    "home": "Hetten FC",
+    "away": "Al Qwarah",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.21574293206715286,
+      "pDraw": 0.19088883310012494,
+      "pAway": 0.5933682348327222,
+      "pOver": 0.727791362873189,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.4039995607554685,
+      "expA": 2.396666045445,
+      "expTotal": 3.8006656062004684
+    }
+  },
+  "1634519": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:40:00+00:00",
+    "home": "Al-Ain",
+    "away": "Al-Wajj",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5587154875308058,
+      "pDraw": 0.2313908871674456,
+      "pAway": 0.20989362530174863,
+      "pOver": 0.5293310196869555,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7932325050304998,
+      "expA": 1.00401373802625,
+      "expTotal": 2.7972462430567497
+    }
+  },
+  "1634520": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T12:40:00+00:00",
+    "home": "Baish",
+    "away": "Al Safa",
+    "league": "Division 2 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5603697919001709,
+      "pDraw": 0.22068467285919915,
+      "pAway": 0.21894553524062996,
+      "pOver": 0.5878369898194515,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9285318322741245,
+      "expA": 1.1251681044787503,
+      "expTotal": 3.0536999367528748
+    }
+  },
+  "1621721": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T13:00:00+00:00",
+    "home": "Maccabi Ashdod",
+    "away": "Hapoel Azor",
+    "league": "Liga Alef · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5053866016646499,
+      "pDraw": 0.22298606265681842,
+      "pAway": 0.27162733567853176,
+      "pOver": 0.6314122159951049,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9092656096558789,
+      "expA": 1.3499330812144799,
+      "expTotal": 3.2591986908703587
+    }
+  },
+  "1621720": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T13:00:00+00:00",
+    "home": "Maccabi Yavne",
+    "away": "Hapoel Mahane Yehuda",
+    "league": "Liga Alef · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5003574861667378,
+      "pDraw": 0.24144381014497035,
+      "pAway": 0.2581987036882919,
+      "pOver": 0.5354416869169865,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6824999857324858,
+      "expA": 1.139735919130616,
+      "expTotal": 2.822235904863102
+    }
+  },
+  "1621722": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T13:00:00+00:00",
+    "home": "Tzeirey Tira",
+    "away": "Maccabi Kiryat Malachi",
+    "league": "Liga Alef · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.12247704071925895,
+      "pDraw": 0.20745081493209955,
+      "pAway": 0.6700721443486415,
+      "pOver": 0.4800250150818374,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.674443038892812,
+      "expA": 1.922813416871836,
+      "expTotal": 2.597256455764648
+    }
+  },
+  "1651274": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T15:00:00+00:00",
+    "home": "Manama",
+    "away": "Al Najma",
+    "league": "Premier League · Bahrain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.414552709808637,
+      "pDraw": 0.20263108733994598,
+      "pAway": 0.382816202851417,
+      "pOver": 0.7837169942690605,
+      "scoreH": 2,
+      "scoreA": 2,
+      "expH": 2.1304628397732928,
+      "expA": 2.045796539063256,
+      "expTotal": 4.176259378836549
+    }
+  },
+  "1651273": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T15:00:00+00:00",
+    "home": "Al Ittifaq Maqaba",
+    "away": "A'Ali",
+    "league": "Premier League · Bahrain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6913860971996464,
+      "pDraw": 0.19232727758043341,
+      "pAway": 0.11628662521992016,
+      "pOver": 0.5261627403612056,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.0766121495268623,
+      "expA": 0.71084071235268,
+      "expTotal": 2.7874528618795424
+    }
+  },
+  "1648060": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Beitar Jerusalem",
+    "away": "Ashdod",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.447325521662416,
+      "pDraw": 0.21001197902788496,
+      "pAway": 0.34266249930969905,
+      "pOver": 0.737547595082205,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.060417625,
+      "expA": 1.7916675000000002,
+      "expTotal": 3.8520851250000003
+    }
+  },
+  "1648070": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Maccabi Haifa",
+    "away": "Hapoel Ra'anana",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3083524237257496,
+      "pDraw": 0.20847922205047495,
+      "pAway": 0.4831683542237754,
+      "pOver": 0.7294868084098757,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.6770766249999998,
+      "expA": 2.1250075,
+      "expTotal": 3.802084125
+    }
+  },
+  "1648075": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Bnei Sakhnin",
+    "away": "Hapoel Beer Sheva",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4453405352415586,
+      "pDraw": 0.21273770173249096,
+      "pAway": 0.3419217630259505,
+      "pOver": 0.7233845690809103,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0124999999999997,
+      "expA": 1.75,
+      "expTotal": 3.7624999999999997
+    }
+  },
+  "1648061": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Hapoel Acre",
+    "away": "Maccabi Ahi Nazareth",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.600864766369745,
+      "pDraw": 0.1777139742496227,
+      "pAway": 0.2214212593806323,
+      "pOver": 0.7995004833974508,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.69815808829,
+      "expA": 1.631941388875,
+      "expTotal": 4.330099477165
+    }
+  },
+  "1648063": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Hapoel Katamon",
+    "away": "Hapoel Haifa",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4453405352415586,
+      "pDraw": 0.21273770173249096,
+      "pAway": 0.3419217630259505,
+      "pOver": 0.7233845690809103,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0124999999999997,
+      "expA": 1.75,
+      "expTotal": 3.7624999999999997
+    }
+  },
+  "1648066": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Hapoel Rishon LeZion",
+    "away": "Hapoel Petah Tikva",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.48628429358183445,
+      "pDraw": 0.20171941670330296,
+      "pAway": 0.3119962897148626,
+      "pOver": 0.7654145003183277,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.252088125,
+      "expA": 1.7916675000000002,
+      "expTotal": 4.043755625
+    }
+  },
+  "1648073": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Kafr Qasim",
+    "away": "Maccabi Petah Tikva",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5585290550530144,
+      "pDraw": 0.18361577490112424,
+      "pAway": 0.2578551700458614,
+      "pOver": 0.8117444793959265,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.635409,
+      "expA": 1.7916675000000002,
+      "expTotal": 4.4270765
+    }
+  },
+  "1648065": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Hapoel Tel Aviv",
+    "away": "Maccabi Tel Aviv",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4453405352415586,
+      "pDraw": 0.21273770173249096,
+      "pAway": 0.3419217630259505,
+      "pOver": 0.7233845690809103,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0124999999999997,
+      "expA": 1.75,
+      "expTotal": 3.7624999999999997
+    }
+  },
+  "1648068": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Ironi Nesher",
+    "away": "Maccabi Bnei Raina",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5359332139369094,
+      "pDraw": 0.210612249365164,
+      "pAway": 0.2534545366979266,
+      "pOver": 0.6752709950191425,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.09465025,
+      "expA": 1.39286,
+      "expTotal": 3.4875102499999997
+    }
+  },
+  "1648074": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Maccabi Netanya",
+    "away": "Hapoel Kfar Saba",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4453405352415586,
+      "pDraw": 0.21273770173249096,
+      "pAway": 0.3419217630259505,
+      "pOver": 0.7233845690809103,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0124999999999997,
+      "expA": 1.75,
+      "expTotal": 3.7624999999999997
+    }
+  },
+  "1648062": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Hapoel Azor",
+    "away": "Maccabi Kiryat Gat",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5321993621967932,
+      "pDraw": 0.22151647881686803,
+      "pAway": 0.24628415898633868,
+      "pOver": 0.6150553500835493,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.93034975,
+      "expA": 1.2500075,
+      "expTotal": 3.18035725
+    }
+  },
+  "1648064": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Hapoel Kfar Shalem",
+    "away": "Hapoel Afula",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6737191813000077,
+      "pDraw": 0.15296396020945335,
+      "pAway": 0.17331685849053893,
+      "pOver": 0.8405951641138746,
+      "scoreH": 3,
+      "scoreA": 1,
+      "expH": 3.15907963987,
+      "expA": 1.631941388875,
+      "expTotal": 4.791021028745
+    }
+  },
+  "1648067": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Ironi Modi'in",
+    "away": "Hapoel Ramat Gan",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5194253127915108,
+      "pDraw": 0.2020653551987722,
+      "pAway": 0.27850933200971706,
+      "pOver": 0.7407600578312512,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.252088125,
+      "expA": 1.6249975,
+      "expTotal": 3.8770856250000003
+    }
+  },
+  "1648072": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Maccabi Kiryat Malachi",
+    "away": "Ironi Tiberias",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5099779783065362,
+      "pDraw": 0.20174795823063157,
+      "pAway": 0.28827406346283213,
+      "pOver": 0.7499161929000978,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.2589306249999996,
+      "expA": 1.678565,
+      "expTotal": 3.9374956249999995
+    }
+  },
+  "1648071": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Maccabi Yavne",
+    "away": "Maccabi Herzliya",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5007238219872627,
+      "pDraw": 0.22138196541025698,
+      "pAway": 0.2778942126024803,
+      "pOver": 0.6442332624404553,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.93034975,
+      "expA": 1.39286,
+      "expTotal": 3.32320975
+    }
+  },
+  "1648069": {
+    "savedAt": "2026-12-11T08:04:17.899182+00:00",
+    "kickoffUtc": "2026-12-25T16:00:00+00:00",
+    "home": "Kiryat Yam SC",
+    "away": "Ironi Kiryat Shmona",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42918178982271565,
+      "pDraw": 0.235621316113069,
+      "pAway": 0.3351968940642154,
+      "pOver": 0.6059570694381542,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6770766249999998,
+      "expA": 1.4583275,
+      "expTotal": 3.135404125
+    }
   }
 }
