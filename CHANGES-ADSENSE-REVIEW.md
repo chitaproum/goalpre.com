@@ -53,3 +53,8 @@ Cards open the preview article (5 Dec 2026)
 - generate_previews.py now keeps 6 UNPLAYED previews available at all times (max 12 new per ISO week) and writes previews-map.js (fixture id -> page) which index.html loads. The workflow ships and commits previews-map.js.
 - generate_static.py links the static (no-JS) trend list to the preview pages.
 - index.html: app.js cache-buster changed to ?v=20261205a so browsers fetch the new script.
+
+Today list = 11:00 -> 10:59, live and upcoming only (11 Dec 2026)
+- app.js: a "football day" now runs from 11:00 to 10:59 the next morning in the visitor's chosen time zone (kick-off times are shown in the same zone). Today, Tomorrow, Yesterday, Weekend and the day pills all use it, so a 02:45 kick-off stays with the previous evening's day.
+- Today shows only live and not-yet-played matches (finished games are under Yesterday); anything live right now is always included. The sidebar counters use the same rule. The date label shows the window, e.g. "11.12.2026 · 11:00 11.12 -> 10:59 12.12 · live & upcoming".
+- index.html: app.js cache-buster changed to ?v=20261211a.

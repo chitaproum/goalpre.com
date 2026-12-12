@@ -472,31 +472,43 @@
   function tzSetting() {
     try { return localStorage.getItem('pb_tz') || 'default'; } catch (e) { return 'default'; }
   }
-  var _dayFmt = {};
-  function dayInTz(date, tz) {
-    var fmt = _dayFmt[tz] || (_dayFmt[tz] = new Intl.DateTimeFormat('en-CA', {
-      year: 'numeric', month: '2-digit', day: '2-digit', timeZone: tz === 'local' ? undefined : tz }));
-    return fmt.format(date);
+  // A "football day" runs from DAY_START_HOUR (11:00) to 10:59 the next morning, in the
+  // time zone the visitor sees kick-off times in. So "Today" is 11:00 today -> 10:00
+  // tomorrow, and late-night matches stay with the day they belong to.
+  var DAY_START_HOUR = 11;
+  var _partFmt = {};
+  function wallMs(date, tz) {   // wall-clock time in tz, expressed as a UTC timestamp
+    var fmt = _partFmt[tz] || (_partFmt[tz] = new Intl.DateTimeFormat('en-GB', {
+      timeZone: tz === 'local' ? undefined : tz, year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }));
+    var o = {};
+    fmt.formatToParts(date).forEach(function (x) { o[x.type] = x.value; });
+    return Date.UTC(+o.year, +o.month - 1, +o.day, +o.hour % 24, +o.minute);
   }
-  // The calendar day a fixture is shown under. Follows the same time zone as the kick-off
-  // time displayed in the table, so "Today" never lists a match that is dated tomorrow
-  // (and never drops one that kicks off later today for the visitor).
+  function footballDay(ms) { return new Date(ms - DAY_START_HOUR * 3600000).toISOString().slice(0, 10); }
   function dayOf(f) {
     var tz = tzSetting();
-    if (tz !== 'default' && f.kickoffUtc) {
-      var c = f._dk;
-      if (c && c.tz === tz) return c.d;
-      try {
+    var c = f._dk;
+    if (c && c.tz === tz) return c.d;
+    var ms = null;
+    try {
+      if (tz !== 'default' && f.kickoffUtc) {
         var t = new Date(f.kickoffUtc);
-        if (!isNaN(t.getTime())) { var d = dayInTz(t, tz); f._dk = { tz: tz, d: d }; return d; }
-      } catch (e) {}
-    }
-    return String(f.date).slice(0, 10);
+        if (!isNaN(t.getTime())) ms = wallMs(t, tz);
+      }
+      if (ms === null) {   // data's own time zone: use the wall-clock string as given
+        var m = /(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})/.exec(String(f.date));
+        if (m) ms = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]);
+      }
+    } catch (e) {}
+    var d = ms === null ? String(f.date).slice(0, 10) : footballDay(ms);
+    f._dk = { tz: tz, d: d };
+    return d;
   }
   function showDay(s) { var a = s.split('-'); return a[2] + '.' + a[1] + '.' + a[0]; }
   var REAL_TODAY = (function () {
     var tz = tzSetting();
-    if (tz !== 'default' && tz !== 'local') { try { return dayInTz(new Date(), tz); } catch (e) {} }
+    try { return footballDay(tz === 'default' ? Date.now() : wallMs(new Date(), tz)); } catch (e) {}
     return isoDate(new Date());
   })();
   /* "Today" always follows the visitor's real clock, so the Today panel stops
@@ -555,7 +567,7 @@
     if (REF !== REAL_TODAY) return false;        // demo dates: nothing is really live
     var t = String(f.date).split(' ')[1];
     if (!t) return false;
-    var a = dayOf(f).split('-'), h = t.split(':');
+    var a = String(f.date).slice(0, 10).split('-'), h = t.split(':');
     var ko = new Date(+a[0], +a[1] - 1, +a[2], +h[0], +h[1]).getTime();
     var diff = (Date.now() - ko) / 60000;
     return diff >= 0 && diff <= LIVE_MINUTES;
@@ -574,8 +586,12 @@
     if (period === 'live') return isLive(f);
     if (period === 'top') return Math.max(p.pHome, p.pDraw, p.pAway) * 100 >= TOP_MIN;
     if (period === 'all') return true;
+    if (period === 'today' && isLive(f)) return true;   // anything live right now belongs on Today
     var r = periodRange(period, day), d = dayOf(f);
-    return d >= r[0] && d <= r[1];
+    if (!(d >= r[0] && d <= r[1])) return false;
+    // Today shows only what is live or still to be played; finished games live under Yesterday.
+    if (period === 'today' && matchFinished(f) && !isLive(f)) return false;
+    return true;
   }
   function matchesPeriod(f, p) { return inPeriod(f, p, state.period, state.day); }
   function currentDay() {
@@ -669,7 +685,14 @@
       b.classList.toggle('active', b.getAttribute('data-period') === state.period);
     });
     var r = periodRange(state.period, state.day), dr = $('#dateRange');
-    if (dr) dr.textContent = (r[0] === r[1] || showDay(r[0]) === showDay(r[1])) ? showDay(r[0]) : showDay(r[0]) + ' - ' + showDay(r[1]);
+    if (dr) {
+      dr.textContent = (r[0] === r[1] || showDay(r[0]) === showDay(r[1])) ? showDay(r[0]) : showDay(r[0]) + ' - ' + showDay(r[1]);
+      // Make the window explicit: a football day is 11:00 -> 10:59 next morning.
+      if (['today', 'tomorrow', 'yesterday', 'day'].indexOf(state.period) >= 0) {
+        var nx = addDays(r[0], 1), win = '11:00 ' + showDay(r[0]).slice(0, 5) + ' \u2192 10:59 ' + showDay(nx).slice(0, 5);
+        dr.textContent += ' \u00b7 ' + win + (state.period === 'today' ? ' \u00b7 live & upcoming' : '');
+      }
+    }
     var counts = { today: 0, live: 0, tomorrow: 0, weekend: 0, yesterday: 0, all: 0 };
     FIXTURES.forEach(function (f) {
       var p = (state.engine === 'poisson' && f.prediction ? f.prediction : predict(f.home, f.away, f.league, f));
