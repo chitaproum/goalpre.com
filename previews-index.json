@@ -53,6 +53,60 @@
    "home": "Deportivo La Coruna",
    "away": "Barcelona",
    "kickoffUtc": "2026-11-29T15:15:00+00:00"
+  },
+  {
+   "id": 1575567,
+   "slug": "preview-2026-12-13-fc-porto-vs-estrela",
+   "week": "2026-W50",
+   "league": "Primeira Liga",
+   "home": "FC Porto",
+   "away": "Estrela",
+   "kickoffUtc": "2026-12-13T20:30:00+00:00"
+  },
+  {
+   "id": 1636458,
+   "slug": "preview-2026-12-17-fc-nordsjaelland-vs-kups",
+   "week": "2026-W50",
+   "league": "UEFA Europa Conference League",
+   "home": "FC Nordsjaelland",
+   "away": "KuPS",
+   "kickoffUtc": "2026-12-17T20:00:00+00:00"
+  },
+  {
+   "id": 1636455,
+   "slug": "preview-2026-12-17-monaco-vs-lincoln-red-imps-fc",
+   "week": "2026-W50",
+   "league": "UEFA Europa Conference League",
+   "home": "Monaco",
+   "away": "Lincoln Red Imps FC",
+   "kickoffUtc": "2026-12-17T20:00:00+00:00"
+  },
+  {
+   "id": 1552257,
+   "slug": "preview-2026-12-13-twente-vs-sparta-rotterdam",
+   "week": "2026-W50",
+   "league": "Eredivisie",
+   "home": "Twente",
+   "away": "Sparta Rotterdam",
+   "kickoffUtc": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "id": 1570490,
+   "slug": "preview-2026-12-13-real-madrid-vs-osasuna",
+   "week": "2026-W50",
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Osasuna",
+   "kickoffUtc": "2026-12-13T20:00:00+00:00"
+  },
+  {
+   "id": 1550243,
+   "slug": "preview-2026-12-18-lecce-vs-inter",
+   "week": "2026-W50",
+   "league": "Serie A",
+   "home": "Lecce",
+   "away": "Inter",
+   "kickoffUtc": "2026-12-18T19:45:00+00:00"
   }
  ]
 }
