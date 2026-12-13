@@ -334645,5 +334645,100 @@
       "expA": 2.3515886092875005,
       "expTotal": 3.3817264188468754
     }
+  },
+  "1600397": {
+    "savedAt": "2026-12-13T13:24:49.654638+00:00",
+    "kickoffUtc": "2026-12-15T17:30:00+00:00",
+    "home": "Mamelodi Sundowns",
+    "away": "Sekhukhune United",
+    "league": "Premier Soccer League · South Africa",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.7225739187947126,
+      "pDraw": 0.16921891043135434,
+      "pAway": 0.10820717077393306,
+      "pOver": 0.6076623402929004,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.361891023871424,
+      "expA": 0.7934576562027001,
+      "expTotal": 3.155348680074124
+    }
+  },
+  "1638207": {
+    "savedAt": "2026-12-13T13:24:49.654638+00:00",
+    "kickoffUtc": "2026-12-15T20:00:00+00:00",
+    "home": "Bologna",
+    "away": "Palermo",
+    "league": "Coppa Italia · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.29026558212964676,
+      "pDraw": 0.21346892617063076,
+      "pAway": 0.49626549169972245,
+      "pOver": 0.6926894161279918,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.53421761395,
+      "expA": 2.048377944,
+      "expTotal": 3.5825955579499995
+    }
+  },
+  "1656986": {
+    "savedAt": "2026-12-13T13:24:49.654638+00:00",
+    "kickoffUtc": "2026-12-16T21:00:00+00:00",
+    "home": "Mineros Potosi",
+    "away": "ABB",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5515249234367817,
+      "pDraw": 0.1991783447560328,
+      "pAway": 0.24929673180718545,
+      "pOver": 0.7277327999318955,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.2901307896999996,
+      "expA": 1.5056980887,
+      "expTotal": 3.7958288783999996
+    }
+  },
+  "1657004": {
+    "savedAt": "2026-12-13T13:24:49.654638+00:00",
+    "kickoffUtc": "2026-12-19T02:00:00+00:00",
+    "home": "Vancouver Whitecaps",
+    "away": "New England Revolution",
+    "league": "Major League Soccer · USA",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5974277975153224,
+      "pDraw": 0.2133363788445319,
+      "pAway": 0.18923582364014577,
+      "pOver": 0.5797099177450822,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.991978236123279,
+      "expA": 1.0258469380905029,
+      "expTotal": 3.017825174213782
+    }
+  },
+  "1656987": {
+    "savedAt": "2026-12-13T13:24:49.654638+00:00",
+    "kickoffUtc": "2026-12-20T21:00:00+00:00",
+    "home": "ABB",
+    "away": "Mineros Potosi",
+    "league": "Primera División · Bolivia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34155684475473214,
+      "pDraw": 0.21397604459345146,
+      "pAway": 0.4444671106518165,
+      "pOver": 0.7169297159404876,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.731552802005,
+      "expA": 1.9914180779999997,
+      "expTotal": 3.7229708800049996
+    }
   }
 }
