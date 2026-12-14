@@ -107,6 +107,24 @@
    "home": "Lecce",
    "away": "Inter",
    "kickoffUtc": "2026-12-18T19:45:00+00:00"
+  },
+  {
+   "id": 1575578,
+   "slug": "preview-2026-12-20-rio-ave-vs-benfica",
+   "week": "2026-W51",
+   "league": "Primeira Liga",
+   "home": "Rio Ave",
+   "away": "Benfica",
+   "kickoffUtc": "2026-12-20T16:00:00+00:00"
+  },
+  {
+   "id": 1552266,
+   "slug": "preview-2026-12-20-psv-eindhoven-vs-pec-zwolle",
+   "week": "2026-W51",
+   "league": "Eredivisie",
+   "home": "PSV Eindhoven",
+   "away": "PEC Zwolle",
+   "kickoffUtc": "2026-12-20T19:00:00+00:00"
   }
  ]
 }

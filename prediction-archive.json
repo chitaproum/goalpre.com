@@ -334740,5 +334740,1183 @@
       "expA": 1.9914180779999997,
       "expTotal": 3.7229708800049996
     }
+  },
+  "1639883": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-16T20:00:00+00:00",
+    "home": "Napoli",
+    "away": "Fiorentina",
+    "league": "Coppa Italia · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.25524202086851855,
+      "pDraw": 0.21358576736724275,
+      "pAway": 0.5311722117642387,
+      "pOver": 0.6624139859233267,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.36993420962,
+      "expA": 2.048377944,
+      "expTotal": 3.4183121536199996
+    }
+  },
+  "1632144": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T06:00:00+00:00",
+    "home": "Western Sydney Wanderers W",
+    "away": "Canberra United W",
+    "league": "A-League Women · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4368713698264228,
+      "pDraw": 0.25779738675737357,
+      "pAway": 0.30533124341620355,
+      "pOver": 0.494552179328412,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4685619127135985,
+      "expA": 1.184196307275585,
+      "expTotal": 2.6527582199891837
+    }
+  },
+  "1593729": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T08:00:00+00:00",
+    "home": "Sydney",
+    "away": "Macarthur",
+    "league": "A-League · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3876615894459656,
+      "pDraw": 0.2907005472545508,
+      "pAway": 0.3216378632994835,
+      "pOver": 0.3765632000962172,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1643440886708631,
+      "expA": 1.033119659953455,
+      "expTotal": 2.197463748624318
+    }
+  },
+  "1622903": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T08:30:00+00:00",
+    "home": "Arema FC",
+    "away": "Persita",
+    "league": "Liga 1 · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3103582623188437,
+      "pDraw": 0.19311131407816465,
+      "pAway": 0.4965304236029915,
+      "pOver": 0.8063143635745771,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.9273036822767002,
+      "expA": 2.439324904149,
+      "expTotal": 4.3666285864257
+    }
+  },
+  "1648234": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T11:00:00+00:00",
+    "home": "Warin Chamrap",
+    "away": "Romklao United",
+    "league": "FA Cup · Thailand",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42879310275275556,
+      "pDraw": 0.23111129245346265,
+      "pAway": 0.3400956047937818,
+      "pOver": 0.6296349822629487,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7294786810159373,
+      "expA": 1.5196433387140627,
+      "expTotal": 3.2491220197299997
+    }
+  },
+  "1622904": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T12:00:00+00:00",
+    "home": "Pusamania Borneo",
+    "away": "Persepam Madura Utd",
+    "league": "Liga 1 · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3479182433117089,
+      "pDraw": 0.2710949853316633,
+      "pAway": 0.38098677135662773,
+      "pOver": 0.4511743537485169,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.205834506215911,
+      "expA": 1.2750293263785,
+      "expTotal": 2.480863832594411
+    }
+  },
+  "1604109": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T12:30:00+00:00",
+    "home": "Al Taee",
+    "away": "Al Jeel",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5236473181582525,
+      "pDraw": 0.23123559778129057,
+      "pAway": 0.24511708406045693,
+      "pOver": 0.5688949092291907,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8044053043956196,
+      "expA": 1.1631203489664002,
+      "expTotal": 2.96752565336202
+    }
+  },
+  "1604108": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T12:30:00+00:00",
+    "home": "Al Jandal",
+    "away": "Al Ula",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.06527598828487417,
+      "pDraw": 0.13695794701328462,
+      "pAway": 0.7977660647018413,
+      "pOver": 0.6088989307700969,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.5991269194494,
+      "expA": 2.5713564907896003,
+      "expTotal": 3.170483410239
+    }
+  },
+  "1596140": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T13:00:00+00:00",
+    "home": "Stanway Rovers",
+    "away": "Maldon & Tiptree",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34727412048761325,
+      "pDraw": 0.22513711462204625,
+      "pAway": 0.4275887648903406,
+      "pOver": 0.6616964310901587,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6087359332812117,
+      "expA": 1.8030808407486223,
+      "expTotal": 3.411816774029834
+    }
+  },
+  "1639157": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T13:00:00+00:00",
+    "home": "Al-Arabi SC",
+    "away": "Lusail City",
+    "league": "QSL Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2738620277629959,
+      "pDraw": 0.28995421129334126,
+      "pAway": 0.4361837609436628,
+      "pOver": 0.3649384434788795,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.9164971818466084,
+      "expA": 1.2377336517438482,
+      "expTotal": 2.1542308335904568
+    }
+  },
+  "1604110": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T14:50:00+00:00",
+    "home": "Al Anwar",
+    "away": "Al-Raed",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4900697973575529,
+      "pDraw": 0.2798518708280396,
+      "pAway": 0.2300783318144076,
+      "pOver": 0.37197057341024414,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.3508823936850198,
+      "expA": 0.8296320363096,
+      "expTotal": 2.18051442999462
+    }
+  },
+  "1585428": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Carlisle",
+    "away": "Hartlepool",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6039429773062125,
+      "pDraw": 0.20550186743931184,
+      "pAway": 0.1905551552544757,
+      "pOver": 0.618080531424863,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.1019905818395466,
+      "expA": 1.0956078872493749,
+      "expTotal": 3.1975984690889216
+    }
+  },
+  "1585432": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Sutton Utd",
+    "away": "Southend",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2826535940373362,
+      "pDraw": 0.2254161564831161,
+      "pAway": 0.4919302494795476,
+      "pOver": 0.6282039651877994,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3723288794509831,
+      "expA": 1.8707580469402871,
+      "expTotal": 3.2430869263912703
+    }
+  },
+  "1585435": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Woking",
+    "away": "Yeovil Town",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2889514459960667,
+      "pDraw": 0.20604092140866453,
+      "pAway": 0.5050076325952688,
+      "pOver": 0.7289821216403615,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.6223500917298255,
+      "expA": 2.177788235599647,
+      "expTotal": 3.8001383273294724
+    }
+  },
+  "1585425": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "AFC Fylde",
+    "away": "Gateshead",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.7383431460775728,
+      "pDraw": 0.1509952409441405,
+      "pAway": 0.11066161297828671,
+      "pOver": 0.7063842668043351,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.7167333453418023,
+      "expA": 0.9755019210154365,
+      "expTotal": 3.6922352663572386
+    }
+  },
+  "1585429": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "FC Halifax Town",
+    "away": "Scunthorpe",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6614509274179134,
+      "pDraw": 0.17636363379275713,
+      "pAway": 0.16218543878932942,
+      "pOver": 0.7083513459828042,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.5087647151246752,
+      "expA": 1.1803414492897741,
+      "expTotal": 3.6891061644144494
+    }
+  },
+  "1585426": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Altrincham",
+    "away": "Barrow",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2852924841500314,
+      "pDraw": 0.23997276635139805,
+      "pAway": 0.47473474949857064,
+      "pOver": 0.5616553424599987,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2523600892380633,
+      "expA": 1.6825387856299292,
+      "expTotal": 2.9348988748679927
+    }
+  },
+  "1585431": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "AFC Hornchurch",
+    "away": "Boreham Wood",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.13686918849618554,
+      "pDraw": 0.1681266176853522,
+      "pAway": 0.6950041938184622,
+      "pOver": 0.6919391375041162,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.0525916271950126,
+      "expA": 2.544037817741469,
+      "expTotal": 3.5966294449364815
+    }
+  },
+  "1585433": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Tamworth",
+    "away": "Kidderminster Harriers",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3335535735419023,
+      "pDraw": 0.24391396948661379,
+      "pAway": 0.422532456971484,
+      "pOver": 0.5659200211490665,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3758857547851917,
+      "expA": 1.577350612671975,
+      "expTotal": 2.9532363674571664
+    }
+  },
+  "1585436": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Worthing",
+    "away": "Aldershot Town",
+    "league": "National League · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5148329085197821,
+      "pDraw": 0.21949547668053315,
+      "pAway": 0.2656716147996847,
+      "pOver": 0.64327088304706,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9604987442280726,
+      "expA": 1.3582506064629825,
+      "expTotal": 3.3187493506910553
+    }
+  },
+  "1587986": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Morecambe",
+    "away": "Marine",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4358374188549348,
+      "pDraw": 0.23408015083878345,
+      "pAway": 0.3300824303062817,
+      "pOver": 0.6117375147921147,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7050131360864,
+      "expA": 1.4577595614719998,
+      "expTotal": 3.1627726975584
+    }
+  },
+  "1587989": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Southport",
+    "away": "Chester",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.15933000898839486,
+      "pDraw": 0.21000562832366243,
+      "pAway": 0.6306643626879427,
+      "pOver": 0.5435251283171032,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.8785258831439999,
+      "expA": 1.98077644872,
+      "expTotal": 2.859302331864
+    }
+  },
+  "1587987": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Oxford City",
+    "away": "Hereford",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.35343673379255897,
+      "pDraw": 0.27896313550671575,
+      "pAway": 0.3676001307007252,
+      "pOver": 0.4212652679170954,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1683885291272,
+      "expA": 1.1974168271519998,
+      "expTotal": 2.3658053562792
+    }
+  },
+  "1587981": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "AFC Telford United",
+    "away": "Macclesfield",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3662940088652656,
+      "pDraw": 0.2544332732169257,
+      "pAway": 0.3792727179178087,
+      "pOver": 0.5230302091764448,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3704650826479998,
+      "expA": 1.398968447184,
+      "expTotal": 2.769433529832
+    }
+  },
+  "1587992": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Spennymoor Town",
+    "away": "Hebburn Town",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.28778331933894785,
+      "pDraw": 0.23244022646986737,
+      "pAway": 0.47977645419118486,
+      "pOver": 0.5981615543959595,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3262368575455998,
+      "expA": 1.773339940512,
+      "expTotal": 3.0995767980576
+    }
+  },
+  "1587982": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Bedford Town",
+    "away": "King's Lynn Town",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3180527320548258,
+      "pDraw": 0.24251799040597422,
+      "pAway": 0.4394292775391999,
+      "pOver": 0.5670133669718839,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3413776446799999,
+      "expA": 1.61678696976,
+      "expTotal": 2.95816461444
+    }
+  },
+  "1587991": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Spalding United",
+    "away": "Harborough Town",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4975549241760438,
+      "pDraw": 0.2599199287947996,
+      "pAway": 0.24252514702915673,
+      "pOver": 0.4486073595807342,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.5053562792575996,
+      "expA": 0.965885466816,
+      "expTotal": 2.4712417460735994
+    }
+  },
+  "1587983": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Buxton",
+    "away": "Radcliffe",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6220348575843202,
+      "pDraw": 0.180089426405672,
+      "pAway": 0.19787571601000775,
+      "pOver": 0.7547079534044054,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.569075171776,
+      "expA": 1.416666333312,
+      "expTotal": 3.985741505088
+    }
+  },
+  "1587984": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Hednesford Town",
+    "away": "Chorley",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5153470494708632,
+      "pDraw": 0.21679817468663035,
+      "pAway": 0.2678547758425065,
+      "pOver": 0.6583844948388363,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0006011609559997,
+      "expA": 1.395915099264,
+      "expTotal": 3.3965162602199994
+    }
+  },
+  "1587985": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Merthyr Town",
+    "away": "Brackley Town",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4433375592045553,
+      "pDraw": 0.23256422886898767,
+      "pAway": 0.32409821192645705,
+      "pOver": 0.6168518799531486,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.73360277648,
+      "expA": 1.453650238656,
+      "expTotal": 3.187253015136
+    }
+  },
+  "1587988": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Scarborough Athletic",
+    "away": "Worksop Town",
+    "league": "National League - North · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3569622733112976,
+      "pDraw": 0.2371715426240465,
+      "pAway": 0.4058661840646559,
+      "pOver": 0.6035972742199518,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5053562792575996,
+      "expA": 1.618841631168,
+      "expTotal": 3.1241979104255995
+    }
+  },
+  "1588537": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Dagenham & Redbridge",
+    "away": "Maidstone Utd",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3522024169156603,
+      "pDraw": 0.2935140293161852,
+      "pAway": 0.3542835537681545,
+      "pOver": 0.36991914689236094,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0842911143435388,
+      "expA": 1.088404395602076,
+      "expTotal": 2.1726955099456147
+    }
+  },
+  "1588543": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Torquay",
+    "away": "Salisbury",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.31194964503882544,
+      "pDraw": 0.27412407109607345,
+      "pAway": 0.4139262838651011,
+      "pOver": 0.43251268851086944,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0988990179152116,
+      "expA": 1.3099457495155185,
+      "expTotal": 2.40884476743073
+    }
+  },
+  "1588538": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Dover",
+    "away": "Ebbsfleet United",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.23047151761592713,
+      "pDraw": 0.2214092321916439,
+      "pAway": 0.548119250192429,
+      "pOver": 0.5983373728890685,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1757913315805473,
+      "expA": 1.926046026949716,
+      "expTotal": 3.101837358530263
+    }
+  },
+  "1588535": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Braintree",
+    "away": "Folkestone Invicta",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.28106790255684255,
+      "pDraw": 0.21850194342565324,
+      "pAway": 0.5004301540175041,
+      "pOver": 0.6608407505806778,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.436772439955991,
+      "expA": 1.972117155378671,
+      "expTotal": 3.408889595334662
+    }
+  },
+  "1588542": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Maidenhead",
+    "away": "Walton & Hersham",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5623148737911278,
+      "pDraw": 0.21420139254736661,
+      "pAway": 0.22348373366150553,
+      "pOver": 0.6238391046732762,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.020608796114542,
+      "expA": 1.203215119002806,
+      "expTotal": 3.223823915117348
+    }
+  },
+  "1588534": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Billericay Town",
+    "away": "Chelmsford City",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.48629840449079964,
+      "pDraw": 0.23118115444284631,
+      "pAway": 0.28252044106635404,
+      "pOver": 0.6005256951281851,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.793238737147446,
+      "expA": 1.317440730993912,
+      "expTotal": 3.110679468141358
+    }
+  },
+  "1588540": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Hampton & Richmond",
+    "away": "Hemel Hempstead Town",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.36800338394151555,
+      "pDraw": 0.2473409217014612,
+      "pAway": 0.3846556943570233,
+      "pOver": 0.5558200964485575,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4357632223880035,
+      "expA": 1.473151954190819,
+      "expTotal": 2.908915176578822
+    }
+  },
+  "1588544": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Weston-super-Mare",
+    "away": "Truro City",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.24321424505250935,
+      "pDraw": 0.21876187897840632,
+      "pAway": 0.5380238759690843,
+      "pOver": 0.6249545336899296,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2605872063790722,
+      "expA": 1.967838058597411,
+      "expTotal": 3.228425264976483
+    }
+  },
+  "1588536": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Chesham United",
+    "away": "Slough Town",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5329228543945524,
+      "pDraw": 0.19757971820524084,
+      "pAway": 0.2694974274002067,
+      "pOver": 0.7553404928379482,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.3365520445159476,
+      "expA": 1.640347546759733,
+      "expTotal": 3.9768995912756804
+    }
+  },
+  "1588533": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "AFC Totton",
+    "away": "Farnborough",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5170840703798993,
+      "pDraw": 0.22380071996397827,
+      "pAway": 0.25911520965612234,
+      "pOver": 0.6166441323795357,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.900019544860852,
+      "expA": 1.287558635401766,
+      "expTotal": 3.187578180262618
+    }
+  },
+  "1588541": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Horsham",
+    "away": "Tonbridge Angels",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.33621840663090846,
+      "pDraw": 0.2501408676524131,
+      "pAway": 0.41364072571667837,
+      "pOver": 0.5380484619349926,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3303495136560026,
+      "expA": 1.502310283430796,
+      "expTotal": 2.832659797086799
+    }
+  },
+  "1588539": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Farnham Town",
+    "away": "Dorking Wanderers",
+    "league": "National League - South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.46612660594591965,
+      "pDraw": 0.2060741574245591,
+      "pAway": 0.32779923662952126,
+      "pOver": 0.7516198417049478,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.1531230344835923,
+      "expA": 1.7930287833744512,
+      "expTotal": 3.9461518178580435
+    }
+  },
+  "1596136": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Dartford",
+    "away": "Dulwich Hamlet",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.551606689316606,
+      "pDraw": 0.2091539554005478,
+      "pAway": 0.2392393552828462,
+      "pOver": 0.6671588458541902,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.109521207171512,
+      "expA": 1.3349712427486875,
+      "expTotal": 3.444492449920199
+    }
+  },
+  "1596137": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Leatherhead",
+    "away": "Carshalton Athletic",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5796044410770217,
+      "pDraw": 0.18991198473852194,
+      "pAway": 0.23048357418445634,
+      "pOver": 0.7519841709512707,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.4457434668164395,
+      "expA": 1.513721052387375,
+      "expTotal": 3.9594645192038147
+    }
+  },
+  "1596142": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Whitehawk",
+    "away": "Eastbourne Borough",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.1202256490760342,
+      "pDraw": 0.16718982990440648,
+      "pAway": 0.7125845210195594,
+      "pOver": 0.652369005391924,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.9137269239828675,
+      "expA": 2.46578458385408,
+      "expTotal": 3.3795115078369475
+    }
+  },
+  "1596133": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Brentwood Town",
+    "away": "Aveley",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.44234449133301146,
+      "pDraw": 0.21739768464046202,
+      "pAway": 0.34025782402652655,
+      "pOver": 0.6989920571122915,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.93558332872264,
+      "expA": 1.68137828611812,
+      "expTotal": 3.61696161484076
+    }
+  },
+  "1596139": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Ramsgate",
+    "away": "Chatham Town",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6516717568443257,
+      "pDraw": 0.16994092672544944,
+      "pAway": 0.1783873164302249,
+      "pOver": 0.7717167883512978,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.720443272275274,
+      "expA": 1.3979246678048927,
+      "expTotal": 4.118367940080167
+    }
+  },
+  "1596141": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Three Bridges",
+    "away": "Burgess Hill Town",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.30339784583185714,
+      "pDraw": 0.20660906403148227,
+      "pAway": 0.4899930901366607,
+      "pOver": 0.7359045644406662,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.681151853539788,
+      "expA": 2.1622614580966046,
+      "expTotal": 3.8434133116363927
+    }
+  },
+  "1596134": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Cheshunt",
+    "away": "Enfield Town",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.09761424274107708,
+      "pDraw": 0.13551340438714907,
+      "pAway": 0.7668723528717739,
+      "pOver": 0.7443936438495632,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.9993067584632636,
+      "expA": 2.95685507473396,
+      "expTotal": 3.9561618331972235
+    }
+  },
+  "1596135": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Cray Wanderers",
+    "away": "Whyteleafe",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5389574680385772,
+      "pDraw": 0.19387737484556086,
+      "pAway": 0.2671651571158619,
+      "pOver": 0.7714381563822466,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.4113656348968155,
+      "expA": 1.6817959469254777,
+      "expTotal": 4.093161581822294
+    }
+  },
+  "1596138": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Lewes",
+    "away": "Welling United",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.25243048837393295,
+      "pDraw": 0.24075306452612183,
+      "pAway": 0.5068164470999452,
+      "pOver": 0.5336010592700634,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1221678788048406,
+      "expA": 1.6923536832777577,
+      "expTotal": 2.8145215620825983
+    }
+  },
+  "1596143": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Wingate & Finchley",
+    "away": "St Albans City",
+    "league": "Non League Premier - Isthmian · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4359758908449782,
+      "pDraw": 0.21856389614839342,
+      "pAway": 0.3454602130066283,
+      "pOver": 0.6947058307231936,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9084186761288802,
+      "expA": 1.68387255123262,
+      "expTotal": 3.5922912273615
+    }
+  },
+  "1597539": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Uxbridge",
+    "away": "Chertsey Town",
+    "league": "Non League Premier - Southern South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.56346889678875,
+      "pDraw": 0.20141106974554596,
+      "pAway": 0.23512003346570404,
+      "pOver": 0.7006078085841535,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.234631593450844,
+      "expA": 1.39741895539428,
+      "expTotal": 3.6320505488451236
+    }
+  },
+  "1597532": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Chichester City",
+    "away": "Gosport Borough",
+    "league": "Non League Premier - Southern South · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5264636384162762,
+      "pDraw": 0.20802557394565294,
+      "pAway": 0.2655107876380709,
+      "pOver": 0.6997493216406796,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.141656328700269,
+      "expA": 1.482935187049428,
+      "expTotal": 3.624591515749697
+    }
+  },
+  "1597078": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Worcester City",
+    "away": "Halesowen Town",
+    "league": "Non League Premier - Southern Central · England",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.39203917448362463,
+      "pDraw": 0.23633689594390445,
+      "pAway": 0.37162392957247087,
+      "pOver": 0.6094258693308416,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5995616263529209,
+      "expA": 1.5520149083399244,
+      "expTotal": 3.151576534692845
+    }
+  },
+  "1547079": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Nairn County",
+    "away": "Inverurie Loco Works",
+    "league": "Football League - Highland League · Scotland",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2774923946211302,
+      "pDraw": 0.2142733873873108,
+      "pAway": 0.508234217991559,
+      "pOver": 0.678980010173882,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.4675903040864449,
+      "expA": 2.0389652967961376,
+      "expTotal": 3.5065556008825824
+    }
+  },
+  "1612322": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "El Mokawloon",
+    "away": "Abu Qair Semad",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6048262966106525,
+      "pDraw": 0.2589123581071593,
+      "pAway": 0.13626134528218825,
+      "pOver": 0.3388810514661986,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.5016626817335,
+      "expA": 0.556462586576,
+      "expTotal": 2.0581252683095
+    }
+  },
+  "1612323": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:00:00+00:00",
+    "home": "Masr",
+    "away": "Smouha SC",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3967552345636914,
+      "pDraw": 0.3396808823686919,
+      "pAway": 0.26356388306761674,
+      "pOver": 0.23671214823942993,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.9573549750660998,
+      "expA": 0.7196549831900001,
+      "expTotal": 1.6770099582560998
+    }
+  },
+  "1639162": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:30:00+00:00",
+    "home": "Al Shahaniya",
+    "away": "Al Mesaimeer",
+    "league": "QSL Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4899605526254398,
+      "pDraw": 0.23974084403853024,
+      "pAway": 0.27029860333602995,
+      "pOver": 0.5523493101173822,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6957298379589594,
+      "expA": 1.198788603448716,
+      "expTotal": 2.8945184414076754
+    }
+  },
+  "1639159": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T15:30:00+00:00",
+    "home": "Al Kharaitiyat",
+    "away": "Al Bidda SC",
+    "league": "QSL Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5354790662485263,
+      "pDraw": 0.2649887928123628,
+      "pAway": 0.19953214093911098,
+      "pOver": 0.39330541719513035,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.4753390728282332,
+      "expA": 0.785155476904596,
+      "expTotal": 2.260494549732829
+    }
+  },
+  "1612324": {
+    "savedAt": "2026-12-14T06:25:35.526132+00:00",
+    "kickoffUtc": "2026-12-28T18:00:00+00:00",
+    "home": "Pyramids FC",
+    "away": "Zamalek SC",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.557127457998248,
+      "pDraw": 0.25918083219853133,
+      "pAway": 0.18369170980322067,
+      "pOver": 0.3954381384930934,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.5206110413533003,
+      "expA": 0.748016475414,
+      "expTotal": 2.2686275167673005
+    }
   }
 }
