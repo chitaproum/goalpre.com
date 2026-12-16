@@ -337951,5 +337951,43 @@
       "expA": 1.5018497519273866,
       "expTotal": 3.039662818398022
     }
+  },
+  "1657652": {
+    "savedAt": "2026-12-16T18:56:17.282102+00:00",
+    "kickoffUtc": "2026-12-19T02:00:00+00:00",
+    "home": "Monterrey W",
+    "away": "América W",
+    "league": "Liga MX Femenil · Mexico",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.29735331751444766,
+      "pDraw": 0.19125511733053005,
+      "pAway": 0.5113915651550223,
+      "pOver": 0.8072291009206793,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.8929896251933462,
+      "expA": 2.483864877399906,
+      "expTotal": 4.376854502593252
+    }
+  },
+  "1657653": {
+    "savedAt": "2026-12-16T18:56:17.282102+00:00",
+    "kickoffUtc": "2026-12-23T02:00:00+00:00",
+    "home": "América W",
+    "away": "Monterrey W",
+    "league": "Liga MX Femenil · Mexico",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6245876461877201,
+      "pDraw": 0.16944233705776274,
+      "pAway": 0.20597001675451718,
+      "pOver": 0.8173051043465214,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.856444609009892,
+      "expA": 1.646077934950736,
+      "expTotal": 4.5025225439606285
+    }
   }
 }
