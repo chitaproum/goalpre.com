@@ -134,6 +134,24 @@
    "home": "Sporting CP",
    "away": "Estoril",
    "kickoffUtc": "2026-12-20T16:00:00+00:00"
+  },
+  {
+   "id": 1557520,
+   "slug": "preview-2026-12-20-brighton-vs-ipswich",
+   "week": "2026-W51",
+   "league": "Premier League",
+   "home": "Brighton",
+   "away": "Ipswich",
+   "kickoffUtc": "2026-12-20T14:00:00+00:00"
+  },
+  {
+   "id": 1557517,
+   "slug": "preview-2026-12-20-arsenal-vs-manchester-united",
+   "week": "2026-W51",
+   "league": "Premier League",
+   "home": "Arsenal",
+   "away": "Manchester United",
+   "kickoffUtc": "2026-12-20T16:30:00+00:00"
   }
  ]
 }
