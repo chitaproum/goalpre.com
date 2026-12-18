@@ -152,6 +152,15 @@
    "home": "Arsenal",
    "away": "Manchester United",
    "kickoffUtc": "2026-12-20T16:30:00+00:00"
+  },
+  {
+   "id": 1552264,
+   "slug": "preview-2026-12-20-go-ahead-eagles-vs-ajax",
+   "week": "2026-W51",
+   "league": "Eredivisie",
+   "home": "GO Ahead Eagles",
+   "away": "Ajax",
+   "kickoffUtc": "2026-12-20T15:45:00+00:00"
   }
  ]
 }
