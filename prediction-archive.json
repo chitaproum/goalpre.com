@@ -343746,5 +343746,62 @@
       "expA": 1.1854849148688003,
       "expTotal": 2.84338656492072
     }
+  },
+  "1658604": {
+    "savedAt": "2026-12-19T14:07:52.835952+00:00",
+    "kickoffUtc": "2026-12-19T16:00:00+00:00",
+    "home": "Al-Qadisiyah FC",
+    "away": "Al-Ahli Jeddah",
+    "league": "Super Cup · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657303": {
+    "savedAt": "2026-12-19T14:07:52.835952+00:00",
+    "kickoffUtc": "2026-12-19T22:30:00+00:00",
+    "home": "River Plate",
+    "away": "Belgrano Cordoba",
+    "league": "Trofeo de Campeones de la Superliga · Argentina",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1658605": {
+    "savedAt": "2026-12-19T14:07:52.835952+00:00",
+    "kickoffUtc": "2026-12-20T16:00:00+00:00",
+    "home": "Al-Nassr",
+    "away": "Al Kholood",
+    "league": "Super Cup · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
   }
 }
