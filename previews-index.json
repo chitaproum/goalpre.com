@@ -170,6 +170,24 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "kickoffUtc": "2026-12-27T19:00:00+00:00"
+  },
+  {
+   "id": 1557533,
+   "slug": "preview-2026-12-26-ipswich-vs-brentford",
+   "week": "2026-W51",
+   "league": "Premier League",
+   "home": "Ipswich",
+   "away": "Brentford",
+   "kickoffUtc": "2026-12-26T15:00:00+00:00"
+  },
+  {
+   "id": 1570494,
+   "slug": "preview-2026-12-21-athletic-club-vs-real-betis",
+   "week": "2026-W51",
+   "league": "La Liga",
+   "home": "Athletic Club",
+   "away": "Real Betis",
+   "kickoffUtc": "2026-12-21T20:00:00+00:00"
   }
  ]
 }
