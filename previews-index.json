@@ -161,6 +161,15 @@
    "home": "GO Ahead Eagles",
    "away": "Ajax",
    "kickoffUtc": "2026-12-20T15:45:00+00:00"
+  },
+  {
+   "id": 1557529,
+   "slug": "preview-2026-12-27-crystal-palace-vs-arsenal",
+   "week": "2026-W51",
+   "league": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "kickoffUtc": "2026-12-27T19:00:00+00:00"
   }
  ]
 }
