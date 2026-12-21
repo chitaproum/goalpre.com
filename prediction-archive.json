@@ -345665,5 +345665,62 @@
       "expA": 1.5511866750680119,
       "expTotal": 3.012760142698665
     }
+  },
+  "1660710": {
+    "savedAt": "2026-12-21T17:53:50.650681+00:00",
+    "kickoffUtc": "2026-12-23T16:00:00+00:00",
+    "home": "Al-Nassr",
+    "away": "Al-Ahli Jeddah",
+    "league": "Super Cup · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3877954082327568,
+      "pDraw": 0.2993232678991039,
+      "pAway": 0.31288132386813927,
+      "pOver": 0.34771130810446643,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.118054277765,
+      "expA": 0.9722211111000001,
+      "expTotal": 2.090275388865
+    }
+  },
+  "1603120": {
+    "savedAt": "2026-12-21T17:53:50.650681+00:00",
+    "kickoffUtc": "2026-12-31T17:00:00+00:00",
+    "home": "Al-Ittihad FC",
+    "away": "Al Taawon",
+    "league": "Pro League · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6910964947053538,
+      "pDraw": 0.19960583391899828,
+      "pAway": 0.10929767137564797,
+      "pOver": 0.4800986961312879,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.9688766975048957,
+      "expA": 0.629221471882992,
+      "expTotal": 2.598098169387888
+    }
+  },
+  "1603124": {
+    "savedAt": "2026-12-21T17:53:50.650681+00:00",
+    "kickoffUtc": "2027-01-01T14:00:00+00:00",
+    "home": "NEOM",
+    "away": "Al-Ahli Jeddah",
+    "league": "Pro League · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.33158903398495015,
+      "pDraw": 0.22583605164289294,
+      "pAway": 0.44257491437215685,
+      "pOver": 0.6530900790892802,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5500021132257307,
+      "expA": 1.8172369236590242,
+      "expTotal": 3.367239036884755
+    }
   }
 }
