@@ -197,6 +197,15 @@
    "home": "FC Porto",
    "away": "Nacional",
    "kickoffUtc": "2026-12-28T20:45:00+00:00"
+  },
+  {
+   "id": 1575581,
+   "slug": "preview-2026-12-29-benfica-vs-sporting-cp",
+   "week": "2026-W52",
+   "league": "Primeira Liga",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "kickoffUtc": "2026-12-29T20:45:00+00:00"
   }
  ]
 }
