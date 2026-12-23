@@ -346311,5 +346311,1867 @@
       "expA": 1.6840213888875,
       "expTotal": 3.3208759775749996
     }
+  },
+  "1657793": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-05T22:30:00+00:00",
+    "home": "Madureira",
+    "away": "Serra Talhada",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657794": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-05T22:30:00+00:00",
+    "home": "Marcílio Dias",
+    "away": "Primavera SP",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657799": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-05T22:30:00+00:00",
+    "home": "União Carmolandense",
+    "away": "Sport Sinop",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657785": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-05T22:30:00+00:00",
+    "home": "Capitao Poco",
+    "away": "Atlético Piauiense",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657786": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T00:30:00+00:00",
+    "home": "Capivariano",
+    "away": "Bataguassu",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1632152": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T06:30:00+00:00",
+    "home": "Melbourne City W",
+    "away": "Western Sydney Wanderers W",
+    "league": "A-League Women · Australia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5777787740512587,
+      "pDraw": 0.24057402747705414,
+      "pAway": 0.18164719847168714,
+      "pOver": 0.4567866015588103,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.6814455254464176,
+      "expA": 0.82231061088676,
+      "expTotal": 2.5037561363331777
+    }
+  },
+  "1650774": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Batavia",
+    "away": "Pekanbaru",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.25773912175530395,
+      "pDraw": 0.2343983192671985,
+      "pAway": 0.5078625589774977,
+      "pOver": 0.5662270624894021,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1912400164733064,
+      "expA": 1.7642115186557579,
+      "expTotal": 2.9554515351290642
+    }
+  },
+  "1650775": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Persiba Bantul",
+    "away": "Persibangga Purbalingga",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5642326928235648,
+      "pDraw": 0.20927595564819743,
+      "pAway": 0.22649135152823774,
+      "pOver": 0.6513126108797217,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0963752252891505,
+      "expA": 1.2654384620619479,
+      "expTotal": 3.3618136873510984
+    }
+  },
+  "1650776": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Persibo",
+    "away": "Pesinga Ngawi",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3600843982019865,
+      "pDraw": 0.3180549016586231,
+      "pAway": 0.3218607001393904,
+      "pOver": 0.2960038009872581,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.9852537879901518,
+      "expA": 0.91377848476053,
+      "expTotal": 1.8990322727506819
+    }
+  },
+  "1650777": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Persipa Pati",
+    "away": "Persegres Gresik United",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.19040407099020523,
+      "pDraw": 0.24944350114007133,
+      "pAway": 0.5601524278697235,
+      "pOver": 0.4357627768856492,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.8176189080864168,
+      "expA": 1.6043884502725414,
+      "expTotal": 2.4220073583589583
+    }
+  },
+  "1650778": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Persitara",
+    "away": "Persekat",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.01898590835538996,
+      "pDraw": 0.04443917738027629,
+      "pAway": 0.9365749142643337,
+      "pOver": 0.8035547188027323,
+      "scoreH": 0,
+      "scoreA": 4,
+      "expH": 0.69536234304557,
+      "expA": 4.567988386727946,
+      "expTotal": 5.263350729773516
+    }
+  },
+  "1650779": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Pesik",
+    "away": "Nusantara United",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.36808818238835234,
+      "pDraw": 0.24653761734467255,
+      "pAway": 0.3853742002669751,
+      "pOver": 0.5596173103588534,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4432753880400713,
+      "expA": 1.4821868542913597,
+      "expTotal": 2.925462242331431
+    }
+  },
+  "1650780": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T08:30:00+00:00",
+    "home": "Putra Sang Fajar",
+    "away": "Persika Karanganyar",
+    "league": "Liga Nusantara · Indonesia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3709462040530738,
+      "pDraw": 0.28254627308525887,
+      "pAway": 0.34650752286166736,
+      "pOver": 0.4077201909896214,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.182014378986292,
+      "expA": 1.1323930054787439,
+      "expTotal": 2.314407384465036
+    }
+  },
+  "1649451": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T11:00:00+00:00",
+    "home": "Chiangmai FC",
+    "away": "Port FC",
+    "league": "League Cup · Thailand",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4453405352415586,
+      "pDraw": 0.21273770173249096,
+      "pAway": 0.3419217630259505,
+      "pOver": 0.7233845690809103,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0124999999999997,
+      "expA": 1.75,
+      "expTotal": 3.7624999999999997
+    }
+  },
+  "1550261": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T11:30:00+00:00",
+    "home": "Juventus",
+    "away": "Torino",
+    "league": "Serie A",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5680899745209066,
+      "pDraw": 0.22156827466087317,
+      "pAway": 0.21034175081822024,
+      "pOver": 0.5727957345746976,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.910521178775375,
+      "expA": 1.07533936831125,
+      "expTotal": 2.985860547086625
+    }
+  },
+  "1649462": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T12:00:00+00:00",
+    "home": "Yala FC",
+    "away": "BG Pathum United",
+    "league": "League Cup · Thailand",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4453405352415586,
+      "pDraw": 0.21273770173249096,
+      "pAway": 0.3419217630259505,
+      "pOver": 0.7233845690809103,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0124999999999997,
+      "expA": 1.75,
+      "expTotal": 3.7624999999999997
+    }
+  },
+  "1604123": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T12:35:00+00:00",
+    "home": "Al Jabalain",
+    "away": "Al Ula",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.17650420228867225,
+      "pDraw": 0.24503454838590644,
+      "pAway": 0.5784612493254212,
+      "pOver": 0.4340603489252919,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.7783842615518393,
+      "expA": 1.6372288542895124,
+      "expTotal": 2.4156131158413516
+    }
+  },
+  "1604124": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T12:45:00+00:00",
+    "home": "Damac",
+    "away": "Al Saqer",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5449652237684451,
+      "pDraw": 0.23315295276040993,
+      "pAway": 0.22188182347114496,
+      "pOver": 0.5359760217966594,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7783227015166287,
+      "expA": 1.0467838888998922,
+      "expTotal": 2.825106590416521
+    }
+  },
+  "1624148": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Alessandria",
+    "away": "Valenzana",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6772606022187032,
+      "pDraw": 0.18025626683666526,
+      "pAway": 0.14248313094463153,
+      "pOver": 0.6452147428048313,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.3531176885995966,
+      "expA": 0.985108223357202,
+      "expTotal": 3.3382259119567985
+    }
+  },
+  "1624151": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Borgosesia",
+    "away": "Chisola",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.20974246098104232,
+      "pDraw": 0.23217624006164234,
+      "pAway": 0.5580812989573154,
+      "pOver": 0.525831532945719,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.998177271667159,
+      "expA": 1.7843565743123122,
+      "expTotal": 2.7825338459794713
+    }
+  },
+  "1624150": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Asti",
+    "away": "Sestri Levante",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.30579204889713607,
+      "pDraw": 0.3005176481456063,
+      "pAway": 0.3936903029572577,
+      "pOver": 0.3427239156925382,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.9506366581703943,
+      "expA": 1.1211801094234721,
+      "expTotal": 2.0718167675938663
+    }
+  },
+  "1624152": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Derthona",
+    "away": "Celle Varazze",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5652177963417565,
+      "pDraw": 0.24363734001259438,
+      "pAway": 0.1911448636456491,
+      "pOver": 0.45760977168532435,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.657809687432615,
+      "expA": 0.8490367901636041,
+      "expTotal": 2.506846477596219
+    }
+  },
+  "1624149": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Biellese",
+    "away": "Saluzzo",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5755292294151717,
+      "pDraw": 0.24492654388590274,
+      "pAway": 0.17954422669892564,
+      "pOver": 0.4383633056578893,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.6399718947318518,
+      "expA": 0.792191913017652,
+      "expTotal": 2.432163807749504
+    }
+  },
+  "1624301": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Lascaris",
+    "away": "Gozzano",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34845294923590747,
+      "pDraw": 0.3030812627856953,
+      "pAway": 0.3484657879783972,
+      "pOver": 0.33946937535495364,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0298685745705833,
+      "expA": 1.0298933895703322,
+      "expTotal": 2.0597619641409155
+    }
+  },
+  "1624302": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Millesimo",
+    "away": "Imperia",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.458708017261222,
+      "pDraw": 0.25319752145469265,
+      "pAway": 0.28809446128408545,
+      "pOver": 0.5055399561356222,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5349921669007407,
+      "expA": 1.1625261370582722,
+      "expTotal": 2.697518303959013
+    }
+  },
+  "1624456": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Piacenza",
+    "away": "Tritium",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.7265358407820681,
+      "pDraw": 0.16743665882741546,
+      "pAway": 0.10602750039051641,
+      "pOver": 0.6096321488731702,
+      "scoreH": 2,
+      "scoreA": 0,
+      "expH": 2.3776293456160262,
+      "expA": 0.787597730347533,
+      "expTotal": 3.1652270759635592
+    }
+  },
+  "1624454": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Brusaporto",
+    "away": "Leon",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.21950806056295824,
+      "pDraw": 0.21419067725274038,
+      "pAway": 0.5663012621843014,
+      "pOver": 0.6188335675825015,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.182488106710499,
+      "expA": 2.0171652531291695,
+      "expTotal": 3.199653359839669
+    }
+  },
+  "1624459": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Scanzorosciate",
+    "away": "Fiorenzuola",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4939298862767995,
+      "pDraw": 0.24774563570974997,
+      "pAway": 0.2583244780134506,
+      "pOver": 0.5087734274315431,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.614641771806123,
+      "expA": 1.096372154866242,
+      "expTotal": 2.711013926672365
+    }
+  },
+  "1624460": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Villa Valle",
+    "away": "Virtus Verona",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.44045352786187725,
+      "pDraw": 0.2536794663534058,
+      "pAway": 0.305867005784717,
+      "pOver": 0.5121531995408273,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5095132891841978,
+      "expA": 1.2150378774578459,
+      "expTotal": 2.7245511666420437
+    }
+  },
+  "1624455": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Caldiero Terme",
+    "away": "Milan II",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5025930899644727,
+      "pDraw": 0.21245034195453988,
+      "pAway": 0.28495656808098757,
+      "pOver": 0.6938990135133993,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.067029835338443,
+      "expA": 1.522716007520974,
+      "expTotal": 3.589745842859417
+    }
+  },
+  "1624457": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Pro Palazzolo",
+    "away": "Real Calepina",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.33284228024044255,
+      "pDraw": 0.25606478405812677,
+      "pAway": 0.41109293570143074,
+      "pOver": 0.5109812410196041,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2744765747024374,
+      "expA": 1.44514315641181,
+      "expTotal": 2.719619731114247
+    }
+  },
+  "1624458": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Rovato Vertovese",
+    "away": "Virtus Ciserano Bergamo",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5696350747273954,
+      "pDraw": 0.22275683287890233,
+      "pAway": 0.20760809239370234,
+      "pOver": 0.5638758508999361,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8934163621703366,
+      "expA": 1.052861253292295,
+      "expTotal": 2.9462776154626313
+    }
+  },
+  "1624607": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Nibbiano & Valtidone",
+    "away": "Club Milano",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5586871818775295,
+      "pDraw": 0.2747299569780801,
+      "pAway": 0.1665828611443904,
+      "pOver": 0.3320471859617979,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.404369273394037,
+      "expA": 0.6282665108167821,
+      "expTotal": 2.032635784210819
+    }
+  },
+  "1624608": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Pavonese",
+    "away": "Chievo",
+    "league": "Serie D - Girone B · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.18386974007437237,
+      "pDraw": 0.20250110826125733,
+      "pAway": 0.6136291516643704,
+      "pOver": 0.6212322254703555,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.0806292257920507,
+      "expA": 2.1327664943508258,
+      "expTotal": 3.213395720142876
+    }
+  },
+  "1624750": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Triestina",
+    "away": "Altavilla",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.36583333166629833,
+      "pDraw": 0.21734644932549232,
+      "pAway": 0.4168202190082094,
+      "pOver": 0.7057795517297734,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7642940627542811,
+      "expA": 1.891700474744766,
+      "expTotal": 3.6559945374990472
+    }
+  },
+  "1624749": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Mestre",
+    "away": "Calvi Noale",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6467277791628405,
+      "pDraw": 0.2100515133043031,
+      "pAway": 0.14322070753285643,
+      "pOver": 0.5125597443733452,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.9451044586381518,
+      "expA": 0.7840169653994999,
+      "expTotal": 2.729121424037652
+    }
+  },
+  "1624751": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Virtus Bolzano",
+    "away": "Clodiense",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.25262687448774146,
+      "pDraw": 0.20799533302090645,
+      "pAway": 0.5393777924913521,
+      "pOver": 0.6873787071184055,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.4176684739903713,
+      "expA": 2.137020977864626,
+      "expTotal": 3.554689451854997
+    }
+  },
+  "1624745": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Cjarlins Muzane",
+    "away": "FC Obermais",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.789020183164533,
+      "pDraw": 0.12166798824800214,
+      "pAway": 0.08931182858746478,
+      "pOver": 0.7866181435851022,
+      "scoreH": 3,
+      "scoreA": 1,
+      "expH": 3.246374273950375,
+      "expA": 1.070792425240272,
+      "expTotal": 4.317166699190647
+    }
+  },
+  "1624747": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Este",
+    "away": "Brian Lignano",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4760807592395978,
+      "pDraw": 0.2837650991113869,
+      "pAway": 0.24015414164901525,
+      "pOver": 0.3665983977089863,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.3152754426021054,
+      "expA": 0.8452037460391559,
+      "expTotal": 2.1604791886412613
+    }
+  },
+  "1624748": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Legnago Salus",
+    "away": "Luparense",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.36398879682732677,
+      "pDraw": 0.2838016907434375,
+      "pAway": 0.35220951242923576,
+      "pOver": 0.4034758721964655,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1611104813363762,
+      "expA": 1.13726636641324,
+      "expTotal": 2.2983768477496165
+    }
+  },
+  "1624746": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Conegliano",
+    "away": "Campodarsego",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.35115564249884423,
+      "pDraw": 0.2409131820002546,
+      "pAway": 0.4079311755009012,
+      "pOver": 0.5843863058097778,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4528369534812,
+      "expA": 1.58288670829275,
+      "expTotal": 3.0357236617739503
+    }
+  },
+  "1624898": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "LME",
+    "away": "Bassano Virtus",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34622994292828435,
+      "pDraw": 0.32212572490486285,
+      "pAway": 0.33164433216685296,
+      "pOver": 0.28603598728094176,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.9445556864036124,
+      "expA": 0.9175036208918441,
+      "expTotal": 1.8620593072954565
+    }
+  },
+  "1624899": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Schio",
+    "away": "Sandona",
+    "league": "Serie D - Girone C · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.33880299809724557,
+      "pDraw": 0.2890318784077561,
+      "pAway": 0.37216512349499836,
+      "pOver": 0.3843707548851652,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0799905400046503,
+      "expA": 1.146629859860912,
+      "expTotal": 2.2266203998655625
+    }
+  },
+  "1625410": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Pontedera",
+    "away": "Castellanzese",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.12931724972973993,
+      "pDraw": 0.1521279310114726,
+      "pAway": 0.7185548192587875,
+      "pOver": 0.7537280660296333,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.1623911604836894,
+      "expA": 2.8424216397858,
+      "expTotal": 4.004812800269489
+    }
+  },
+  "1625405": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Arconatese",
+    "away": "USD Casatese",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.21677899671838502,
+      "pDraw": 0.2084236774879992,
+      "pAway": 0.5747973257936158,
+      "pOver": 0.6428258032518631,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.2202824540084705,
+      "expA": 2.098577586007515,
+      "expTotal": 3.3188600400159856
+    }
+  },
+  "1625407": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Crema",
+    "away": "Pavia",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34175897444324727,
+      "pDraw": 0.2911608396177077,
+      "pAway": 0.367080185939045,
+      "pOver": 0.3774023958627605,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.0751314201141777,
+      "expA": 1.125453754252352,
+      "expTotal": 2.2005851743665295
+    }
+  },
+  "1625408": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Lentigione",
+    "away": "Pro Sesto",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5077595572944645,
+      "pDraw": 0.2197801865556808,
+      "pAway": 0.2724602561498547,
+      "pOver": 0.6476902629031616,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9553513852561728,
+      "expA": 1.3856494163560231,
+      "expTotal": 3.341000801612196
+    }
+  },
+  "1625413": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Città di Varese",
+    "away": "Coriano",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5077625120579057,
+      "pDraw": 0.2738488364466675,
+      "pAway": 0.21838865149542672,
+      "pOver": 0.38189038343184334,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.4018957770523885,
+      "expA": 0.81569888234991,
+      "expTotal": 2.2175946594022986
+    }
+  },
+  "1625411": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Sant'Angelo",
+    "away": "Correggese",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.45201729491493126,
+      "pDraw": 0.25547977804965954,
+      "pAway": 0.2925029270354092,
+      "pOver": 0.4983199456022553,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5071825191062225,
+      "expA": 1.1608982498953968,
+      "expTotal": 2.6680807690016195
+    }
+  },
+  "1625406": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Cittadella Vis Modena",
+    "away": "Varesina",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.38984554505244673,
+      "pDraw": 0.29871601048638674,
+      "pAway": 0.3114384444611666,
+      "pOver": 0.3492903073287475,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.124475324385147,
+      "expA": 0.9716493207800251,
+      "expTotal": 2.096124645165172
+    }
+  },
+  "1625409": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Oltrepò",
+    "away": "Pro Patria",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.10261989365428462,
+      "pDraw": 0.20712869500353423,
+      "pAway": 0.6902514113421812,
+      "pOver": 0.43734377449197237,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.5578275500103285,
+      "expA": 1.8720052276278083,
+      "expTotal": 2.4298327776381368
+    }
+  },
+  "1625412": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Solbiatese",
+    "away": "Pistoiese",
+    "league": "Serie D - Girone D · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.15915621874088387,
+      "pDraw": 0.26534486538234053,
+      "pAway": 0.5754989158767756,
+      "pOver": 0.3494184027700392,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.629285301518623,
+      "expA": 1.467739782016495,
+      "expTotal": 2.097025083535118
+    }
+  },
+  "1625719": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Ternana",
+    "away": "Prato",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.43423953214675276,
+      "pDraw": 0.26526046889809873,
+      "pAway": 0.30049999895514845,
+      "pOver": 0.4624281632880156,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4039156153702934,
+      "expA": 1.120991009209461,
+      "expTotal": 2.5249066245797547
+    }
+  },
+  "1625718": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Robur Siena",
+    "away": "Scandicci",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6592831979597711,
+      "pDraw": 0.18448778139547706,
+      "pAway": 0.15622902064475183,
+      "pOver": 0.6553396547401709,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.3372967657006405,
+      "expA": 1.0520754819517801,
+      "expTotal": 3.3893722476524206
+    }
+  },
+  "1625711": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Ghivizzano Borgo Mozzano",
+    "away": "Flaminia",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.28271197565150535,
+      "pDraw": 0.25571284005389927,
+      "pAway": 0.4615751842945953,
+      "pOver": 0.49212690435541384,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.12795542092805,
+      "expA": 1.5151300565698442,
+      "expTotal": 2.6430854774978942
+    }
+  },
+  "1625717": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Seravezza",
+    "away": "San Donato Tavarnelle",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.48894544087252484,
+      "pDraw": 0.2626816946114304,
+      "pAway": 0.24837286451604468,
+      "pOver": 0.4428268975963423,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.4774675315775072,
+      "expA": 0.971335388594718,
+      "expTotal": 2.4488029201722252
+    }
+  },
+  "1625715": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Sasso Marconi Zola",
+    "away": "Terranuova Traiana",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.32653445442279466,
+      "pDraw": 0.23092993052282954,
+      "pAway": 0.4425356150543758,
+      "pOver": 0.6258303973558861,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4783148066256875,
+      "expA": 1.7523358701800849,
+      "expTotal": 3.230650676805772
+    }
+  },
+  "1625712": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Grassina",
+    "away": "Gavorrano",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.12419216628577316,
+      "pDraw": 0.17556493415144173,
+      "pAway": 0.7002428995627852,
+      "pOver": 0.6221966192072734,
+      "scoreH": 0,
+      "scoreA": 2,
+      "expH": 0.8785377668802676,
+      "expA": 2.345610032858649,
+      "expTotal": 3.2241477997389163
+    }
+  },
+  "1625713": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Montevarchi Calcio",
+    "away": "Lucchese",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3944359625373475,
+      "pDraw": 0.23418825275848118,
+      "pAway": 0.3713757847041714,
+      "pOver": 0.6201545044602206,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6284564915281998,
+      "expA": 1.574346796642101,
+      "expTotal": 3.202803288170301
+    }
+  },
+  "1625716": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Progresso",
+    "away": "Tau Altopascio",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.28017339656299417,
+      "pDraw": 0.2777936859994764,
+      "pAway": 0.44203291743752954,
+      "pOver": 0.4075094316176282,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.9917490778636896,
+      "expA": 1.3219519251666718,
+      "expTotal": 2.3137010030303613
+    }
+  },
+  "1625714": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T13:30:00+00:00",
+    "home": "Rondinella",
+    "away": "Mezzolara",
+    "league": "Serie D - Girone E · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.29761154210375,
+      "pDraw": 0.33243392459594623,
+      "pAway": 0.3699545333003037,
+      "pOver": 0.2584577533296771,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.8139376211198978,
+      "expA": 0.9452135820664682,
+      "expTotal": 1.759151203186366
+    }
+  },
+  "1550259": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T14:00:00+00:00",
+    "home": "Frosinone",
+    "away": "Bologna",
+    "league": "Serie A",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4333575387882987,
+      "pDraw": 0.21651741285436915,
+      "pAway": 0.3501250483573322,
+      "pOver": 0.7065536178409533,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.9345470054179994,
+      "expA": 1.72624110946875,
+      "expTotal": 3.660788114886749
+    }
+  },
+  "1550263": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T14:00:00+00:00",
+    "home": "Lecce",
+    "away": "Parma",
+    "league": "Serie A",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.43201693849877226,
+      "pDraw": 0.26014876230649653,
+      "pAway": 0.30783429919473115,
+      "pOver": 0.4858298268775333,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4422156871357812,
+      "expA": 1.17543352095,
+      "expTotal": 2.617649208085781
+    }
+  },
+  "1624153": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T14:00:00+00:00",
+    "home": "Fezzanese",
+    "away": "Bra",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5115762056182895,
+      "pDraw": 0.23913982245135654,
+      "pAway": 0.24928397193035395,
+      "pOver": 0.5378216072852633,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7112864741186264,
+      "expA": 1.1211801094234721,
+      "expTotal": 2.8324665835420983
+    }
+  },
+  "1624154": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T14:00:00+00:00",
+    "home": "Sanremese",
+    "away": "Ligorna",
+    "league": "Serie D - Girone A · Italy",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34909522154558115,
+      "pDraw": 0.2693576197904035,
+      "pAway": 0.3815471586640153,
+      "pOver": 0.45821041001010426,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.2200310285576412,
+      "expA": 1.288261516215842,
+      "expTotal": 2.508292544773483
+    }
+  },
+  "1606578": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T14:30:00+00:00",
+    "home": "Al Bidda SC",
+    "away": "Al-Khor",
+    "league": "Second Division · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.34820012096162317,
+      "pDraw": 0.2088867810090778,
+      "pAway": 0.442913098029299,
+      "pOver": 0.7450723088821143,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.8283028718170673,
+      "expA": 2.072922061702494,
+      "expTotal": 3.9012249335195612
+    }
+  },
+  "1612335": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T15:00:00+00:00",
+    "home": "Abu Qair Semad",
+    "away": "Olympic El Qanah",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.29746851107621347,
+      "pDraw": 0.31190898312760496,
+      "pAway": 0.3906225057961816,
+      "pOver": 0.3087981527524977,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.8851116362285818,
+      "expA": 1.061284270758435,
+      "expTotal": 1.9463959069870167
+    }
+  },
+  "1612336": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T15:00:00+00:00",
+    "home": "Asyut Petrol",
+    "away": "El Geish",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.30590118088185486,
+      "pDraw": 0.32529215883006873,
+      "pAway": 0.3688066602880765,
+      "pOver": 0.27616424230526365,
+      "scoreH": 0,
+      "scoreA": 0,
+      "expH": 0.8547654773463603,
+      "expA": 0.97058257523955,
+      "expTotal": 1.8253480525859103
+    }
+  },
+  "1604125": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T15:30:00+00:00",
+    "home": "Jeddah Club",
+    "away": "Hajer",
+    "league": "Division 1 · Saudi Arabia",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3779468719547292,
+      "pDraw": 0.2897281327708208,
+      "pAway": 0.33232499527444986,
+      "pOver": 0.38134767288259586,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1531340796488398,
+      "expA": 1.0621863914833714,
+      "expTotal": 2.215320471132211
+    }
+  },
+  "1606580": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T16:30:00+00:00",
+    "home": "Al Kharaitiyat",
+    "away": "Muaither SC",
+    "league": "Second Division · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4796430593571061,
+      "pDraw": 0.25845140378226733,
+      "pAway": 0.2619055368606266,
+      "pOver": 0.4682909091894308,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5066742678133105,
+      "expA": 1.0414833494011648,
+      "expTotal": 2.5481576172144753
+    }
+  },
+  "1606581": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T16:30:00+00:00",
+    "home": "Al-Markhiya",
+    "away": "UMM Salal",
+    "league": "Second Division · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.54926199173413,
+      "pDraw": 0.22521756960642528,
+      "pAway": 0.22552043865944457,
+      "pOver": 0.5751275935062524,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8744629044286119,
+      "expA": 1.121383137530241,
+      "expTotal": 2.9958460419588526
+    }
+  },
+  "1550258": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T17:00:00+00:00",
+    "home": "Atalanta",
+    "away": "Como",
+    "league": "Serie A",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.29386561941848854,
+      "pDraw": 0.22927396432364125,
+      "pAway": 0.47686041625787023,
+      "pOver": 0.6171928636445932,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3789259488462497,
+      "expA": 1.81043643189375,
+      "expTotal": 3.1893623807399996
+    }
+  },
+  "1612337": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T18:00:00+00:00",
+    "home": "AL Masry",
+    "away": "Ceramica Cleopatra",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3124904753764724,
+      "pDraw": 0.26494855896975755,
+      "pAway": 0.4225609656537701,
+      "pOver": 0.4680663820232161,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1567809325362497,
+      "expA": 1.3902639744249998,
+      "expTotal": 2.5470449069612497
+    }
+  },
+  "1612338": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T18:00:00+00:00",
+    "home": "National Bank of Egypt",
+    "away": "Al Ittihad",
+    "league": "Premier League · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.33140320048074295,
+      "pDraw": 0.277363987405745,
+      "pAway": 0.3912328121135121,
+      "pOver": 0.42493829614518563,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1284062607668848,
+      "expA": 1.251420209622715,
+      "expTotal": 2.3798264703895997
+    }
+  },
+  "1570875": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T18:30:00+00:00",
+    "home": "Zamora",
+    "away": "Barakaldo",
+    "league": "Primera División RFEF - Group 1 · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.37858254303401273,
+      "pDraw": 0.2950734712140943,
+      "pAway": 0.3263439857518931,
+      "pOver": 0.36306895117705446,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.1250079404173998,
+      "expA": 1.022219939598,
+      "expTotal": 2.1472278800154
+    }
+  },
+  "1557561": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T19:30:00+00:00",
+    "home": "Fulham",
+    "away": "Tottenham",
+    "league": "Premier League",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.30671706378483926,
+      "pDraw": 0.29462769794267385,
+      "pAway": 0.398655238272487,
+      "pOver": 0.36093627741438294,
+      "scoreH": 0,
+      "scoreA": 1,
+      "expH": 0.9792527341525312,
+      "expA": 1.160066456848125,
+      "expTotal": 2.139319191000656
+    }
+  },
+  "1557559": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T19:30:00+00:00",
+    "home": "Crystal Palace",
+    "away": "Chelsea",
+    "league": "Premier League",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.27792806326266023,
+      "pDraw": 0.18303042410436374,
+      "pAway": 0.539041512632976,
+      "pOver": 0.8312142905565753,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.9325140101524996,
+      "expA": 2.67730414194375,
+      "expTotal": 4.609818152096249
+    }
+  },
+  "1557562": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T19:30:00+00:00",
+    "home": "Ipswich",
+    "away": "Coventry",
+    "league": "Premier League",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.44570381453793556,
+      "pDraw": 0.22031685422237562,
+      "pAway": 0.33397933123968876,
+      "pOver": 0.6818609954524252,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8976424379743437,
+      "expA": 1.6228914328518749,
+      "expTotal": 3.5205338708262186
+    }
+  },
+  "1550262": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T19:45:00+00:00",
+    "home": "Lazio",
+    "away": "Inter",
+    "league": "Serie A",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5450429561599425,
+      "pDraw": 0.18474123053037864,
+      "pAway": 0.2702158133096789,
+      "pOver": 0.8174263863746336,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.62460149232025,
+      "expA": 1.8515951064806249,
+      "expTotal": 4.476196598800875
+    }
+  },
+  "1659885": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Athletic Club",
+    "away": "Deportivo La Coruna",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.6502748382570703,
+      "pDraw": 0.1703565878627486,
+      "pAway": 0.17936857388018107,
+      "pOver": 0.7714372153327501,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.7152427775672834,
+      "expA": 1.4005698350324849,
+      "expTotal": 4.115812612599768
+    }
+  },
+  "1659891": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Valencia",
+    "away": "Alaves",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4188172951254441,
+      "pDraw": 0.2232121273898894,
+      "pAway": 0.3579705774846665,
+      "pOver": 0.6740610169500983,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.813035076749716,
+      "expA": 1.6645490164050147,
+      "expTotal": 3.477584093154731
+    }
+  },
+  "1659887": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Europa Fc",
+    "away": "Real Madrid",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.48090509138183685,
+      "pDraw": 0.20711458842361907,
+      "pAway": 0.3119803201945441,
+      "pOver": 0.7384292042618122,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.147540413716477,
+      "expA": 1.7117127594010078,
+      "expTotal": 3.8592531731174846
+    }
+  },
+  "1659890": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Tenerife",
+    "away": "Sevilla",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.2983505272957572,
+      "pDraw": 0.19760642717958113,
+      "pAway": 0.5040430455246617,
+      "pOver": 0.7773761215801969,
+      "scoreH": 1,
+      "scoreA": 2,
+      "expH": 1.7912720162950058,
+      "expA": 2.3421799215916206,
+      "expTotal": 4.133451937886626
+    }
+  },
+  "1659888": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Sporting Gijon",
+    "away": "Barcelona",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4617546346530449,
+      "pDraw": 0.2300347014426113,
+      "pAway": 0.3082106639043437,
+      "pOver": 0.6217957743988718,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7868846986471982,
+      "expA": 1.4244228809909278,
+      "expTotal": 3.211307579638126
+    }
+  },
+  "1659889": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Rayo Majadahonda",
+    "away": "Atletico Madrid",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3281203507438335,
+      "pDraw": 0.25014248337385514,
+      "pAway": 0.42173716588231136,
+      "pOver": 0.535802390524042,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3077186456544936,
+      "expA": 1.5154504895843623,
+      "expTotal": 2.8231691352388557
+    }
+  },
+  "1659886": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Castellón",
+    "away": "Real Betis",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5598131345993687,
+      "pDraw": 0.20243653496236888,
+      "pAway": 0.2377503304382624,
+      "pOver": 0.698628562548129,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.219683429996414,
+      "expA": 1.4005698350324849,
+      "expTotal": 3.6202532650288988
+    }
+  },
+  "1659884": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:00:00+00:00",
+    "home": "Antequera",
+    "away": "Real Sociedad",
+    "league": "Copa del Rey · Spain",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5092138487494272,
+      "pDraw": 0.23627874220432163,
+      "pAway": 0.2545074090462511,
+      "pOver": 0.5549952143390681,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7427723356119311,
+      "expA": 1.163474532458745,
+      "expTotal": 2.906246868070676
+    }
+  },
+  "1557563": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:15:00+00:00",
+    "home": "Leeds",
+    "away": "Manchester City",
+    "league": "Premier League",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4436991000933202,
+      "pDraw": 0.25474381456001816,
+      "pAway": 0.30155708534666154,
+      "pOver": 0.5057299819628421,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5040041880265622,
+      "expA": 1.19421163790625,
+      "expTotal": 2.698215825932812
+    }
+  },
+  "1648077": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T20:15:00+00:00",
+    "home": "Sporting CP",
+    "away": "Famalicao",
+    "league": "Taça da Liga · Portugal",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4799343717915301,
+      "pDraw": 0.21495923913482393,
+      "pAway": 0.30510638907364596,
+      "pOver": 0.6949047809794427,
+      "scoreH": 2,
+      "scoreA": 1,
+      "expH": 2.0152584519274996,
+      "expA": 1.5793289102499999,
+      "expTotal": 3.5945873621774993
+    }
+  },
+  "1657796": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Parana",
+    "away": "Novo Hamburgo",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657801": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Vitória ES",
+    "away": "Porto BA",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657789": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Icasa",
+    "away": "Decisão",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657797": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Rondoniense",
+    "away": "Rio Branco",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657788": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "CSE",
+    "away": "Potiguar Mossoró",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657787": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Castanhal",
+    "away": "São José EC",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657790": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Jequié",
+    "away": "North Esporte",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657795": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "Naviraiense",
+    "away": "Independiente FSJ",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1657782": {
+    "savedAt": "2026-12-23T05:57:51.142668+00:00",
+    "kickoffUtc": "2027-01-06T22:30:00+00:00",
+    "home": "ABECAT Ouvidorense",
+    "away": "Baré",
+    "league": "Copa Do Brasil · Brazil",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
   }
 }
