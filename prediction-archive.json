@@ -348515,5 +348515,62 @@
       "expA": 1.35,
       "expTotal": 2.9025
     }
+  },
+  "1665542": {
+    "savedAt": "2026-12-24T15:42:07.777255+00:00",
+    "kickoffUtc": "2026-12-27T04:10:00+00:00",
+    "home": "Kashiwa Reysol",
+    "away": "Gamba Osaka",
+    "league": "Emperor Cup · Japan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4592093596377122,
+      "pDraw": 0.24063565705678164,
+      "pAway": 0.30015498330550616,
+      "pOver": 0.5673283207869918,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6607450908348358,
+      "expA": 1.2989741532021,
+      "expTotal": 2.9597192440369358
+    }
+  },
+  "1665543": {
+    "savedAt": "2026-12-24T15:42:07.777255+00:00",
+    "kickoffUtc": "2026-12-27T06:05:00+00:00",
+    "home": "Kashima",
+    "away": "Yokohama FC",
+    "league": "Emperor Cup · Japan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5425446215307397,
+      "pDraw": 0.23600644408758792,
+      "pAway": 0.22144893438167246,
+      "pOver": 0.5233761332053795,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.74631148266782,
+      "expA": 1.0257089718992372,
+      "expTotal": 2.7720204545670573
+    }
+  },
+  "1649987": {
+    "savedAt": "2026-12-24T15:42:07.777255+00:00",
+    "kickoffUtc": "2027-01-01T15:00:00+00:00",
+    "home": "Al Ahly",
+    "away": "Petrojet",
+    "league": "Cup · Egypt",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.5173826033326927,
+      "pDraw": 0.25632077441538265,
+      "pAway": 0.22629662225192468,
+      "pOver": 0.448229426940345,
+      "scoreH": 1,
+      "scoreA": 0,
+      "expH": 1.543972976277141,
+      "expA": 0.9259196759314815,
+      "expTotal": 2.4698926522086224
+    }
   }
 }
