@@ -357787,5 +357787,157 @@
       "expA": 0.72591906062286,
       "expTotal": 1.998965631960765
     }
+  },
+  "1660322": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-01T13:15:00+00:00",
+    "home": "Muaither SC",
+    "away": "Al Mesaimeer",
+    "league": "Emir Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1660321": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-01T16:00:00+00:00",
+    "home": "Al Kharaitiyat",
+    "away": "Al Waab",
+    "league": "Emir Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1660324": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-02T13:15:00+00:00",
+    "home": "Lusail City",
+    "away": "Al Bidda SC",
+    "league": "Emir Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1660323": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-02T16:00:00+00:00",
+    "home": "Al-Markhiya",
+    "away": "Al-Khor",
+    "league": "Emir Cup · Qatar",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42191608577749046,
+      "pDraw": 0.24630534011357524,
+      "pAway": 0.33177857410893424,
+      "pOver": 0.5543185243000931,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.5525,
+      "expA": 1.35,
+      "expTotal": 2.9025
+    }
+  },
+  "1645121": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-03T11:00:00+00:00",
+    "home": "Da Nang",
+    "away": "Than Quang Ninh",
+    "league": "Cup · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.37530721074080525,
+      "pDraw": 0.25845385019735606,
+      "pAway": 0.36623893906183874,
+      "pOver": 0.5051267913577739,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.35762706947,
+      "expA": 1.3379503703999998,
+      "expTotal": 2.6955774398699996
+    }
+  },
+  "1645124": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-03T11:00:00+00:00",
+    "home": "Phu Dong",
+    "away": "Hung Yen",
+    "league": "Cup · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.40411945036706826,
+      "pDraw": 0.22044231268148728,
+      "pAway": 0.37543823695144446,
+      "pOver": 0.6909852357163814,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.8208410000000002,
+      "expA": 1.7500050000000003,
+      "expTotal": 3.5708460000000004
+    }
+  },
+  "1645122": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-03T12:15:00+00:00",
+    "home": "Ho Chi Minh",
+    "away": "Binh Duong",
+    "league": "Cup · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3473768176125736,
+      "pDraw": 0.24144267862889543,
+      "pAway": 0.411180503758531,
+      "pOver": 0.5810910320476911,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.4374942499999999,
+      "expA": 1.5833400000000002,
+      "expTotal": 3.02083425
+    }
+  },
+  "1645127": {
+    "savedAt": "2026-12-26T14:54:05.536909+00:00",
+    "kickoffUtc": "2027-01-03T12:15:00+00:00",
+    "home": "Viettel",
+    "away": "Ho Chi Minh City",
+    "league": "Cup · Vietnam",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4264837884582123,
+      "pDraw": 0.23956093654019733,
+      "pAway": 0.3339552750015904,
+      "pOver": 0.5865877381013077,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.6291589999999996,
+      "expA": 1.4166599999999998,
+      "expTotal": 3.0458189999999994
+    }
   }
 }
