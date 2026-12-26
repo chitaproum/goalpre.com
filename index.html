@@ -16,7 +16,7 @@
     site is re-approved, and never on empty/loading views.
   -->
   <script src="theme.js"></script>
-  <link rel="stylesheet" href="styles.css?v=stats-tables-20261123" />
+  <link rel="stylesheet" href="styles.css?v=20261226d" />
 </head>
 <body>
   <div id="matchLoadStatus" class="match-load-status" role="status" aria-live="polite" hidden>
@@ -82,8 +82,8 @@
       <div class="hero-stats">
         <div class="hero-stat"><b id="heroMatches">–</b><span>Today matches</span></div>
         <div class="hero-stat"><b id="heroLeagues">–</b><span>Today leagues</span></div>
-        <div class="hero-stat"><b id="heroAcc">–</b><span>1X2 hit rate</span></div>
-        <div class="hero-stat"><b id="heroAccOu">–</b><span>Over/Under hit rate</span></div>
+        <div class="hero-stat"><b id="heroAcc">–</b><span>1X2 hit rate &middot; latest rounds</span></div>
+        <div class="hero-stat"><b id="heroAccOu">–</b><span>O/U hit rate &middot; latest rounds</span></div>
       </div>
     </section>
   </div>
@@ -155,36 +155,17 @@
           <p class="ha-note">Picks are statistical opinion for information only, not betting advice. 18+ &middot; please gamble responsibly.</p>
         </section>
 
+        <section class="acc-wrap" aria-label="Results and accuracy"><h2 class="acc-h">Results &amp; accuracy</h2><!--STATIC:ACCSTRIP--><div class="acc-strip" role="group" aria-label="Results and accuracy summary"><div><b>11,310</b><span>1X2 tips scored</span></div><div><b>50.6%</b><span>1X2 hit rate &middot; always-pick-home baseline 44.7%</span></div><div><b>59.2%</b><span>Over/Under 2.5 hit rate &middot; always-pick-majority baseline 58.5%</span></div><div><b>2026-10-03 &ndash; 2026-11-27</b><span>sample period, forecasts saved before kick-off</span></div><a href="track-record.html">Full track record &rarr;</a></div><!--/STATIC:ACCSTRIP--><p class="acc-note">Scored only on forecasts saved before kick-off. Hit rate is not profit; a bookmaker margin applies to every price.</p></section>
         <section class="home-insights" aria-label="Insights from GoalPre">
           <div class="ha-head">
             <h2>From our Insights</h2>
             <p>Original, human-written guides on how to read football numbers and bet thoughtfully &mdash; the thinking behind the predictions.</p>
           </div>
           <div class="hi-grid">
-            <a class="hi-card" href="insight-expected-goals.html">
-              <span class="hi-kicker">Analysis basics</span>
-              <h3>How to read expected goals (xG) before you trust a prediction</h3>
-              <p>What xG really measures, why one tidy number hides two stories, and the sample-size trap to avoid.</p>
-              <span class="hi-read">Read the article &rarr;</span>
-            </a>
-            <a class="hi-card" href="insight-over-2-5-goals.html">
-              <span class="hi-kicker">Goals markets</span>
-              <h3>Over 2.5 goals: when the stat tells the truth and when it lies</h3>
-              <p>Why the headline hit-rate misleads, the three questions we ask instead, and smarter alternatives.</p>
-              <span class="hi-read">Read the article &rarr;</span>
-            </a>
-            <a class="hi-card" href="insight-why-tipsters-lose.html">
-              <span class="hi-kicker">Honest betting</span>
-              <h3>Why most football tipsters lose &mdash; and what the numbers really support</h3>
-              <p>The bookmaker margin, four traps that make bad tipping look good, and the only staking rule that matters.</p>
-              <span class="hi-read">Read the article &rarr;</span>
-            </a>
-            <a class="hi-card" href="insight-reading-a-prediction.html">
-              <span class="hi-kicker">Decisions</span>
-              <h3>Reading a prediction: turning model output into a sensible decision</h3>
-              <p>Confidence versus value, how to spot an edge against the price, and why &ldquo;no bet&rdquo; is often right.</p>
-              <span class="hi-read">Read the article &rarr;</span>
-            </a>
+            <article class="hi-card"><span class="hi-kicker">Analysis basics</span><h3><a class="hi-link" href="insight-expected-goals.html">How to read expected goals (xG) before you trust a prediction</a></h3><p>What xG really measures, why one tidy number hides two stories, and the sample-size trap to avoid.</p><div class="hi-foot"><span class="hi-tags"><span class="sr-only">Related tabs: </span><a class="hi-tag" href="#view=predictions&amp;mode=ou" aria-label="Open the Over/Under tab">Over 2.5</a></span><span class="hi-read" aria-hidden="true">Read the article &rarr;</span></div></article>
+            <article class="hi-card"><span class="hi-kicker">Goals markets</span><h3><a class="hi-link" href="insight-over-2-5-goals.html">Over 2.5 goals: when the stat tells the truth and when it lies</a></h3><p>Why the headline hit-rate misleads, the three questions we ask instead, and smarter alternatives.</p><div class="hi-foot"><span class="hi-tags"><span class="sr-only">Related tabs: </span><a class="hi-tag" href="#view=predictions&amp;mode=ou" aria-label="Open the Over/Under tab">Over 2.5</a></span><span class="hi-read" aria-hidden="true">Read the article &rarr;</span></div></article>
+            <article class="hi-card"><span class="hi-kicker">Honest betting</span><h3><a class="hi-link" href="insight-why-tipsters-lose.html">Why most football tipsters lose &mdash; and what the numbers really support</a></h3><p>The bookmaker margin, four traps that make bad tipping look good, and the only staking rule that matters.</p><div class="hi-foot"><span class="hi-tags"><span class="sr-only">Related tabs: </span><a class="hi-tag" href="#view=predictions&amp;mode=1x2" aria-label="Open the 1X2 tab">1X2</a></span><span class="hi-read" aria-hidden="true">Read the article &rarr;</span></div></article>
+            <article class="hi-card"><span class="hi-kicker">Decisions</span><h3><a class="hi-link" href="insight-reading-a-prediction.html">Reading a prediction: turning model output into a sensible decision</a></h3><p>Confidence versus value, how to spot an edge against the price, and why &ldquo;no bet&rdquo; is often right.</p><div class="hi-foot"><span class="hi-tags"><span class="sr-only">Related tabs: </span><a class="hi-tag" href="#view=predictions&amp;mode=1x2" aria-label="Open the 1X2 tab">1X2</a><a class="hi-tag" href="#view=predictions&amp;mode=stats" aria-label="Open the Stats tab">Stats</a></span><span class="hi-read" aria-hidden="true">Read the article &rarr;</span></div></article>
           </div>
           <p class="ha-note"><a href="insights.html" style="color:var(--brand);text-decoration:underline;font-weight:700">Browse all insights &rarr;</a></p>
         </section>
@@ -265,9 +246,16 @@
             </select>
           </label>
           <label>Bookmaker
-            <select id="bookmakerFilter"><option value="best">Best available odds</option></select>
+            <select id="bookmakerFilter" aria-describedby="bookNote"><option value="best">Compare all books (best price)</option></select>
           </label>
         </div>
+      </div>
+
+      <p id="bookNote" class="book-note" role="status"></p>
+      <div id="densitySwitch" class="density-switch" role="group" aria-label="Table density">
+        <span class="ds-label">View</span>
+        <button type="button" data-density="compact" aria-pressed="true">Compact</button>
+        <button type="button" data-density="detailed" aria-pressed="false">Detailed</button>
       </div>
 
       <section id="predIntro" class="pred-intro" aria-live="polite"><!-- editorial intro injected per section by app.js --></section>
@@ -277,7 +265,8 @@
           <thead id="predHead"><!-- built by app.js --></thead>
           <tbody id="predBody"><!-- rows injected --></tbody>
         </table>
-        <p class="odds-note">Coef. = decimal pre-match odds for the displayed tip. Expand “Market odds” for all outcomes. Best available compares only returned bookmakers; availability and prices can change. Low odds are not a sure bet. Predictions are model estimates.</p>
+        <aside class="scope-note" id="scopeNote" aria-label="Data and model scope"><strong>Data &amp; model scope.</strong> <span id="scopeFeed">Pre-match statistical baseline.</span> Models use results, form, head-to-head and (when fresh) bookmaker prices from API-Football. They do not know injuries, line-ups, rotation, weather or motivation, and they are not updated in play. Poisson is the saved pre-match forecast; KPI is a form index; Ensemble = 40% Poisson + 35% KPI + 25% market (53/47 Poisson/KPI without odds). Estimates only — not betting advice. 18+.</aside>
+        <p class="odds-note">Coef. = decimal reference odds for the displayed tip (see the bookmaker note above the table); availability and prices can change. Low odds are not a sure bet. Predictions are model estimates.</p>
         <p id="emptyMsg" class="empty" hidden>No matches match your filters.</p>
       </div>
     </section>
@@ -321,47 +310,40 @@
     <!-- HOW IT WORKS VIEW -->
     <section id="view-how" class="view" hidden>
       <article class="prose">
-        <section class="home-about">
-          <h1>Free football predictions &amp; match statistics, powered by data</h1>
-          <p>GoalPre publishes free, mathematically-generated football predictions for
-          dozens of leagues around the world. For every fixture we calculate the
-          probability of a home win, draw or away win (the 1X2 market), the most
-          likely correct score, and the chance of Over or Under 2.5 goals &mdash; all
-          computed automatically from team form and historical data, with no
-          hand-picked tips.</p>
-          <p>Each match is run through three independent engines so you can compare
-          methods instead of trusting a single black box. The <strong>Poisson model</strong>
-          turns each team&rsquo;s attacking and defensive strength into goal
-          probabilities. The <strong>KPI confidence index</strong> weights recent form,
-          home/away strength, head-to-head history and average goals. The
-          <strong>ensemble consensus engine</strong> blends both models with live market odds,
-          flags possible value, and writes a short plain-English summary for every
-          game.</p>
-          <p>Want to understand what the numbers mean before you read them? Start with
-          our <a href="predictions-guide.html">predictions guide</a> and the
-          <a href="glossary.html">glossary of football and betting terms</a>. To see how our
-          written match analysis is researched and edited by people, read
-          <a href="how-we-write.html">how we write our analysis</a>. You can check how our
-          tips have actually performed on the
-          <button type="button" class="inline-link" data-view="results">Results &amp; Accuracy</button>
-          page. New here? The <a href="faq.html">FAQ</a> answers the most common
-          questions.</p>
-          <p class="home-about-note">GoalPre is an information and entertainment site.
-          Our predictions are statistical estimates, not guarantees, and nothing on
-          this site is betting advice. Betting involves risk &mdash; you must be 18 or
-          over. Please read our <a href="responsible-gambling.html">responsible
-          gambling</a> page.</p>
+        <section class="home-about how-hero">
+          <h1>How GoalPre&rsquo;s football predictions work</h1>
+          <p class="how-lede">Free, automatically generated probabilities for 1X2 and Over/Under 2.5 goals &mdash; computed by three engines you can compare side by side. No tips are hand-picked.</p>
+          <p class="how-cta"><button type="button" class="inline-link" data-view="predictions">Open the predictions</button> &middot; <button type="button" class="inline-link" data-view="results">Results &amp; accuracy</button> &middot; <a href="predictions-guide.html">Predictions guide</a> &middot; <a href="glossary.html">Glossary</a> &middot; <a href="how-we-write.html">How we write our analysis</a> &middot; <a href="faq.html">FAQ</a></p>
         </section>
-        <h2 style="margin-top:28px">How the predictions are calculated</h2>
-        <p>Every tip on this site is produced by a <strong>Poisson statistical model</strong>, the same family of models used by professional football-rating systems. No tips are hand-picked.</p>
-        <ol>
-          <li><strong>Team strength.</strong> Each team gets an <em>attack</em> and <em>defence</em> rating derived from goals scored and conceded, normalised against the league average.</li>
-          <li><strong>Expected goals.</strong> For a fixture we compute expected goals for each side: <code>λ_home = attack_home × defence_away × league_avg × home_advantage</code>, and the mirror for the away side.</li>
-          <li><strong>Score matrix.</strong> A Poisson distribution turns each λ into the probability of 0,1,2… goals. Multiplying home×away probabilities gives a full score grid (0–0, 1–0 …).</li>
-          <li><strong>Outcomes.</strong> Summing the grid gives 1 / X / 2 probabilities, the most likely correct score, expected total goals and the Over/Under 2.5 split.</li>
-        </ol>
-        <p><strong>KPI engine.</strong> Switch the <em>Data</em> toggle to <strong>KPI</strong> for an alternative, stats-weighted prediction. It builds a KPI Confidence Index from win rate, venue form, recent form, head-to-head dominance and average goals. Two weighted frameworks, each summing to 100%. <strong>Win prediction (1X2):</strong> recent 6-match form 17%, venue win rate 20%, venue points per game 15%, overall win rate 12%, head-to-head dominance 10%, venue loss avoidance 10%, net goal difference 9%, overall points per game 7%. <strong>Over 2.5 goals:</strong> combined venue Over-2.5 rate 20%, goal pace 15%, recent Over-2.5 rate 11%, head-to-head Over-2.5 rate 10%, recent both-teams-scoring trend 10%, overall Over-2.5 rate 8%, venue attacking power 8%, venue defensive leakiness 8%, overall goals scored 5%, overall goals conceded 5%.</p>
-        <p><strong>Ensemble consensus engine.</strong> Compare the <strong>Poisson, KPI and Ensemble</strong> lines in each match for an ensemble that blends three signals &mdash; the Poisson model (40%), the KPI model (35%) and the live, de-margined market odds (25%) &mdash; into a single consensus probability. It also measures a <em>value edge</em> (the gap between the model&rsquo;s probability and the bookmaker&rsquo;s implied chance), highlights value picks with a &#9733; flag, grades a model confidence level from the agreement between the two in-house models, and generates a short plain-English insight for each match. Everything is computed in your browser &mdash; there is no external AI service and no API key, so predictions stay fast, free and private.</p>
+        <div class="engine-cards">
+          <section class="engine-card"><h2>Poisson</h2><p class="ec-tag">Goals model &middot; the saved forecast</p><p>Attack and defence strengths from goals scored and conceded become each side&rsquo;s expected goals, then a score grid gives 1/X/2, the likeliest score and Over/Under 2.5. This is the pre-match forecast saved before kick-off and scored on the Track record page. It is also the shared expected-goals baseline for the other two engines.</p></section>
+          <section class="engine-card"><h2>KPI</h2><p class="ec-tag">Form index &middot; not a goals model</p><p>A weighted index of win rate, venue and recent form, head-to-head and points per game for 1X2, and of ten goal-pattern measures for Over 2.5. Because it measures how matches have actually gone, its Over/Under tip can differ from the expected-goals number &mdash; the table flags those cases.</p></section>
+          <section class="engine-card"><h2>Ensemble</h2><p class="ec-tag">40% Poisson &middot; 35% KPI &middot; 25% market</p><p>Blends both engines with the margin-free bookmaker probability. With no fresh odds it re-balances to Poisson 53% and KPI 47%. Odds are used as an input and a reference price only; GoalPre is not a bookmaker.</p></section>
+        </div>
+        <h2 id="math">Math &amp; formulas</h2>
+        <p class="muted">Open an engine to see exactly how its numbers are produced.</p>
+        <details class="math-block"><summary>Poisson &mdash; expected goals and the score grid</summary>
+          <ol>
+            <li><strong>Team strength.</strong> Each team gets an <em>attack</em> and <em>defence</em> rating from goals scored and conceded, normalised against the league average.</li>
+            <li><strong>Expected goals.</strong> <code>&lambda;_home = attack_home &times; defence_away &times; league_avg &times; home_advantage</code>, and the mirror for the away side. Their sum is the <em>expected total goals</em> shown on the site.</li>
+            <li><strong>Score grid.</strong> A Poisson distribution turns each &lambda; into the probability of 0, 1, 2&hellip; goals; multiplying home &times; away gives every scoreline.</li>
+            <li><strong>Outcomes.</strong> Summing the grid gives 1 / X / 2, the most likely score and Over/Under 2.5.</li>
+          </ol>
+        </details>
+        <details class="math-block"><summary>KPI &mdash; weighted form index</summary>
+          <p><strong>1X2 index</strong> (weights sum to 100%): venue win rate 20%, recent 6-match form 17%, venue points per game 15%, overall win rate 12%, head-to-head dominance 10%, venue loss avoidance 10%, net goal difference 9%, overall points per game 7%. The draw probability scales from about 8% to 34% with how close the two teams&rsquo; scores are.</p>
+          <p><strong>Over 2.5 index</strong>: combined venue Over-2.5 rate 20%, goal pace 15%, recent Over-2.5 rate 11%, head-to-head Over-2.5 10%, recent both-teams-scored 10%, overall Over-2.5 8%, venue attack 8%, venue leakiness 8%, goals scored 5%, goals conceded 5%.</p>
+          <p><code>P(Over 2.5) = 0.75 &times; KPI Over index + 0.25 &times; Poisson P(Over)</code>. So KPI&rsquo;s Over/Under already contains 25% Poisson. KPI&rsquo;s expected goals and score are the Poisson baseline&rsquo;s.</p>
+        </details>
+        <details class="math-block"><summary>Ensemble &mdash; blend, confidence index and gap vs market</summary>
+          <p><code>P = 0.40 &times; Poisson + 0.35 &times; KPI + 0.25 &times; Market</code>, calculated separately for 1X2 and Over/Under. Market = bookmaker prices with the margin removed. Without fresh odds: <code>P = 0.533 &times; Poisson + 0.467 &times; KPI</code>. In the Over/Under blend, because KPI already holds 25% Poisson, the effective weights are about 49% Poisson, 26% KPI index and 25% market.</p>
+          <p><strong>Confidence index (1X2 only)</strong> = 0.65 &times; top probability + 0.35 &times; top probability &times; agreement, where agreement = 1 &minus; &frac12; the total-variation distance between the Poisson and KPI distributions. It ranks matches; it is <em>not</em> a probability.</p>
+          <p><strong>Gap vs market</strong> = Ensemble probability for its pick &minus; the margin-free market probability, in percentage points. Informational; a few points is noise.</p>
+          <p><strong>Agreement stars</strong> = how many of the three engines give the same tip (&#9733; all differ, &#9733;&#9733; two agree, &#9733;&#9733;&#9733; all agree).</p>
+        </details>
+        <h2>Data &amp; limits</h2>
+        <p>Match data and odds come from API-Football and refresh several times a day; the exact update time is shown under the prediction table. Predictions are a pre-match statistical baseline: the models do not know injuries, line-ups, rotation, weather or motivation, and are not updated in play. Prices older than 24 hours are hidden.</p>
+        <p class="home-about-note">GoalPre is an information and entertainment site. Our predictions are statistical estimates, not guarantees, and nothing on this site is betting advice. Betting involves risk &mdash; you must be 18 or over. Please read our <a href="responsible-gambling.html">responsible gambling</a> page.</p>
         <p class="muted">Fixtures and results are supplied by API-Football after the updater runs. Probabilities and expected goals are estimates from this site’s own models, not official API-Football forecasts or measured xG. Predictions are for entertainment and study only — no gambling advice is implied.</p>
       </article>
     </section>
@@ -378,7 +360,7 @@
   <script defer src="data.js"></script>
   <script defer src="ai-insights.js"></script>
   <script defer src="previews-map.js"></script>
-  <script defer src="app.js?v=20261211a"></script>
+  <script defer src="app.js?v=20261226a"></script>
   <script defer src="ads.js"></script>
   <script defer src="consent.js"></script>
   <script>setTimeout(function(){var b=document.getElementById("matchLoadStatus");if(b&&!window.DATA){b.hidden=false;}},800);</script>

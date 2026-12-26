@@ -100,6 +100,26 @@ def league_stats(data, res, today):
          'Goals per game, home/draw/away split, Over 2.5 and both-teams-to-score rates for hundreds of football leagues, rebuilt automatically from the last 12 months of results.', body)
 
 
+def write_accuracy_strip(n, first, last, hit, base_home, ouhit, base_ou):
+    """Fill <!--STATIC:ACCSTRIP--> in index.html with the full-archive numbers used on track-record.html."""
+    idx = ROOT / 'index.html'
+    if not idx.exists():
+        return
+    t = idx.read_text(encoding='utf-8')
+    m = re.search(r'<!--STATIC:ACCSTRIP-->.*?<!--/STATIC:ACCSTRIP-->', t, re.S)
+    if not m:
+        return
+    f = lambda x: ('%.1f' % (x * 100)) + '%'
+    html_ = ('<!--STATIC:ACCSTRIP--><div class="acc-strip" role="group" aria-label="Results and accuracy summary">'
+             '<div><b>%s</b><span>1X2 tips scored</span></div>'
+             '<div><b>%s</b><span>1X2 hit rate &middot; always-pick-home baseline %s</span></div>'
+             '<div><b>%s</b><span>Over/Under 2.5 hit rate &middot; always-pick-majority baseline %s</span></div>'
+             '<div><b>%s &ndash; %s</b><span>sample period, forecasts saved before kick-off</span></div>'
+             '<a href="track-record.html">Full track record &rarr;</a></div><!--/STATIC:ACCSTRIP-->'
+             % ('{:,}'.format(n), f(hit), f(base_home), f(ouhit), f(base_ou), first, last))
+    idx.write_text(t[:m.start()] + html_ + t[m.end():], encoding='utf-8')
+
+
 def track_record(data, arch, res, today):
     rows = []
     for k, v in arch.items():
@@ -121,6 +141,7 @@ def track_record(data, arch, res, today):
     ouhit = sum(r['ouhit'] for r in rows) / n
     base_home = sum(r['home'] for r in rows) / n
     base_ou = max(sum(r['over'] for r in rows), n - sum(r['over'] for r in rows)) / n
+    write_accuracy_strip(n, first, last, hit, base_home, ouhit, base_ou)
 
     def bands(key, hitkey, edges, labels):
         out = []

@@ -58,3 +58,16 @@ Today list = 11:00 -> 10:59, live and upcoming only (11 Dec 2026)
 - app.js: a "football day" now runs from 11:00 to 10:59 the next morning in the visitor's chosen time zone (kick-off times are shown in the same zone). Today, Tomorrow, Yesterday, Weekend and the day pills all use it, so a 02:45 kick-off stays with the previous evening's day.
 - Today shows only live and not-yet-played matches (finished games are under Yesterday); anything live right now is always included. The sidebar counters use the same rule. The date label shows the window, e.g. "11.12.2026 · 11:00 11.12 -> 10:59 12.12 · live & upcoming".
 - index.html: app.js cache-buster changed to ?v=20261211a.
+
+Preview clarity (15 Dec 2026)
+- generate_previews.py: labels now say "(all competitions)" for last-5 tables and goal profile windows, and explain that league form chips come from the standings snapshot and may lag the results. Removes apparent contradictions on preview pages.
+
+
+## 26 Dec 2026 - UI/math consistency refactor
+- One canonical Poisson baseline: KPI and Ensemble reuse the saved forecast (expected goals, score). Numbers move a few points.
+- New compact one-line rows with accessible accordion (Compact/Detailed switch, `pb_density`). Detailed view unchanged.
+- Badges redefined: "Ensemble details", "index NN%" (1X2 only), neutral "Gap vs market +x pts"; "Models diverge" note.
+- Collapsible "How to read this tab" drawer; bookmaker status line; Data & model scope note.
+- How it works rebuilt: three engine cards + collapsible Math & formulas; stale text removed.
+- Insight cards: tag links deep-link to tabs (`#view=predictions&mode=ou`). Results & accuracy strip written by `generate_pages.py`.
+- Added `prototype/`, `qa/`, `docs/`.

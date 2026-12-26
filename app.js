@@ -271,8 +271,15 @@
     return { p: clamp(p, 0.02, 0.98), components: c };
   }
 
-  function predictKpi(home, away) {
-    var model = predictPoisson(home, away); // unchanged score and expected-goals model
+  // Canonical Poisson baseline for a fixture: the forecast saved before kick-off (the one the
+  // Track record page scores) when it exists, otherwise the in-browser Dixon-Coles fallback.
+  // KPI and Ensemble build on this SAME object, so Exp. goals and the Poisson leg of the
+  // blend are identical to what the Poisson line shows.
+  function poissonBase(home, away, f) {
+    return (f && f.prediction && f.prediction.pHome != null) ? f.prediction : predictPoisson(home, away);
+  }
+  function predictKpi(home, away, f) {
+    var model = poissonBase(home, away, f); // shared Poisson score and expected-goals baseline
     var hs = teamStat(home), as = teamStat(away), hh = h2h(home, away);
     var h2hTot = hh.hp + hh.ap;
     var hH2H = h2hTot ? hh.hp / h2hTot : 0.5;
@@ -340,8 +347,8 @@
   }
 
   function predictAi(home, away, f) {
-    var pois = predictPoisson(home, away);
-    var kpi = predictKpi(home, away);
+    var pois = poissonBase(home, away, f);
+    var kpi = predictKpi(home, away, f);
     var mkt = f ? marketImplied1x2(f) : null;
     var mktOver = f ? marketImpliedOu(f) : null;
 
@@ -388,13 +395,17 @@
   // preview (window.AI_INSIGHTS, generated at update time with the key kept
   // server-side) when available, and always falls back to the deterministic,
   // in-browser text so the site works even without the LLM step.
-  function aiInsightText(f, p, market) {
+  function aiInsightText(f, p, market, lean) {
     var ai = p._ai || {}, home = f.home, away = f.away, out = [];
     var llm = f && f.id != null ? AI_INSIGHTS[String(f.id)] : null;
     if (llm && llm.text) {
       out.push(llm.text);
-      var lconf = ai.confidence != null ? ai.confidence : 0.5;
-      out.push('Model confidence: ' + (lconf >= 0.62 ? 'High' : lconf >= 0.5 ? 'Medium' : 'Low') + ' (' + pct(lconf) + '%). Model estimate, not betting advice.');
+      if (lean) return out.join(' ');
+      if (market !== 'ou') {
+        var lconf = ai.confidence != null ? ai.confidence : 0.5;
+        out.push('1X2 confidence index ' + pct(lconf) + '% (a ranking aid, not a probability).');
+      }
+      out.push('Model estimate, not betting advice.');
       return out.join(' ');
     }
     if (market === 'ou') {
@@ -408,22 +419,23 @@
       var pp = k === '1' ? p.pHome : k === '2' ? p.pAway : p.pDraw;
       out.push('Ensemble consensus favours ' + pickLabel + ' at ' + pct(pp) + '%, blending the Poisson, KPI and market signals. Most likely score ' + p.scoreH + '\u2013' + p.scoreA + '.');
     }
-    if (ai.agreement != null) {
-      out.push(ai.agreement >= 0.8 ? 'Both in-house models strongly agree, which lifts confidence.'
-        : ai.agreement >= 0.6 ? 'The Poisson and KPI models broadly agree on this call.'
-        : 'The two models partly disagree, so treat this as lower conviction.');
+    if (!lean && ai.agreement != null && market !== 'ou') {
+      out.push(ai.agreement >= 0.8 ? 'Poisson and KPI strongly agree on the 1X2 call.'
+        : ai.agreement >= 0.6 ? 'Poisson and KPI broadly agree on the 1X2 call.'
+        : 'Poisson and KPI partly disagree on the 1X2 call.');
     }
+    if (lean) return out.join(' ');
     if (market !== 'ou' && ai.hasMarket && ai.edge != null) {
-      var e = ai.edge;
-      if (e >= 0.05) out.push('Clear value: the model rates the pick ' + pct(e) + '% above the bookmaker\u2019s implied chance (fair odds \u2248 ' + (ai.fairOdds ? ai.fairOdds.toFixed(2) : '\u2014') + ').');
-      else if (e >= 0.02) out.push('Slight value \u2014 the model is marginally above the market price.');
-      else if (e <= -0.03) out.push('No value: the market already prices this outcome higher than the model, so the odds look short.');
-      else out.push('The model and the market are closely aligned on price.');
+      var e = ai.edge, pts = Math.round(e * 100);
+      out.push('Gap vs market: ' + (pts > 0 ? '+' : '') + pts + ' pts (Ensemble probability for the pick minus the bookmaker\u2019s margin-free probability'
+        + (ai.fairOdds ? '; model fair odds \u2248 ' + ai.fairOdds.toFixed(2) : '') + '). Informational only.');
     } else if (market !== 'ou') {
-      out.push('No recent market odds to compare, so value cannot be measured for this pick.');
+      out.push('No fresh market odds, so no gap vs market can be shown for this pick.');
     }
-    var conf = ai.confidence != null ? ai.confidence : 0.5;
-    out.push('Model confidence: ' + (conf >= 0.62 ? 'High' : conf >= 0.5 ? 'Medium' : 'Low') + ' (' + pct(conf) + '%).');
+    if (market !== 'ou') {
+      var conf = ai.confidence != null ? ai.confidence : 0.5;
+      out.push('1X2 confidence index ' + pct(conf) + '% (' + (conf >= 0.62 ? 'high' : conf >= 0.5 ? 'medium' : 'low') + '; a ranking aid, not a probability).');
+    }
     return out.join(' ');
   }
 
@@ -433,17 +445,19 @@
     if (!p || !p._ai) return '';
     var ai = p._ai, conf = ai.confidence != null ? ai.confidence : 0;
     var tag = conf >= 0.62 ? 'high' : conf >= 0.5 ? 'med' : 'low';
-    var valueFlag = (market !== 'ou' && ai.hasMarket && ai.edge != null && ai.edge >= 0.05)
-      ? '<span class="ai-value" title="Model probability exceeds the market implied chance">\u2605 Model edge</span>' : '';
-    return '<div class="ai-badges"><details class="ai-insight"><summary>Model insight '
-      + '<span class="ai-conf ai-' + tag + '" title="Model confidence">' + pct(conf) + '%</span>' + valueFlag + '</summary>'
+    var valueFlag = (market !== 'ou' && ai.hasMarket && ai.edge != null && Math.abs(ai.edge) >= 0.02)
+      ? '<span class="ai-value" title="Ensemble probability for its pick minus the bookmaker\u2019s margin-free probability. Informational only.">Gap vs market ' + signedPts(ai.edge) + '</span>' : '';
+    var confChip = market !== 'ou'
+      ? '<span class="ai-conf ai-' + tag + '" title="1X2 confidence index: a ranking aid, not a probability">index ' + pct(conf) + '%</span>' : '';
+    return '<div class="ai-badges"><details class="ai-insight"><summary>Ensemble details '
+      + confChip + valueFlag + '</summary>'
       + '<p>' + esc(aiInsightText(f, p, market)) + '</p></details></div>';
   }
 
   function predict(home, away, league, f) {
     activeLeague = league || null;
     if (state.engine === 'ai') return predictAi(home, away, f);
-    return state.engine === 'random' ? predictKpi(home, away) : predictPoisson(home, away);
+    return state.engine === 'random' ? predictKpi(home, away, f) : poissonBase(home, away, f);
   }
   /* ---------- state ---------- */
   var state = {
@@ -723,38 +737,70 @@
      mean and how to read them, rather than presenting a bare table. Plain
      markup only (no inline handlers). */
   function predIntroHtml(mode) {
-    var avg = (Math.round((LEAGUE_AVG || 2.7) * 100) / 100).toFixed(2);
     if (mode === '1x2') {
-      return '<h2>Match Result (1 X 2) predictions — how to read them</h2>'
-        + '<p>This section estimates the chance of each full-time outcome: a <strong>home win (1)</strong>, a <strong>draw (X)</strong>, or an <strong>away win (2)</strong>. The three underlying probabilities for each method add up to 100%; displayed percentages may differ slightly due to rounding. The highlighted figure is the model’s most likely result, and the <em>Tip</em> column repeats it as the suggested pick.</p>'
-        + '<p>All three methods appear together for each match. Read each method across its 1, X, 2, Tip, Score and Coef. figures. Filters and Your Selection continue to use the Poisson baseline. <strong>Poisson</strong> builds each team’s expected goals from scoring and conceding rates and converts them into win/draw/loss odds. <strong>KPI</strong> works from measured form — points per game, win rate, goals for and against, and recent head-to-head. <strong>Ensemble consensus</strong> blends both models with the live bookmaker price and flags a match as <em>value</em> only when the model rates a pick higher than the market does.</p>'
-        + '<p class="pi-note">Draws are the hardest outcome to call, so even a leading draw probability rarely passes 40%. Treat a single-digit edge over the bookmaker’s implied chance as noise, not a signal.</p>';
+      return '<p class="pi-summary"><strong>1 X 2</strong> \u2014 each engine\u2019s chance of a home win (1), draw (X) or away win (2). The three figures add to 100% (rounding aside); the highest is the tip.</p>';
     }
     if (mode === 'ou') {
-      return '<h2>Over/Under 2.5 Goals — reading the goal line</h2>'
-        + '<p>Here the question is not who wins but how many goals are scored. <strong>Over 2.5</strong> needs three or more goals in the match; <strong>Under 2.5</strong> needs two or fewer. Each fixture shows <strong>Poisson, KPI and Ensemble</strong> on three aligned lines. Read each line across its expected goals, Over/Under probabilities, tip and bookmaker odds. The <em>Exp. goals</em> column is the model’s projected match total — roughly the two teams’ attacking and defensive rates added together — and the two percentages beside it are each method’s estimated chances of finishing above or below the line.</p>'
-        + '<p>The 2.5 line is the market standard because it splits a typical match almost in half. Across the fixtures in this dataset the average is about <strong>' + avg + ' goals</strong> per game, so an expected total meaningfully above or below that is what tilts a tip. High-tempo, open leagues drift Over; cagey, defensive leagues and low-stakes dead-rubber fixtures drift Under.</p>'
-        + '<p class="pi-note">KPI and the ensemble share the locally calculated Poisson expected-goals estimate, while the Poisson line may use the saved forecast. Their Over/Under probabilities are calculated separately. Filters and Your Selection use the Poisson baseline. Goal totals swing on team news — a missing striker or a rested defence can move a projection after it is published. Check the Stats tab for each side’s recent scoring before trusting a line.</p>';
+      return '<p class="pi-summary"><strong>Over/Under 2.5</strong> \u2014 will the match have three or more goals (Over) or two or fewer (Under)? Expected goals come from one Poisson baseline shared by all three engines; KPI and Ensemble re-weigh it with form and head-to-head over-rates, so their tips can differ. Differences are flagged in the details row.</p>';
     }
     if (mode === 'stats') {
-      return '<h2>Stats explorer — the form behind the tips</h2>'
-        + '<p>Every prediction is only as good as the form underneath it, and this tab shows that form directly. Each row carries the projected goals for the home side, the away side and the match total, plus the most likely scoreline. <strong>Click any row</strong> to expand full detail: season table position, last-six form, separate home and away records, and the head-to-head history between the two teams.</p>'
-        + '<p>Use it as a sanity check. If a side is tipped to win but has lost its last four on the road and sits mid-table, the pick deserves caution. Strong, consistent home form paired with a weak visiting record is the pattern that most often lines up with the model and the market together.</p>'
-        + '<p class="pi-note">Form figures are computed from completed matches in the dataset, so very early-season and lower-division samples are small — read them as a trend, not a guarantee.</p>';
+      return '<p class="pi-summary"><strong>Stats</strong> \u2014 the form behind the tips: projected goals, most likely score and expandable season table, last-six, home/away and head-to-head records.</p>';
     }
     if (mode === 'selection') {
-      return '<h2>Your Selection — build and review a slip</h2>'
-        + '<p>Tick the checkbox on any prediction and it collects here so you can review your picks side by side before deciding. Combining several tips into one accumulator multiplies the odds, but it also multiplies the risk: every leg has to land, so the chance of the whole slip winning falls fast with each selection you add.</p>'
-        + '<p>Compare each pick’s model probability against its price, lean on the Stats tab for the shakier legs, and keep the slip short rather than chasing a long-shot return. Export it to PDF to keep a record of what you backed and why.</p>'
-        + '<p class="pi-note">These are model estimates for information only, not betting advice. Odds and availability change, no outcome is guaranteed, and you should only ever stake what you can afford to lose. 18+ — please gamble responsibly.</p>';
+      return '<p class="pi-summary"><strong>Your Selection</strong> \u2014 tick predictions to collect them here and review them side by side. Model estimates only, not betting advice.</p>';
     }
     return '';
   }
+  function predDrawerHtml(mode) {
+    var avg = (Math.round((LEAGUE_AVG || 2.7) * 100) / 100).toFixed(2);
+    var engines = '<h3>Three engines, one baseline</h3><ul>'
+      + '<li><strong>Poisson</strong> \u2014 attack and defence strengths from goals scored and conceded give each side\u2019s expected goals; a score matrix turns them into 1/X/2, the most likely score and Over/Under 2.5. This is the pre-match forecast we save and score on the <a href="track-record.html">Track record</a> page.</li>'
+      + '<li><strong>KPI</strong> \u2014 a weighted form index, not a goals model. 1X2: venue win rate 20%, recent form 17%, venue points per game 15%, overall win rate 12%, head-to-head 10%, venue loss avoidance 10%, goal difference 9%, points per game 7%. Over 2.5 uses ten goal-pattern measures, blended 75% KPI + 25% Poisson. KPI reuses the Poisson expected goals and score.</li>'
+      + '<li><strong>Ensemble</strong> \u2014 40% Poisson + 35% KPI + 25% margin-free bookmaker odds. With no fresh odds the weights re-balance to Poisson 53% and KPI 47%. Filters and Your Selection use the Poisson baseline.</li></ul>';
+    var badges = '<h3>What each badge means</h3><dl class="how-badges">'
+      + '<dt>\u2605 Agree n/3</dt><dd>How many engines give the same tip. Stars show agreement, not a win probability.</dd>'
+      + '<dt>P \u00b7 K \u00b7 E chips</dt><dd>The tip of Poisson, KPI and Ensemble on one line. Hover a chip for its probability.</dd>'
+      + '<dt>Ensemble call + bar</dt><dd>The Ensemble\u2019s tip and its probability for that tip. The bar splits 100% across the outcomes.</dd>'
+      + '<dt>Odds</dt><dd>Reference price for the Ensemble tip: best price across all bookmakers returned, or only the bookmaker you filtered to. For comparison only; quotes older than ' + Number((DATA.oddsConfig || {}).maxDisplayAgeHours || 24) + ' h are hidden.</dd>'
+      + '<dt>Gap vs market (details)</dt><dd>Ensemble probability for its 1X2 pick minus the bookmaker\u2019s margin-free probability. Shown only when fresh odds exist. Informational, not a recommendation.</dd>'
+      + '<dt>Confidence index (details)</dt><dd>A 1X2 ranking aid: 65% of the top outcome\u2019s probability + 35% of it scaled by how closely Poisson and KPI agree. It is not a probability.</dd></dl>';
+    var body = '';
+    if (mode === '1x2') {
+      body = '<p>A home win is 1, a draw is X and an away win is 2. Each engine\u2019s three probabilities add to 100%; displayed percentages can differ by a point from rounding. The highlighted figure is that engine\u2019s most likely result and the tip repeats it.</p>'
+        + engines + badges
+        + '<p class="pi-note">Draws are the hardest outcome to call, so even a leading draw probability rarely passes 40%. Treat a gap of a few points against the bookmaker\u2019s price as noise, not a signal.</p>';
+    } else if (mode === 'ou') {
+      body = '<p><strong>Over 2.5</strong> needs three or more goals; <strong>Under 2.5</strong> needs two or fewer. The 2.5 line is the market standard because it splits a typical match almost in half; across the fixtures in this dataset the average is about <strong>' + avg + ' goals</strong> per game.</p>'
+        + '<h3>Reading the numbers</h3><ul>'
+        + '<li><strong>Expected goals</strong> is one number per match: the Poisson baseline\u2019s projected total. All three engines use it, so it is shown once, in the details row.</li>'
+        + '<li><strong>Over/Under %</strong> is calculated differently per engine. Poisson: from the score matrix. KPI: 75% weighted over-index + 25% Poisson. Ensemble: 40% Poisson + 35% KPI + 25% margin-free Over/Under 2.5 odds.</li>'
+        + '<li><strong>Why can KPI say Under when expected goals look high?</strong> KPI measures how often these teams\u2019 matches have actually gone Over (venue, recent and head-to-head over-rates, goal pace, attack and defence leakiness). When that disagrees with the expected-goals number, the row is marked \u201cModels diverge\u201d and explained \u2014 it is a different-inputs signal, not a calculation error.</li></ul>'
+        + engines + badges
+        + '<p class="pi-note">Goal totals swing on team news \u2014 a missing striker or a rested defence can move a projection after it is published. Check the Stats tab for each side\u2019s recent scoring before trusting a line.</p>';
+    } else if (mode === 'stats') {
+      body = '<p>Every prediction is only as good as the form underneath it. Each row carries projected goals for the home side, the away side and the match total, plus the most likely scoreline. <strong>Click any row</strong> to expand season table position, last-six form, separate home and away records, and head-to-head history.</p>'
+        + '<p>Use it as a sanity check: a side tipped to win that has lost its last four away and sits mid-table deserves caution.</p>'
+        + '<p class="pi-note">Form figures come from completed matches in the dataset, so early-season and lower-division samples are small \u2014 read them as a trend, not a guarantee.</p>';
+    } else if (mode === 'selection') {
+      body = '<p>Tick the checkbox on any prediction and it collects here. Combining several tips into one accumulator multiplies the odds but also the risk: every leg has to land, so the chance of the whole slip winning falls fast with each selection you add.</p>'
+        + '<p>Compare each pick\u2019s model probability with its price, lean on the Stats tab for the shakier legs, keep the slip short, and export it to PDF to keep a record.</p>'
+        + '<p class="pi-note">Model estimates for information only, not betting advice. Odds change, no outcome is guaranteed, and you should only stake what you can afford to lose. 18+ \u2014 please gamble responsibly.</p>';
+    }
+    return '<details class="how-drawer"' + (howOpen ? ' open' : '') + '><summary><span>How to read this tab</span><span class="how-hint">engines, badges and formulas</span></summary><div class="how-body">' + body + '</div></details>';
+  }
+  var howOpen = (function () { try { return localStorage.getItem('pb_how_open') === '1'; } catch (e) { return false; } })();
 
   function renderPredIntro(mode) {
     var el = $('#predIntro');
-    if (el) el.innerHTML = predIntroHtml(mode) + ((mode === '1x2' || mode === 'ou')
-      ? '<p class="confidence-legend"><strong>Model agreement:</strong> ★ Low — all three tips differ; ★★ Medium — two agree; ★★★ High — all three agree. These are agreement ratings, not calibrated win probabilities. Over/Under has only two outcomes, so three available methods always produce at least two matching tips.</p>' : '');
+    if (!el) return;
+    var legend = '';
+    if (mode === '1x2') legend = '<p class="confidence-legend"><strong>Agreement:</strong> \u2605 Low \u2014 all three tips differ; \u2605\u2605 Medium \u2014 two agree; \u2605\u2605\u2605 High \u2014 all three agree. Agreement is not a win probability.</p>';
+    if (mode === 'ou') legend = '<p class="confidence-legend"><strong>Agreement:</strong> \u2605\u2605 Medium \u2014 two of three engines agree; \u2605\u2605\u2605 High \u2014 all three agree (with two outcomes, at least two always match). Agreement is not a probability.</p>';
+    el.innerHTML = predIntroHtml(mode) + legend + predDrawerHtml(mode);
+    var dr = el.querySelector('details.how-drawer');
+    if (dr) dr.addEventListener('toggle', function () { howOpen = dr.open; try { localStorage.setItem('pb_how_open', howOpen ? '1' : '0'); } catch (e) {} });
+    var il = el.querySelector('.inline-link[data-view]');
+    if (il) il.addEventListener('click', function () { showView(il.getAttribute('data-view')); });
   }
 
   // Ad placeholders removed for AdSense re-approval. Kept as a no-op so any
@@ -924,7 +970,7 @@
     var el = $('#bookmakerFilter'); if (!el) return;
     var names = {};
     FIXTURES.forEach(function (f) { ((f.odds || {}).bookmakers || []).forEach(function (b) { names[String(b.id)] = b.name; }); });
-    el.innerHTML = '<option value="best">Best available odds</option>' + Object.keys(names).sort(function (a,b) { return names[a].localeCompare(names[b]); }).map(function (id) { return '<option value="' + esc(id) + '">' + esc(names[id]) + '</option>'; }).join('');
+    el.innerHTML = '<option value="best">Compare all books (best price)</option>' + Object.keys(names).sort(function (a,b) { return names[a].localeCompare(names[b]); }).map(function (id) { return '<option value="' + esc(id) + '">Only: ' + esc(names[id]) + '</option>'; }).join('');
     if (selectedBookmaker !== 'best' && !names[selectedBookmaker]) selectedBookmaker = 'best';
     el.value = selectedBookmaker;
     el.addEventListener('change', function () { selectedBookmaker = el.value; renderPredictions();
@@ -964,7 +1010,7 @@
     activeLeague = f.league;
     return comparisonCache[key] = [
       {name: 'Poisson', cls: 'poisson', p: f.prediction || predictPoisson(f.home, f.away)},
-      {name: 'KPI', cls: 'kpi', p: predictKpi(f.home, f.away)},
+      {name: 'KPI', cls: 'kpi', p: predictKpi(f.home, f.away, f)},
       {name: 'Ensemble', cls: 'ai', p: predictAi(f.home, f.away, f)}
     ];
   }
@@ -992,6 +1038,131 @@
       return '<div class="cmp-line cmp-' + m.cls + '" data-method="' + m.name + '">' + make(m.p, m) + '</div>';
     }).join('') + '</div></td>';
   }
+  /* ---------- Compact matchday rows (default density) ----------
+     One line per fixture: the Ensemble verdict, the three engines' tips as chips and an
+     agreement rating. The full Poisson / KPI / Ensemble numbers sit in an accessible
+     accordion (button + aria-expanded) under each row. Same engines, same numbers as the
+     Detailed view - only the layout differs. */
+  var density = (function () {
+    try { return localStorage.getItem('pb_density') === 'detailed' ? 'detailed' : 'compact'; } catch (e) { return 'compact'; }
+  })();
+  var HEAD_COMPACT = '<tr><th class="cx-pick"><span class="sr-only">Pick</span></th><th class="cx-time">Time</th><th class="cx-lg">League</th>'
+    + '<th class="cx-match">Match</th><th class="cx-ens" title="Ensemble probability of its own tip">Ensemble call</th>'
+    + '<th class="cx-eng" title="Tip of each engine: Poisson, KPI, Ensemble">P · K · E tips</th>'
+    + '<th class="cx-agree" title="How many of the three engines give the same tip">Agree</th>'
+    + '<th class="cx-odds" title="Reference price for the Ensemble tip (best available or the selected bookmaker)">Odds</th><th class="cx-tg"><span class="sr-only">Details</span></th></tr>';
+
+  function engineTip(p, market) {
+    if (market === 'ou') {
+      var over = p.pOver >= 0.5;
+      return { key: over ? 'over' : 'under', label: over ? 'Over 2.5' : 'Under 2.5', short: over ? 'O' : 'U', prob: over ? p.pOver : 1 - p.pOver };
+    }
+    var k = bestKey(p);
+    return { key: k, label: k === '1' ? 'Home win' : k === '2' ? 'Away win' : 'Draw', short: k, prob: k === '1' ? p.pHome : k === '2' ? p.pAway : p.pDraw };
+  }
+  function signedPts(x) { var v = Math.round(x * 100); return (v > 0 ? '+' : '') + v + ' pts'; }
+
+  function cxBar(p, market) {
+    if (market === 'ou') {
+      return '<span class="cx-bar" aria-hidden="true"><i class="o" style="width:' + pct(p.pOver) + '%"></i><i class="u" style="width:' + (100 - pct(p.pOver)) + '%"></i></span>';
+    }
+    var h = pct(p.pHome), d = pct(p.pDraw);
+    return '<span class="cx-bar" aria-hidden="true"><i class="h" style="width:' + h + '%"></i><i class="d" style="width:' + d + '%"></i><i class="a" style="width:' + Math.max(0, 100 - h - d) + '%"></i></span>';
+  }
+  function cxDivergenceNote(f, models, market, tips) {
+    var keys = tips.map(function (t) { return t.key; });
+    if (keys[0] === keys[1] && keys[1] === keys[2]) return '';
+    var names = ['Poisson', 'KPI', 'Ensemble'], parts = tips.map(function (t, i) { return names[i] + ' ' + t.label + ' ' + pct(t.prob) + '%'; });
+    var out = '<p class="cx-note cx-diverge"><strong>Models diverge:</strong> ' + esc(parts.join(' \u00b7 ')) + '. ';
+    if (market === 'ou') {
+      out += 'Poisson reads the expected-goals baseline (' + models[0].p.expTotal.toFixed(2) + ' goals). KPI scores how often these teams\u2019 matches actually go Over (venue, recent and head-to-head over-rates, goal pace, attack and defence leakiness; 75% KPI + 25% Poisson). '
+        + 'A KPI tip that points the other way from the expected-goals number is a different-inputs signal, not a calculation error. The Ensemble then blends both.';
+    } else {
+      out += 'Poisson ranks teams on goals scored and conceded; KPI ranks them on win rate, venue and recent form, head-to-head and points per game. The Ensemble blends both with the market when fresh odds exist.';
+    }
+    return out + '</p>';
+  }
+  function cxEngineTable(f, models, market) {
+    var head, rows;
+    if (market === 'ou') {
+      head = '<tr><th scope="col">Engine</th><th scope="col">Over 2.5</th><th scope="col">Under 2.5</th><th scope="col">Tip</th><th scope="col">Odds</th></tr>';
+      rows = models.map(function (m) {
+        var t = engineTip(m.p, 'ou'), q = oddsQuote(f, 'ou', t.key);
+        return '<tr class="cx-e-' + m.cls + '"><th scope="row">' + m.name + '</th><td>' + pct(m.p.pOver) + '%</td><td>' + pct(1 - m.p.pOver) + '%</td>'
+          + '<td><span class="ou ' + t.key + '">' + t.label + '</span></td><td>' + (q ? '<span class="odds-badge" title="' + esc(q.name) + '">' + formatOddsVal(q.value) + '</span>' : '<span class="odds-missing">\u2014</span>') + '</td></tr>';
+      }).join('');
+    } else {
+      head = '<tr><th scope="col">Engine</th><th scope="col">1</th><th scope="col">X</th><th scope="col">2</th><th scope="col">Tip</th><th scope="col">Score</th><th scope="col">Odds</th></tr>';
+      rows = models.map(function (m) {
+        var k = bestKey(m.p), q = oddsQuote(f, '1x2', k);
+        return '<tr class="cx-e-' + m.cls + '"><th scope="row">' + m.name + '</th><td>' + pct(m.p.pHome) + '%</td><td>' + pct(m.p.pDraw) + '%</td><td>' + pct(m.p.pAway) + '%</td>'
+          + '<td>' + tipBadge(k) + '</td><td><span class="score">' + m.p.scoreH + '-' + m.p.scoreA + '</span></td>'
+          + '<td>' + (q ? '<span class="odds-badge" title="' + esc(q.name) + '">' + formatOddsVal(q.value) + '</span>' : '<span class="odds-missing">\u2014</span>') + '</td></tr>';
+      }).join('');
+    }
+    return '<table class="cx-engines"><caption class="sr-only">Poisson, KPI and Ensemble figures for ' + esc(f.home) + ' v ' + esc(f.away) + '</caption><thead>' + head + '</thead><tbody>' + rows + '</tbody></table>';
+  }
+  function cxDetailHtml(f, models, market, tips) {
+    var base = models[0].p, ens = models[2].p, ai = ens._ai || {};
+    var xg = '<p class="cx-note"><strong>Expected goals ' + base.expTotal.toFixed(2) + '</strong> (' + esc(f.home) + ' ' + base.expH.toFixed(2) + ' \u00b7 ' + esc(f.away) + ' ' + base.expA.toFixed(2)
+      + ') \u2014 the Poisson baseline, shared by all three engines. Most likely score ' + base.scoreH + '\u2013' + base.scoreA + '.</p>';
+    var gap = '';
+    if (market !== 'ou' && ai.hasMarket && ai.edge != null) {
+      gap = '<p class="cx-note"><strong>Gap vs market ' + signedPts(ai.edge) + '</strong> \u2014 Ensemble probability for its pick minus the bookmaker\u2019s margin-free implied probability'
+        + (ai.fairOdds ? ' (model fair odds \u2248 ' + ai.fairOdds.toFixed(2) + ')' : '') + '. Informational only; it is not a recommendation.</p>';
+    } else if (market === 'ou' && ai.hasMarketOu) {
+      gap = '<p class="cx-note">The Ensemble includes the margin-free market probability for Over/Under 2.5 as 25% of its blend.</p>';
+    } else {
+      gap = '<p class="cx-note">No fresh bookmaker odds for this match, so the Ensemble blends Poisson and KPI only (re-weighted 53% / 47%).</p>';
+    }
+    var conf = ai.confidence != null ? ai.confidence : 0;
+    var ci = '<p class="cx-note"><strong>Confidence index ' + pct(conf) + '%</strong> (' + (conf >= 0.62 ? 'high' : conf >= 0.5 ? 'medium' : 'low')
+      + ') \u2014 a ranking aid for 1X2: 65% of the top outcome\u2019s probability plus 35% of it scaled by how closely Poisson and KPI agree. It is not a win probability.</p>';
+    return '<div class="cx-detail-inner">' + cxEngineTable(f, models, market) + xg + cxDivergenceNote(f, models, market, tips) + gap
+      + (market === 'ou' ? '' : ci) + '<p class="cx-note cx-insight">' + esc(aiInsightText(f, ens, market, true)) + '</p></div>';
+  }
+  function rowCompact(f, market, idx) {
+    var k = fxKey(f), checked = state.selection[k] ? ' checked' : '';
+    var models = comparisonModels(f);
+    var tips = models.map(function (m) { return engineTip(m.p, market); });
+    var ens = tips[2], ensP = models[2].p;
+    var keys = tips.map(function (t) { return market === 'ou' ? t.label : t.key; });
+    var rating = methodAgreement(keys);
+    var chips = tips.map(function (t, i) {
+      var cls = market === 'ou' ? 'cxc-' + t.key : (t.key === '1' ? 'cxc-h' : t.key === '2' ? 'cxc-a' : 'cxc-d');
+      var nm = ['Poisson', 'KPI', 'Ensemble'][i];
+      return '<span class="cx-chip ' + cls + '" title="' + esc(nm + ': ' + t.label + ' ' + pct(t.prob) + '%') + '" aria-label="' + esc(nm + ': ' + t.label + ' ' + pct(t.prob) + '%') + '"><b aria-hidden="true">' + 'PKE'.charAt(i) + '</b>' + esc(t.short) + '</span>';
+    }).join('');
+    var q = oddsQuote(f, market === 'ou' ? 'ou' : '1x2', ens.key);
+    var live = (f.status && f.status !== 'NS') ? '<span class="cx-live">' + resultLiveCell(f) + '</span>' : '';
+    var id = 'cxd-' + market + '-' + idx;
+    var agreeTxt = rating ? rating.stars + '/3' : '\u2013';
+    var agreeTip = rating ? 'Model agreement: ' + rating.level + ' (' + rating.stars + ' of 3 engines give the same tip). Not a probability.' : 'Agreement unavailable';
+    var main = '<tr class="cx-row" data-detail="' + id + '">'
+      + '<td class="cx-pick"><input type="checkbox" class="pick-cb" data-key="' + esc(k) + '"' + checked + ' aria-label="Add ' + esc(f.home + ' v ' + f.away) + ' to selection"></td>'
+      + '<td class="cx-time">' + fmtDate(f.date, f.kickoffUtc) + '</td>'
+      + '<td class="cx-lg">' + renderLeagueBadge(f) + '</td>'
+      + '<td class="cx-match"><span class="cx-teams"><b>' + esc(f.home) + '</b><i>v</i><b>' + esc(f.away) + '</b></span>' + live + '</td>'
+      + '<td class="cx-ens">' + cxBar(ensP, market) + '<span class="cx-call"><b>' + esc(market === 'ou' ? ens.label : (ens.key === '1' ? '1 \u00b7 ' + f.home : ens.key === '2' ? '2 \u00b7 ' + f.away : 'X \u00b7 Draw')) + '</b> ' + pct(ens.prob) + '%</span></td>'
+      + '<td class="cx-eng"><span class="cx-chips">' + chips + '</span></td>'
+      + '<td class="cx-agree"><span class="method-confidence confidence-' + (rating ? rating.level.toLowerCase() : 'unavailable') + '" title="' + esc(agreeTip) + '" aria-label="' + esc(agreeTip) + '"><span class="confidence-stars" aria-hidden="true">' + (rating ? new Array(rating.stars + 1).join('\u2605') : '') + '</span><span class="confidence-label">' + agreeTxt + '</span></span></td>'
+      + '<td class="cx-odds">' + (q ? '<span class="odds-badge" title="' + esc(q.name + ': ' + ens.label) + '">' + formatOddsVal(q.value) + '</span><small class="odds-book">' + esc(q.name) + '</small>' : '<span class="odds-missing" title="No fresh pre-match quote from the selected source">\u2014</span>') + '</td>'
+      + '<td class="cx-tg"><button type="button" class="cx-toggle" aria-expanded="false" aria-controls="' + id + '" aria-label="Show Poisson, KPI and Ensemble details for ' + esc(f.home + ' v ' + f.away) + '"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td></tr>';
+    var detail = '<tr class="cx-detail" id="' + id + '" hidden><td colspan="9">' + cxDetailHtml(f, models, market, tips) + '</td></tr>';
+    return main + detail;
+  }
+  function toggleCx(tr) {
+    var d = document.getElementById(tr.getAttribute('data-detail')); if (!d) return;
+    var open = d.hidden; d.hidden = !open; tr.classList.toggle('open', open);
+    var b = tr.querySelector('.cx-toggle'); if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  function setDensity(v) {
+    density = v === 'detailed' ? 'detailed' : 'compact';
+    try { localStorage.setItem('pb_density', density); } catch (e) {}
+    $all('[data-density]').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-density') === density ? 'true' : 'false'); });
+    renderPredictions();
+  }
+
   function row1x2(f, p) {
     var k = fxKey(f), checked = state.selection[k] ? ' checked' : '';
     var models = comparisonModels(f);
@@ -1457,7 +1628,8 @@ function leagueCode(l) {
     syncPeriodUI();
     renderPredIntro(state.mode);
     if (state.mode === 'selection') { renderSelection(head, body, empty); return; }
-    head.innerHTML = state.mode === '1x2' ? HEADS['1x2'].replace('<th>1</th>', '<th class="col-method">Method</th><th>1</th>')
+    var compact = density === 'compact' && (state.mode === '1x2' || state.mode === 'ou');
+    head.innerHTML = compact ? HEAD_COMPACT : state.mode === '1x2' ? HEADS['1x2'].replace('<th>1</th>', '<th class="col-method">Method</th><th>1</th>')
       : state.mode === 'ou' ? HEADS['ou'].replace('<th>Exp. goals</th>', '<th class="col-method">Method</th><th>Exp. goals</th>') : HEADS[state.mode];
     comparisonCache = {};
     _rendered = [];
@@ -1467,17 +1639,46 @@ function leagueCode(l) {
       if (!passesFilters(f, p)) return;
       var idx = _rendered.length;
       _rendered.push(f);
-      if (state.mode === '1x2') rows.push(row1x2(f, p));
+      if (compact) rows.push(rowCompact(f, state.mode, idx));
+      else if (state.mode === '1x2') rows.push(row1x2(f, p));
       else if (state.mode === 'ou') rows.push(rowOu(f, p));
       else rows.push(rowStats(f, p, idx));
       if (idx === 3) { /* inline ad removed for AdSense re-approval */ }
     });
     body.innerHTML = rows.join('');
     var tbl = document.querySelector('#view-predictions .pred-table');
-    if (tbl) { tbl.classList.toggle('comparison-mode', state.mode === '1x2' || state.mode === 'ou'); tbl.classList.toggle('ou-mode', state.mode === 'ou'); tbl.classList.toggle('stats-mode', state.mode === 'stats'); }
+    if (tbl) { tbl.classList.toggle('cx-mode', compact); tbl.classList.toggle('comparison-mode', !compact && (state.mode === '1x2' || state.mode === 'ou')); tbl.classList.toggle('ou-mode', state.mode === 'ou'); tbl.classList.toggle('stats-mode', state.mode === 'stats'); }
     empty.hidden = rows.length > 0;
     bindRowEvents();
     updateSelBadges();
+    updateBookNote(); updateScopeNote();
+    var dens = $('#densitySwitch'); if (dens) dens.hidden = !(state.mode === '1x2' || state.mode === 'ou');
+  }
+
+  /* ---------- Bookmaker filter transparency ---------- */
+  function updateScopeNote() {
+    var el = $('#scopeFeed'); if (!el) return;
+    if (DATA.generatedAt) {
+      var age = Date.now() - new Date(DATA.generatedAt).getTime();
+      el.textContent = 'Pre-match statistical baseline. Feed: API-Football, updated ' + DATA.generatedAt.replace('T', ' ').slice(0, 16) + ' UTC'
+        + (age > 7200000 ? ' (more than 2 h ago, so data may be stale).' : '.');
+    } else el.textContent = 'Pre-match statistical baseline. Waiting for the first API-Football update.';
+  }
+  function updateBookNote() {
+    var el = $('#bookNote'); if (!el) return;
+    if (state.mode !== '1x2' && state.mode !== 'ou') { el.textContent = ''; return; }
+    var market = state.mode === 'ou' ? 'ou' : '1x2', out = state.mode === 'ou' ? 'over' : '1', priced = 0, total = _rendered.length;
+    _rendered.forEach(function (f) { if (oddsQuote(f, market, out)) priced++; });
+    var books = {}; _rendered.forEach(function (f) { ((f.odds || {}).bookmakers || []).forEach(function (b) { books[b.id] = 1; }); });
+    var nb = Object.keys(books).length, hours = Number((DATA.oddsConfig || {}).maxDisplayAgeHours || 24);
+    if (selectedBookmaker === 'best') {
+      el.innerHTML = '<strong>Odds = reference prices.</strong> Showing the best price found across all ' + (nb || 'the') + ' bookmakers returned by API-Football for each match, for comparison only. '
+        + priced + ' of ' + total + ' listed matches have a quote under ' + hours + ' h old; \u201c\u2014\u201d means none. GoalPre is not a bookmaker and takes no bets.';
+    } else {
+      var nm = ''; _rendered.some(function (f) { return ((f.odds || {}).bookmakers || []).some(function (b) { if (String(b.id) === selectedBookmaker) { nm = b.name; return true; } return false; }); });
+      el.innerHTML = '<strong>Odds filtered to ' + esc(nm || 'the selected bookmaker') + ' only.</strong> \u201c\u2014\u201d means that bookmaker has no quote under ' + hours + ' h old for the match ('
+        + priced + ' of ' + total + ' listed matches are priced). Switch to \u201cCompare all books\u201d for best prices.';
+    }
   }
 
   function bindRowEvents() {
@@ -1486,6 +1687,12 @@ function leagueCode(l) {
         var k = cb.getAttribute('data-key');
         if (cb.checked) state.selection[k] = true; else delete state.selection[k];
         updateSelBadges();
+      });
+    });
+    $all('tr.cx-row').forEach(function (tr) {
+      tr.addEventListener('click', function (e) {
+        if (e.target.closest && e.target.closest('input,a,.cx-toggle,summary,details')) { if (!(e.target.closest('.cx-toggle'))) return; }
+        toggleCx(tr);
       });
     });
     $all('tr.stats-row').forEach(function (tr) {
@@ -2159,7 +2366,7 @@ function leagueCode(l) {
     // Stage 2: compute KPI for the shortlist and a combined (both-engine) ranking score.
     union.forEach(function (s) {
       activeLeague = s.f.league || null;
-      s.kpi = predictKpi(s.f.home, s.f.away);
+      s.kpi = predictKpi(s.f.home, s.f.away, s.f);
       s.k1 = tpTop1x2(s.kpi);
       s.ko = tpTopOU(s.kpi);
       s.ai = predictAi(s.f.home, s.f.away, s.f);
@@ -2407,7 +2614,7 @@ function leagueCode(l) {
     union.sort(function (a, b) { return String(a.f.league || '') < String(b.f.league || '') ? -1 : 1; });
     union.forEach(function (s) {
       activeLeague = s.f.league || null;
-      s.kpi = predictKpi(s.f.home, s.f.away);
+      s.kpi = predictKpi(s.f.home, s.f.away, s.f);
       s.k1 = tpTop1x2(s.kpi);
       s.ko = tpTopOU(s.kpi);
       s.ai = predictAi(s.f.home, s.f.away, s.f);
@@ -2492,7 +2699,7 @@ function leagueCode(l) {
     // Stage 2: compute KPI for the shortlist
     union.forEach(function (s) {
       activeLeague = s.f.league || null;
-      s.kpi = predictKpi(s.f.home, s.f.away);
+      s.kpi = predictKpi(s.f.home, s.f.away, s.f);
       s.k1 = tpTop1x2(s.kpi);
       s.ko = tpTopOU(s.kpi);
       s.ai = predictAi(s.f.home, s.f.away, s.f);
@@ -2737,8 +2944,13 @@ function leagueCode(l) {
     var h = location.hash || '';
     if (h.indexOf('#league=') === 0) { leagueRoute(); return; }
     if (h.indexOf('#view=') === 0) {
-      var v = h.slice(6);
-      if (MAIN_VIEWS[v]) { showView(v); return; }
+      var hp = h.slice(6).split('&'), v = hp[0], wantMode = '';
+      hp.slice(1).forEach(function (kv) { if (kv.indexOf('mode=') === 0) wantMode = kv.slice(5); });
+      if (MAIN_VIEWS[v]) {
+        showView(v);
+        if (v === 'predictions' && { '1x2': 1, ou: 1, stats: 1, selection: 1 }[wantMode]) setMode(wantMode);
+        return;
+      }
     }
     // Empty / unrecognised hash means Home. On first load Home is already the
     // default visible view, so skip the redundant switch (avoids a loader
@@ -2911,6 +3123,10 @@ function leagueCode(l) {
 
     $all('.mode-btn').forEach(function (b) {
       b.addEventListener('click', function () { setMode(b.getAttribute('data-mode')); });
+    });
+    $all('[data-density]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-density') === density ? 'true' : 'false');
+      b.addEventListener('click', function () { setDensity(b.getAttribute('data-density')); });
     });
     $all('.eng-btn').forEach(function (b) {
       b.addEventListener('click', function () { setEngine(b.getAttribute('data-engine')); });

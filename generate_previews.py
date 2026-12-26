@@ -161,11 +161,11 @@ def build_page(data, res, today, meta, fx):
                 'Home' if side == 'home' else 'Away', s['win'], s['draw'], s['lose'], s['goals']['for'], s['goals']['against']))
         sec.append('<h2>League position</h2><ul>%s%s</ul>' % (line(hr, home, 'home'), line(ar, away, 'away')))
         if hr.get('form') or ar.get('form'):
-            sec.append('<p>Recent league form (latest on the right): %s %s &nbsp; %s %s</p>' % (esc(home), chips(hr.get('form', '')), esc(away), chips(ar.get('form', ''))))
+            sec.append('<p>Recent league-only form from the standings snapshot (latest on the right; it can lag behind the all-competition results below): %s %s &nbsp; %s %s</p>' % (esc(home), chips(hr.get('form', '')), esc(away), chips(ar.get('form', ''))))
     for name, tid in ((home, fx['homeId']), (away, fx['awayId'])):
         rows = team_last(res, tid, k)
         if rows:
-            sec.append('<h2>%s: last %d results</h2>%s' % (esc(name), len(rows), last_table(rows, tid)))
+            sec.append('<h2>%s: last %d results (all competitions)</h2>%s' % (esc(name), len(rows), last_table(rows, tid)))
     hh = h2h(res, fx['homeId'], fx['awayId'], k)
     if hh:
         hw = sum((f['fh'] > f['fa']) == (f['homeId'] == fx['homeId']) and f['fh'] != f['fa'] for f in hh)
@@ -180,7 +180,7 @@ def build_page(data, res, today, meta, fx):
         rows = team_last(res, tid, k, 10)
         if len(rows) >= 5:
             tot = [f['fh'] + f['fa'] for f in rows]
-            prof.append('<li>%s: %.1f goals per game and Over 2.5 in %d of their last %d.</li>' % (esc(name), sum(tot) / len(tot), sum(t > 2.5 for t in tot), len(tot)))
+            prof.append('<li>%s: %.1f goals per game and Over 2.5 in %d of their last %d matches in all competitions (a longer window than the five results shown above).</li>' % (esc(name), sum(tot) / len(tot), sum(t > 2.5 for t in tot), len(tot)))
     if prof:
         sec.append('<h2>Goal profile</h2><ul>%s</ul><p>For context, the league average in our data is %.2f goals per game.</p>' % (''.join(prof), avg))
     sec.append('<h2>How to read the model view</h2><p>The probabilities come from a Poisson model that rates each team&rsquo;s attack and defence against its league average (see <a href="index.html#view=how">how the predictions are calculated</a>). '
