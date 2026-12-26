@@ -206,6 +206,24 @@
    "home": "Benfica",
    "away": "Sporting CP",
    "kickoffUtc": "2026-12-29T20:45:00+00:00"
+  },
+  {
+   "id": 1550251,
+   "slug": "preview-2027-01-02-fiorentina-vs-lazio",
+   "week": "2026-W52",
+   "league": "Serie A",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "kickoffUtc": "2027-01-02T14:00:00+00:00"
+  },
+  {
+   "id": 1570505,
+   "slug": "preview-2027-01-02-espanyol-vs-barcelona",
+   "week": "2026-W52",
+   "league": "La Liga",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "kickoffUtc": "2027-01-02T20:00:00+00:00"
   }
  ]
 }
