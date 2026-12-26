@@ -224,6 +224,15 @@
    "home": "Espanyol",
    "away": "Barcelona",
    "kickoffUtc": "2027-01-02T20:00:00+00:00"
+  },
+  {
+   "id": 1557549,
+   "slug": "preview-2027-01-02-brentford-vs-crystal-palace",
+   "week": "2026-W52",
+   "league": "Premier League",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "kickoffUtc": "2027-01-02T15:00:00+00:00"
   }
  ]
 }
