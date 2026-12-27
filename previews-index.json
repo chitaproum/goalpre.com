@@ -233,6 +233,15 @@
    "home": "Brentford",
    "away": "Crystal Palace",
    "kickoffUtc": "2027-01-02T15:00:00+00:00"
+  },
+  {
+   "id": 1570510,
+   "slug": "preview-2027-01-03-real-madrid-vs-getafe",
+   "week": "2026-W52",
+   "league": "La Liga",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "kickoffUtc": "2027-01-03T15:15:00+00:00"
   }
  ]
 }
