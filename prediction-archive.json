@@ -364228,5 +364228,62 @@
       "expA": 1.622162268,
       "expTotal": 2.932103168577
     }
+  },
+  "1667379": {
+    "savedAt": "2026-12-28T18:59:35.707819+00:00",
+    "kickoffUtc": "2026-12-31T02:00:00+00:00",
+    "home": "CS Cartagines",
+    "away": "Deportivo Saprissa",
+    "league": "Primera División · Costa Rica",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.3784105747831064,
+      "pDraw": 0.2509205982237851,
+      "pAway": 0.3706688269931084,
+      "pOver": 0.5392179126366444,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.427373917597031,
+      "expA": 1.410185960942396,
+      "expTotal": 2.8375598785394267
+    }
+  },
+  "1667380": {
+    "savedAt": "2026-12-28T18:59:35.707819+00:00",
+    "kickoffUtc": "2027-01-01T04:45:00+00:00",
+    "home": "Kashima",
+    "away": "Gamba Osaka",
+    "league": "Emperor Cup · Japan",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.42285534158296706,
+      "pDraw": 0.2698423077430324,
+      "pAway": 0.3073023506740006,
+      "pOver": 0.4472039781656025,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.3536107318661423,
+      "expA": 1.1119022711891051,
+      "expTotal": 2.4655130030552472
+    }
+  },
+  "1667378": {
+    "savedAt": "2026-12-28T18:59:35.707819+00:00",
+    "kickoffUtc": "2027-01-03T22:00:00+00:00",
+    "home": "Deportivo Saprissa",
+    "away": "CS Cartagines",
+    "league": "Primera División · Costa Rica",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.4625272133633015,
+      "pDraw": 0.24466401526670054,
+      "pAway": 0.29280877136999794,
+      "pOver": 0.5450743759508611,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.621713855083755,
+      "expA": 1.24119471095394,
+      "expTotal": 2.862908566037695
+    }
   }
 }
