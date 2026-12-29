@@ -242,6 +242,15 @@
    "home": "Real Madrid",
    "away": "Getafe",
    "kickoffUtc": "2027-01-03T15:15:00+00:00"
+  },
+  {
+   "id": 1557550,
+   "slug": "preview-2027-01-02-brighton-vs-manchester-united",
+   "week": "2026-W53",
+   "league": "Premier League",
+   "home": "Brighton",
+   "away": "Manchester United",
+   "kickoffUtc": "2027-01-02T12:30:00+00:00"
   }
  ]
 }
