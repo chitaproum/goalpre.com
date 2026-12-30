@@ -366698,5 +366698,24 @@
       "expA": 1.35,
       "expTotal": 2.9025
     }
+  },
+  "1668288": {
+    "savedAt": "2026-12-30T16:04:11.690080+00:00",
+    "kickoffUtc": "2027-01-13T18:00:00+00:00",
+    "home": "Hapoel Rishon LeZion",
+    "away": "Beitar Jerusalem",
+    "league": "State Cup · Israel",
+    "model": "poisson-v1",
+    "prediction": {
+      "pHome": 0.363765201806023,
+      "pDraw": 0.21487422877518458,
+      "pAway": 0.4213605694187924,
+      "pOver": 0.7182006412381403,
+      "scoreH": 1,
+      "scoreA": 1,
+      "expH": 1.7924358246717718,
+      "expA": 1.937783624309742,
+      "expTotal": 3.7302194489815137
+    }
   }
 }
