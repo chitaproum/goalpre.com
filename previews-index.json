@@ -251,6 +251,15 @@
    "home": "Brighton",
    "away": "Manchester United",
    "kickoffUtc": "2027-01-02T12:30:00+00:00"
+  },
+  {
+   "id": 1550266,
+   "slug": "preview-2027-01-05-venezia-vs-as-roma",
+   "week": "2026-W53",
+   "league": "Serie A",
+   "home": "Venezia",
+   "away": "AS Roma",
+   "kickoffUtc": "2027-01-05T17:30:00+00:00"
   }
  ]
 }
