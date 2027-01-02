@@ -260,6 +260,33 @@
    "home": "Venezia",
    "away": "AS Roma",
    "kickoffUtc": "2027-01-05T17:30:00+00:00"
+  },
+  {
+   "id": 1575270,
+   "slug": "preview-2027-01-09-borussia-monchengladbach-vs-bayern-munchen",
+   "week": "2026-W53",
+   "league": "Bundesliga",
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayern München",
+   "kickoffUtc": "2027-01-09T17:30:00+00:00"
+  },
+  {
+   "id": 1550257,
+   "slug": "preview-2027-01-05-ac-milan-vs-fiorentina",
+   "week": "2026-W53",
+   "league": "Serie A",
+   "home": "AC Milan",
+   "away": "Fiorentina",
+   "kickoffUtc": "2027-01-05T19:45:00+00:00"
+  },
+  {
+   "id": 1552860,
+   "slug": "preview-2027-01-03-paris-fc-vs-le-havre",
+   "week": "2026-W53",
+   "league": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "kickoffUtc": "2027-01-03T16:15:00+00:00"
   }
  ]
 }
